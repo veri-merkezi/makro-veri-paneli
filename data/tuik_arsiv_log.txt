@@ -1,0 +1,5 @@
+3 akış, 3 iş bekliyor, 3 işçi, zaman aşımı 180 sn
+  DF_ALTINSIZ_IME: tamam seri=189 satir=12474 parca=1 bolge=yok 121497B 196sn 
+  DF_ADNKS_T30: tamam seri=165 satir=2151 parca=1 bolge=yok 11227B 200sn 
+  DF_ADNKS_T16: tamam seri=4920 satir=93480 parca=1 bolge=yok 296891B 236sn 
+Özet: {'tamam': 3} | arşiv boyutu: 0.4 MB | kalan: 0
