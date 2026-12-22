@@ -1,0 +1,28 @@
+[TAMAM] hmb_borc: 5089 bayt, 0 bağlantı https://www.hmb.gov.tr/kamu-finansmani-istatistikleri
+[TAMAM] hmb_duyuru: 5089 bayt, 0 bağlantı https://www.hmb.gov.tr/duyurular
+[TAMAM] hmb_haber: 5089 bayt, 0 bağlantı https://www.hmb.gov.tr/haberler
+[TAMAM] kmyd: 5092 bayt, 0 bağlantı https://kmyd.hmb.gov.tr/duyuru/2026-kasim-merkezi-yonetim-butce-gerceklesmeleri
+[TAMAM] muhasebat: 5107 bayt, 0 bağlantı https://muhasebat.hmb.gov.tr/merkezi-yonetim-butce-istatistikleri
+[TAMAM] muhasebat_ana: 5107 bayt, 0 bağlantı https://muhasebat.hmb.gov.tr/
+[TAMAM] sgk_aylik: 95362 bayt, 103 bağlantı https://www.sgk.gov.tr/Istatistik/Aylik/42919466-593f-4600-937d-1f95c9e252e6
+[TAMAM] sgk_ana: 80332 bayt, 103 bağlantı https://www.sgk.gov.tr/istatistik/index/6863b1e8-c384-4f46-90c6-511dac2376d2
+    + sgk_ana_1 html 95362 | Ayl&#x131;k &#x130;statistik B&#xFC;ltenleri | https://www.sgk.gov.tr/Istatistik/Aylik/42919466-593f-4600-937d-1f95c9e252e6/
+    + sgk_ana_2 html 95362 | tıklayınız | https://www.sgk.gov.tr/istatistik/aylik/42919466-593f-4600-937d-1f95c9e252e6
+[TAMAM] sbb_kamu: 129559 bayt, 100 bağlantı https://www.sbb.gov.tr/kamu-sektoru-istihdam-sayilari-2026-3-ceyrek/
+    + sbb_kamu_1 html 103701 | Kamu Sektörü İstihdam Sayıları | https://www.sbb.gov.tr/kamu-istihdami/
+    + sbb_kamu_2 xls 17818 |  | https://www.sbb.gov.tr/wp-content/uploads/2026/11/3-Kamu-Sektoru-Istihdam-Sayilari-2026-3.xlsx
+    + sbb_kamu_3 html 129551 | Masaüstü Görünümüne Geç | https://www.sbb.gov.tr/kamu-sektoru-istihdam-sayilari-2026-3-ceyrek/?device=1
+[TAMAM] tuik_dis_ticaret: 3946 bayt, 0 bağlantı https://veriportali.tuik.gov.tr/tr/press/58241
+[TAMAM] tuik_gsyh2: 2201 bayt, 0 bağlantı https://veriportali.tuik.gov.tr/tr/press/58211
+[TAMAM] tuik_yoksulluk: 2201 bayt, 0 bağlantı https://veriportali.tuik.gov.tr/tr/search?q=yoksulluk
+[TAMAM] tuik_saglik: 2201 bayt, 0 bağlantı https://veriportali.tuik.gov.tr/tr/search?q=sa%C4%9Fl%C4%B1k%20harcamalar%C4%B1
+[TAMAM] tuik_gelir: 2201 bayt, 0 bağlantı https://veriportali.tuik.gov.tr/tr/search?q=gelir%20da%C4%9F%C4%B1l%C4%B1m%C4%B1
+[YOK] gib: HTTP 404 https://www.gib.gov.tr/vergi-istatistikleri
+[TAMAM] aile: 173196 bayt, 140 bağlantı https://www.aile.gov.tr/istatistikler/
+    + aile_1 html 164602 | Engelli ve Yaşlı Hizmetleri Genel Müdürlüğü | https://www.aile.gov.tr/projeler/eyhgm-projeler/
+    + aile_2 html 278075 | Engelli ve Yaşlı Hizmetleri Genel Müdürlüğü | https://www.aile.gov.tr/eyhgm
+    + aile_3 html 227215 | Engelli ve Yaşlı Hizmetleri | https://www.aile.gov.tr/yayinlar/raporlar/engelli-ve-yasli-hizmetleri/
+[TAMAM] bkm: 42434 bayt, 114 bağlantı https://bkm.com.tr/raporlar-ve-yayinlar/donemsel-bilgiler/
+    + bkm_1 html 85945 | Kart Sayıları | https://bkm.com.tr/tr/kart-sayilari/
+    + bkm_2 html 67402 | Temassız Kart Sayıları | https://bkm.com.tr/temassiz-kart-sayilari/
+[YOK] narkotik: HTTP 404 https://www.narkotik.pol.tr/turkiye-uyusturucu-raporlari
