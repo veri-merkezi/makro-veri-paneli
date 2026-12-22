@@ -1,50 +1,95 @@
-577 akış, 0 tanesi daha önce işlendi, 577 bekliyor
-  DF_ADNKS_T01: tamam seri=1796 satir=4137 il=1 2.5sn 
-  DF_ADNKS_T02: tamam seri=525 satir=1557 il=1 96.5sn 
-  DF_ADNKS_T03: tamam seri=252 satir=756 il=1 1.6sn 
-  DF_ADNKS_T05: tamam seri=6888 satir=20664 il=1 6.6sn 
-  DF_ADNKS_T06: veri alınamadı seri= satir= il=1 95.0sn ReadTimeout
-  DF_ADNKS_T07: tamam seri=59 satir=177 il=1 1.4sn 
-  DF_ADNKS_T08: tamam seri=492 satir=1476 il=1 1.4sn 
-  DF_ADNKS_T09: tamam seri=6724 satir=20172 il=1 101.1sn 
-  DF_ADNKS_T10: tamam seri=1230 satir=3690 il=1 2.4sn 
-  DF_ADNKS_T12: yapı alınamadı seri= satir= il= sn ReadTimeout
-  DF_ADNKS_T13: tamam seri=438 satir=1287 il=1 1.7sn 
-  DF_ADNKS_T14: tamam seri=648 satir=1944 il=1 1.9sn 
-  DF_ADNKS_T15: tamam seri=180 satir=540 il=1 95.3sn 
-  DF_ADNKS_T16: tamam seri=4920 satir=14760 il=1 5.5sn 
-  DF_ADNKS_T17: yapı alınamadı seri= satir= il= sn ReadTimeout
-  DF_ADNKS_T18: tamam seri=6 satir=18 il=1 1.7sn 
-  DF_ADNKS_T19: tamam seri=3 satir=9 il=1 1.9sn 
-  DF_ADNKS_T20: tamam seri=82 satir=246 il=1 95.3sn 
-  DF_ADNKS_T21: tamam seri=15 satir=45 il=1 1.2sn 
-  DF_ADNKS_T22: yapı alınamadı seri= satir= il= sn ReadTimeout
-  DF_ADNKS_T23: tamam seri=246 satir=738 il=1 1.2sn 
-  DF_ADNKS_T24: tamam seri=492 satir=738 il=1 95.8sn 
-  DF_ADNKS_T25: tamam seri=82 satir=246 il=1 1.2sn 
-  DF_ADNKS_T26: yapı alınamadı seri= satir= il= sn ReadTimeout
-  DF_ADNKS_T27: tamam seri=24 satir=72 il=1 1.2sn 
-  DF_ADNKS_T28: tamam seri=3 satir=9 il=1 1.1sn 
-  DF_ADNKS_T29: tamam seri=164 satir=492 il=1 95.3sn 
-  DF_ADNKS_T30: tamam seri=83 satir=249 il=1 1.7sn 
-  DF_ADNKS_T31: yapı alınamadı seri= satir= il= sn ReadTimeout
-  DF_ADNKS_T32: tamam seri=4903 satir=9693 il=1 5.2sn 
-  DF_ADNKS_T33: tamam seri=4905 satir=9696 il=1 3.8sn 
-  DF_ADNKS_T34: tamam seri=120 satir=1200 il=1 96.4sn 
-  DF_ADNKS_T35: tamam seri=328 satir=984 il=1 1.6sn 
-  DF_ADNKS_T36: yapı alınamadı seri= satir= il= sn ReadTimeout
-  DF_ADNKS_T37: tamam seri=720 satir=2160 il=1 2.1sn 
-  DF_ADNKS_T38: tamam seri=1055 satir=2110 il=1 1.8sn 
-  DF_ADNKS_T4: tamam seri=738 satir=2214 il=1 95.8sn 
-  DF_ALTINSIZ_DTH: tamam seri=177 satir=3658 il=1 1.8sn 
-  DF_ALTINSIZ_ENERJISIZ_DTH: yapı alınamadı seri= satir= il= sn ReadTimeout
-  DF_ALTINSIZ_ENERJISIZ_IHRACAT_BDE: tamam seri=183 satir=3782 il=1 2.2sn 
-  DF_ALTINSIZ_ENERJISIZ_IME: tamam seri=183 satir=3782 il=1 2.0sn 
-  DF_ALTINSIZ_ENERJISIZ_ITHALAT_BDE: tamam seri=186 satir=3844 il=1 96.2sn 
-  DF_ALTINSIZ_IHRACAT_BDE: tamam seri=189 satir=3906 il=1 1.9sn 
-  DF_ALTINSIZ_IME: yapı alınamadı seri= satir= il= sn ReadTimeout
-  DF_ALTINSIZ_ITHALAT_BDE: tamam seri=198 satir=4092 il=1 2.2sn 
-  DF_ALTINSIZ_ITHALAT_ENERJISIZ_ME: tamam seri=186 satir=3844 il=1 2.0sn 
-  DF_ALTINSIZ_ITHALAT_ME: tamam seri=198 satir=4092 il=1 95.5sn 
-Süre doldu, kalanlar sonraki çalışmada işlenecek.
-Özet: {'tamam': 38, 'veri alınamadı': 1, 'yapı alınamadı': 8} | il kırılımlı: 39
+577 akış, 577 iş bekliyor, 6 paralel işçi
+  DF_ADNKS_T03: tamam seri=252 satir=756 bolge=il 1.6sn 
+  DF_ADNKS_T01: tamam seri=1796 satir=4137 bolge=il 2.5sn 
+  DF_ADNKS_T07: tamam seri=59 satir=177 bolge=il 1.4sn 
+  DF_ADNKS_T02: tamam seri=525 satir=1557 bolge=il 96.5sn 
+  DF_ADNKS_T05: tamam seri=6888 satir=20664 bolge=il 6.6sn 
+  DF_ADNKS_T06: veri alınamadı seri= satir= bolge=il 186.7sn ReadTimeout
+  DF_ADNKS_T08: tamam seri=492 satir=1476 bolge= 1.4sn 
+  DF_ADNKS_T09: tamam seri=6724 satir=20172 bolge= 101.1sn 
+  DF_ADNKS_T14: tamam seri=648 satir=1944 bolge=il 1.9sn 
+  DF_ADNKS_T15: tamam seri=180 satir=540 bolge=il 95.3sn 
+  DF_ADNKS_T10: tamam seri=1230 satir=3690 bolge=il 2.4sn 
+  DF_ADNKS_T12: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_ADNKS_T13: tamam seri=438 satir=1287 bolge= 1.7sn 
+  DF_ADNKS_T21: tamam seri=15 satir=45 bolge=il 1.2sn 
+  DF_ADNKS_T16: tamam seri=4920 satir=14760 bolge=il 5.5sn 
+  DF_ADNKS_T20: tamam seri=82 satir=246 bolge=il 95.3sn 
+  DF_ADNKS_T17: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_ADNKS_T22: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_ADNKS_T18: tamam seri=6 satir=18 bolge= 1.7sn 
+  DF_ADNKS_T19: tamam seri=3 satir=9 bolge= 1.9sn 
+  DF_ADNKS_T25: tamam seri=82 satir=246 bolge= 1.2sn 
+  DF_ADNKS_T29: tamam seri=164 satir=492 bolge=il 95.3sn 
+  DF_ADNKS_T23: tamam seri=246 satir=738 bolge= 1.2sn 
+  DF_ADNKS_T27: tamam seri=24 satir=72 bolge=il 1.2sn 
+  DF_ADNKS_T24: tamam seri=492 satir=738 bolge= 95.8sn 
+  DF_ADNKS_T28: tamam seri=3 satir=9 bolge=il 1.1sn 
+  DF_ADNKS_T26: veri alınamadı seri= satir= bolge=il 186.7sn ReadTimeout
+  DF_ADNKS_T32: tamam seri=4903 satir=9693 bolge=il 5.2sn 
+  DF_ADNKS_T30: tamam seri=83 satir=249 bolge=il 1.7sn 
+  DF_ADNKS_T33: tamam seri=4905 satir=9696 bolge= 3.8sn 
+  DF_ADNKS_T38: tamam seri=1055 satir=2110 bolge=il 1.8sn 
+  DF_ADNKS_T34: tamam seri=120 satir=1200 bolge= 96.4sn 
+  DF_ADNKS_T35: tamam seri=328 satir=984 bolge=il 1.6sn 
+  DF_ADNKS_T37: tamam seri=720 satir=2160 bolge= 2.1sn 
+  DF_ADNKS_T4: tamam seri=738 satir=2214 bolge= 95.8sn 
+  DF_ADNKS_T31: veri alınamadı seri= satir= bolge=il 186.7sn ReadTimeout
+  DF_ALTINSIZ_ENERJISIZ_IME: tamam seri=183 satir=3782 bolge=il 2.0sn 
+  DF_ALTINSIZ_ENERJISIZ_IHRACAT_BDE: tamam seri=183 satir=3782 bolge= 2.2sn 
+  DF_ALTINSIZ_DTH: tamam seri=177 satir=3658 bolge= 1.8sn 
+  DF_ALTINSIZ_ENERJISIZ_DTH: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_ADNKS_T36: veri alınamadı seri= satir= bolge=il 186.8sn ReadTimeout
+  DF_ALTINSIZ_ITHALAT_ENERJISIZ_ME: tamam seri=186 satir=3844 bolge=il 2.0sn 
+  DF_ALTINSIZ_ITHALAT_BDE: tamam seri=198 satir=4092 bolge=il 2.2sn 
+  DF_ALTINSIZ_ENERJISIZ_ITHALAT_BDE: tamam seri=186 satir=3844 bolge= 96.2sn 
+  DF_ALTINSIZ_IME: tamam seri=189 satir=1764 bolge=il 95.4sn 
+  DF_ALTINSIZ_IHRACAT_BDE: tamam seri=189 satir=3906 bolge= 1.9sn 
+  DF_ALTINSIZ_ITHALAT_ME: tamam seri=198 satir=4092 bolge= 95.5sn 
+  DF_ANNEYASGR_EGT_C: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_ATIK_BELEDIYE_ARITMA_CAMURU_V1: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_ATIK_BELEDIYE_HIZMET_V1: veri alınamadı seri= satir= bolge=il 186.8sn ReadTimeout
+  DF_ATIK_BERTARAF_GERI_KAZANIM_TESIS_V1: veri alınamadı seri= satir= bolge=il 95.0sn ReadTimeout
+  DF_ATIK_BELEDIYE_ATIKYONETIMI_V1: veri alınamadı seri= satir= bolge=il 191.9sn ReadTimeout
+  DF_ATIK_IMALAT_SANAYI_YONETIM_V1: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_ATIK_IMALAT_SANAYI_ALT_SEKTORLER_V1: veri alınamadı seri= satir= bolge=il 186.8sn ReadTimeout
+  DF_ATIK_IMALAT_SANAYI_GOSTERGELER_V1: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_ATIK_BELEDIYE_HIZMET_YONETIM_GOSTERGE_V1: veri alınamadı seri= satir= bolge=il 186.8sn ReadTimeout
+  DF_ATIK_TERMIK_SANTRALLER_V1: veri alınamadı seri= satir= bolge=il 94.5sn HTTP 404
+  DF_ATIK_MADEN_ISLETMELERI_V1: veri alınamadı seri= satir= bolge=il 186.7sn ReadTimeout
+  DF_ATIK_ORGANIZE_SANAYI_BOLGELERI_V1: veri alınamadı seri= satir= bolge=il 186.7sn ReadTimeout
+  DF_AY_YAYM_ILAN_ADET: veri alınamadı seri= satir= bolge=il 94.4sn HTTP 404
+  DF_AY_TUR_RESM_ILAN_ADET: veri alınamadı seri= satir= bolge=il 186.8sn ReadTimeout
+  DF_BANKA_ISTIHDAM_GOSTERGE: veri alınamadı seri= satir= bolge=il 186.8sn ReadTimeout
+  DF_BD_HIZLI_BUYUYEN_N2_1_C: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_BD_HAYATTA_KALMA_N2_1_C: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_BD_HUKUKI_DOGUM_OLUM_N2_1: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_BD_HUKUK_DURUM_ALL_N2_1_C: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_BD_DOGUM_OLUM_N2_1_C: veri alınamadı seri= satir= bolge=il 186.8sn ReadTimeout
+  DF_BD_DOGUM_TEKNO_DUZEY_N2_1_C: veri alınamadı seri= satir= bolge=il 186.8sn ReadTimeout
+  DF_BD_KURULUS_YIL_N2_1_C: veri alınamadı seri= satir= bolge=il 186.7sn ReadTimeout
+  DF_BD_SEKTOREL_ALL_N2_1_C: veri alınamadı seri= satir= bolge=il 186.7sn ReadTimeout
+  DF_BD_SEKTOREL_HIZLI_BUYUYEN_N2_1_C: veri alınamadı seri= satir= bolge=il 186.8sn ReadTimeout
+  DF_BED_NUFUS_DAGILIM: tamam seri=30 satir=30 bolge=il 94.5sn 
+  DF_BD_SEKTOREL_DOGUM_OLUM_N2_1_C: tamam seri=116 satir=116 bolge=il 94.6sn 
+  DF_BILANCO_BANKA_ISTIHDAM_GOSTERGE: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_BESERI_KALKINMA_ENDEKS: veri alınamadı seri= satir= bolge=il 186.7sn ReadTimeout
+  DF_BILANCO_HESAPLAR_NACEREV2: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_BILANCO_FAKTORING_ISTIHDAM_GOSTERGE: veri alınamadı seri= satir= bolge=il 186.7sn ReadTimeout
+  DF_BILANCO_FINANS_BANKA_ISTIHDAM_GOSTERGE: veri alınamadı seri= satir= bolge=il 186.8sn ReadTimeout
+  DF_BILANCO_KREDI_ISTIHDAM_GOSTERGE: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_BILANCO_FINANS_ISTIHDAM_GOSTERGE: veri alınamadı seri= satir= bolge=il 186.7sn ReadTimeout
+  DF_BILANCO_MENKUL_ISTIHDAM_GOSTERGE: tamam seri=143 satir=143 bolge=il 95.1sn 
+  DF_BILANCO_HESAPLAR_NACEREV21: veri alınamadı seri= satir= bolge=yok 186.7sn ReadTimeout
+  DF_BILISIM_UZMAN: tamam seri=4 satir=4 bolge=il 94.4sn 
+  DF_BILISIM_TEKNOLOJILERI_KULLANIM_T7: veri alınamadı seri= satir= bolge=il 186.8sn ReadTimeout
+  DF_BIYOTEKNOLOJI_EGITIM_DURUMU: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_BILISIM_UZMAN_ALIM: veri alınamadı seri= satir= bolge=il 187.5sn ReadTimeout
+  DF_BIYOTEKNLOJI_TEKNIK_FAALIYET: veri alınamadı seri= satir= bolge=il 186.7sn ReadTimeout
+  DF_BIYOTEKNOLOJI_AR_GE_HARCAMALARI_V2: veri alınamadı seri= satir= bolge=il 186.8sn ReadTimeout
+  DF_BIYOTEK_FAALIYET: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_BIYOTEK_PATENT: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_BIYOTEKNOLOJI_TEKNIK_ARASTIRAN_KULLANAN: veri alınamadı seri= satir= bolge=il 186.7sn ReadTimeout
+  DF_BIYOTEKNOLOJI_IST_URUN_STRATEJI: veri alınamadı seri= satir= bolge=il 186.9sn ReadTimeout
+  DF_BIYOTEKNOLOJI_TICARI_ENGEL: yapı alınamadı seri= satir= bolge= sn ReadTimeout
+  DF_BIYOTEK_UYGULAMA: veri alınamadı seri= satir= bolge=il 0.7sn HTTP 404
