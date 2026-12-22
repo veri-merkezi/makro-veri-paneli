@@ -43,6 +43,12 @@ jobs:
       - name: Panel verisini birleştir
         if: steps.kontrol.outputs.atla != '1'
         run: python merge.py
+      - name: Borç saati verisini hazırla
+        if: steps.kontrol.outputs.atla != '1'
+        continue-on-error: true  # sayaç adımı düşse de panel güncellemesi tamamlansın
+        env:
+          EVDS_API_KEY: ${{ secrets.EVDS_API_KEY }}
+        run: python borc_saati.py
       - name: Değişiklik varsa kaydet
         if: steps.kontrol.outputs.atla != '1'
         run: |
