@@ -1,0 +1,200 @@
+https://ms.hmb.gov.tr/uploads/2024/08/Merkezi-Yonetim-Doviz-Faiz-Yapisi.pdf
+--- s1
+1 
+ 
+İstatistik adı Merkezi Yönetim Döviz Faiz Yapısı 
+Veri: Kapsam, Dönemsellik ve Zamanlılık 
+Kapsam karakteristikleri Çalışmanın amacı: Merkezi yönetim kapsamında gerçekleştirilen iç borç, dış borç, Türk Lirası ve döviz 
+cinsinden, sabit ve değişken faiz yapısından borç stokunun kullanıcılara sunulması amaçlanmaktadır. 
+Verinin tanımı: Merkezi yönetimin iç ve dış borç, Türk Lirası ve döviz cinsinden, sabit ve değişken faiz 
+yapısından borç stokunun yazılı değerini gösteren verilerdir. 
+İstatistiki kavramlar ve tanımlar:  
+a) İç Borç Stoku: Hazine ve Maliye Bakanlığının ödemekle yükümlü olduğu yurtiçi piyasalarda ihraç edilen 
+tahviller ve bonolardan kaynaklanan nakit ve nakit dışı borçların stok tutarıdır.                  
+b) Dış Borç Stoku: Hazine ve Maliye Bakanlığının ödemekle yükümlü olduğu yurt dışı kaynaklı kredi borçları ile 
+uluslararası piyasalarda ihraç edilen tahvillerden kaynaklanan borçların stok tutarıdır.  
+c) TL Stok: Toplam borç stokunun Türk Lirası cinsinden olan bölümünü ifade eder.  
+ç) Döviz Stok: Toplam borç stokunun yabancı para (döviz) cinsinden olan bölümünü ifade eder.  
+d) Sabit: Sabit faizli kuponlu senetleri ifade etmekte olup, sabit nakit akışı sağlayan bir enstrümandır. Söz 
+konusu tahvilin kupon oranı ihracından önce yapılan duyuruda açıklanmakta ve itfa tarihine kadar sabit 
+kalmaktadır.  
+e) Değişken: Değişken faiz oranlarında kupon ödeyen senetleri ifade etmekte olup kupon ödemelerinin 
+değişken olan enstrümanlardır.  
+f) TÜFE’ye Endeksli: TÜFE’ye endeksli senetleri ifade etmekte olup, reel getiri garantisi vermek suretiyle 
+yatırımcılara farklı bir varlık seçeneği sunmaktadır. Senetlerin anapara ödemeleri herhangi bir şekilde değer 
+kaybına uğramamaktadır.  
+Sınıflamalar: 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanununa ekli (I), (II) ve (III) sayılı cetvellerde yer alan 
+kamu idareleri, "Merkezi Yönetim" kapsamının belirlenmesinde kullanılan bir kurumsal sektör listesidir. 
+Kitle: Referans dönemde Türkiye’deki merkezi yönetimdir. 
+Coğrafi kapsam: Tüm Türkiye'dir. 
+Coğrafi düzey: Tüm Türkiye'dir. 
+Sektörel kapsam: 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanununa ekli (I), (II) ve (III) sayılı cetvellerde yer 
+alan kamu idareleri baz alınarak "Merkezi Yönetim Sektörü" için veriler derlenmektedir. 
+Zaman kapsamı: 2003 yılından günümüze kadar olan seri, aylık bazda derlenmektedir. 
+Diğer kapsam: Başka bir kapsam tanımı bulunmamaktadır. 
+Kapsamdaki sınırlılıklar: Herhangi sınırlayıcı bir durum söz konusu değildir. 
+İstatistiki birim: Merkezi yönetimdir. 
+Temel dönem/yıl: Yoktur. 
+Referans dönemi: Yayım tarihinden bir önceki ay sonu itibarıyla. 
+--- s2
+2 
+ 
+Ölçü birimi:  
+Değişken/Gösterge Ölçü Birimi 
+Tüm Değişkenler Milyon TL 
+  
+  
+  
+ 
+Dönemsellik Verinin toplama sıklığı: İstatistiğin üretilmesinde kullanılan idari kayıtlar her bir işlem sonrasında 
+oluşturulmakta olup, istatistiksel veriler ise aylık olarak idari kayıtlardan derlenmektedir. 
+Verinin yayımlama sıklığı: Veriler aylık olarak yayımlanmaktadır. 
+Zamanlılık 
+  
+  
+Yayımlanan her veri için ortalama üretim süresi 
+İlk sonuçların yayımlandığı tarih ile referans döneminin son tarihi arasındaki fark (gün): 20 gün 
+Nihai sonuçların yayımlandığı tarih ile referans döneminin son tarihi arasındaki fark (gün): İstatistikte her ay 
+geçmişe dönük revizyon söz konusu olabilmektedir. 
+Kamuoyunun Bilgiye Erişimi 
+Yayımlama takviminin 
+önceden duyurulması 
+Veri yayımlama takviminin internet adresi:  
+https://www.resmiistatistik.gov.tr   
+https://www.hmb.gov.tr/kamu-finansmani-istatistikleri   
+ 
+Veri dağıtım politikası: Veriler Bakanlığımız internet sayfasının İstatistikler > Kamu Finansmanı İstatistikleri > 
+Merkezi Yönetim Borç İstatistikleri adresinde (https://www.hmb.gov.tr/kamu-finansmani-istatistikleri) 
+yayımlanmaktadır. Ayrıca, aylık periyotlar ile yayımlanan Kamu Borç Yönetimi Raporları'nda (pdf versiyon)  
+(https://www.hmb.gov.tr/kamu-finansmani-raporlari)  kamuoyu ile paylaşılmaktadır.  
+ 
+Eş zamanlı yayımlama 
+  
+Tüm kullanıcılar ile aynı anda paylaşılıp paylaşılmadığı: Veriler tüm kullanıcılar ile aynı anda paylaşılmaktadır. 
+Basın veya diğer belirli kullanıcılar ile özel anlaşmalar kapsamında verinin önceden paylaşılıp paylaşılmadığı: 
+Özel anlaşmalar kapsamında basın veya diğer belirli kullanıcılar ile veriler önceden paylaşılmamaktadır. 
+Bütünlük 
+Resmi istatistiklerin 
+üretilmesine ilişkin 
+şartlar, koşullar ve 
+gizlilik 
+İstatistiklerin toplanması, işlenmesi ve dağıtımına ilişkin sorumluluk: T.C. Hazine ve Maliye Bakanlığı Kamu 
+Finansmanı Genel Müdürlüğü, istatistiğin toplanması, işlenmesi ve dağıtılmasına ilişkin sorumluluğa sahiptir. 
+Veri üreten kuruluşlar ile veri paylaşımı ve koordinasyon: Bu veri ile ilgili özel bir protokol bulunmamaktadır. 
+Bireysel cevaplayıcılara ait verinin gizliliği: 4982 Sayılı Bilgi Edinme Kanununun 23. maddesinde belirtilen 
+ticari sırlar kapsamında değerlendirilen, banka ya da yatırımcı bazındaki bilgiler gizli tutulmaktadır. 
+İstatistik üretimindeki insan kaynağı, mali kaynaklar ve bilişim teknolojisi kaynakları: Resmi istatistik 
+üretiminde görev alan en az 2 personel bulunmaktadır. Veriler Hazine ve Maliye Bakanlığı Bilgi Sistemleri 
+kullanılarak hazırlanmaktadır. İstatistik üretimi için tahsis edilen ayrıca bir ödenek bulunmamaktadır. 
+--- s3
+3 
+ 
+ 
+Kullanıcı ihtiyaçlarının izlenmesi: Temel kullanıcıların veri/bilgi talepleri kayıt altına alınmakta olup, "Kamu 
+Finansmanı İstatistikleri Memnuniyet ve Değerlendirme Anketi" internet üzerinden uygulanmaktadır. 
+Kalite politikası:  Kamu Finansmanı Genel Müdürlüğü, Türk Standartları Enstitüsü tarafından verilen ISO 9001 
+Kalite Yönetim Sistemi belgesine ve merkezi yönetim borç istatistikleri için TÜİK tarafından verilen Resmi 
+İstatistik Kalite Logosuna sahiptir.  
+Bu kalite belgeleri ile ilgili kalite politikaları uygulanmaktadır. 
+Kalitenin izlenmesi: Yayımlanan istatistiklere ilişkin kalite politikalarının iyileştirilmeleri Bakanlığımızca takip 
+edilmektedir.  
+İstatistiklerin yansızlığı: İstatistikler yansız olarak üretilmektedir. 
+Veri kaynakları: Veriler, Hazine ve Maliye Bakanlığı Bilgi Sistemlerinden raporlanmaktadır. 
+ 
+Yöntem: Hazine ve Maliye Bakanlığı Bilgi Sistemleri kullanılarak her bir borca ilişkin stok verileri, borçlu olunan 
+piyasa (iç borç, dış borç), faiz tipi (Sabit, Değişken, TÜFE’ye Endeksli) ve orijinal para birimi (TL, Avro, ABD 
+Doları, Japon Yeni vb.) bilgilerini içerecek şekilde raporlanır. Bu işlemin ardından yabancı para cinsinden 
+borçlar ilgili dönem sonu pariteleri kullanılarak önce Amerikan Dolarına daha sonra ise ilgili dönem sonu 
+Dolar/TL pariteleri kullanılarak Türk Lirasına çevrilir. Tüm verilerin TL karışıklıkları hesaplandıktan sonra söz 
+konusu bilgiler derlenerek İç Borç Stoku, Dış Borç Stoku, TL Stok, Döviz Stok ve Toplam Stok bilgileri bir araya 
+getirilir. Veriler borç stokunun yazılı değerini göstermektedir. 
+ 
+Dağıtım şekilleri: İstatistikler Bakanlık internet sayfasında istatistiksel tablo olarak yayımlanmaktadır.  
+https://www.hmb.gov.tr/kamu-finansmani-istatistikleri   
+Bunun yanı sıra, Bakanlık internet sayfasında Kamu Borç Yönetimi Raporlarında da ilgili istatistiğe yer 
+verilmektedir. 
+https://www.hmb.gov.tr/kamu-finansmani-raporlari   
+İstatistiklerin hatalı yorumlanması ve yanlış kullanımına ilişkin görüş belirtme/tekzip: Basın Kanunu'nun 14. 
+maddesi çerçevesinde istatistiklerin hatalı yorumlanması ve yanlış kullanılması durumunda Bakanlık 
+Makamının talimatıyla tekzip uygulaması devreye sokulmaktadır. Ayrıca, gerek görülen hallerde kamuoyunu 
+aydınlatmak amacıyla basın duyurusu da yapılmaktadır. 
+ 
+İstatistiksel veri toplama, işleme ve dağıtımdaki şartlar ve koşulların açıklanması: İstatistiksel veri toplama, 
+işleme ve dağıtımdaki şartlar istatistiklerin doğru ve zamanında yapılmasına imkân sağlayacak düzeydedir. 
+ 
+Mevsimsel düzeltme: Mevsim ve takvim etkilerinden arındırma söz konusu değildir. 
+İstatistiğin toplanması, işlenmesi ve dağıtılması süreçlerinde bağlayıcı olan mevzuat ve diğer düzenlemeler: 
+1 Sayılı Cumhurbaşkanlığı Kararnamesi Madde 223 – (1)/ğ’de "…borç yönetiminin hesabını tutmak…" ifadesi 
+yer almaktadır. Bununla birlikte 4749 Sayılı Kamu Finansmanı ve Borç Yönetiminin Düzenlenmesi Hakkındaki 
+Kanun iç borçlanma ile ilgili temel açıklamalar, tanım ve kavramlar yer almaktadır.  
+ 
+Yayımlanmadan önce 
+veriye devletin içeriden 
+erişimi 
+Veri yayımlanmadan önce kurum içinde yalnızca veriyi hazırlayan birim verilere erişebilmekte olup, başka bir 
+kurumdan veriye erişim söz konusu değildir. 
+--- s4
+4 
+ 
+İstatistiklerin 
+yorumlanarak 
+yayımlanması 
+Veri yayımlanırken yorumlanmadan yayımlanmaktadır. 
+Yenileme ve yöntemdeki 
+büyük değişikliklerin 
+önceden bildirimi 
+  
+  
+Revizyon takvimi: Revizyon, yayımlanmış herhangi bir istatistiki veri üzerinde daha sonra yapılan 
+güncellemeleri ifade eder.  
+1. Rutin revizyon:  Gecikmeli ulaşan veriler, kaynak ve bağlı verideki değişim, mevsim ve takvim 
+etkilerinden arındırılmış verideki değişimler nedeniyle yapılması muhtemel güncellemeleri 
+kapsamaktadır.  
+2. Ana revizyon: Rutin revizyon dışındaki sınıflama, tanım, hesaplama, kapsam değişiklikleri ve yasal 
+düzenlemelerden kaynaklanan yapılması muhtemel güncellemeleri kapsamaktadır.  
+Hata, yayımlanmış veri ve bilgilerde revizyonlar hariç herhangi bir yanlışlığı ifade eder. 
+1. Düşük düzeyde hata: İstatistiki veri veya bilginin doğru anlamını değiştirmeyen hatayı ifade 
+etmektedir. 
+2. Yüksek düzeyde hata: İstatistiki veri veya bilginin doğru anlamını değiştiren hatayı  ifade etmektedir.  
+Ana revizyonlar ve yüksek düzeyde hatalar istatistik üreten birim tarafından açıklayıcı bilgi niteliği taşıyan basın 
+duyurusuyla ve/veya tabloların dipnotlarında uygun görülmesi halinde kamuoyuna bildirilir. 
+Revizyon, basılı veya elektronik ortamlarda önceden yayımlanmış kitaplara, raporlara ve veriye ait geçmiş 
+haber bültenlerinin ekinde verilen tablolara yansıtılmaz. 
+İlk verinin ve revize edilmiş verinin tanımlanması: İlgili veriler, her ayın 20'si ya da 20'sini takip eden ilk iş 
+günü itibarıyla yayımlanmakta olup, söz konusu veriler nihaidir. Geçmişe dönük revizyon yapılabilmektedir. 
+Metodoloji, veri kaynağı ve istatistiksel tekniklere ilişkin büyük değişikliklerin önceden duyurulup 
+duyurulmadığı: Metodoloji, veri kaynağı ve istatistiksel tekniklere ilişkin büyük değişiklerin söz konusu olması 
+halinde, bu hususlar, açıklayıcı bilgi niteliği taşıyan basın duyurusu ya da yazılı bir metin ile kamuoyuna 
+bildirilir. 
+ 
+Kalite 
+İstatistiklerin 
+hazırlanmasında 
+kullanılan yöntem ve 
+kaynaklara ait 
+dokümantasyonun 
+yayımlanması 
+İstatistiklerin hazırlanmasında kullanılan yöntem ve veri kaynakları yayımlanmaktadır. 
+Bileşen detayının, ilgili 
+veri ile uyumlaştırmanın, 
+kabul edilebilirliğinin 
+güvencesini sağlayan ve 
+istatistiksel çapraz 
+sorguları destekleyen 
+istatistiksel çerçevenin 
+yayımlanması 
+  
+Verinin içsel tutarlılığı: Önceki dönemlerle kontrol edilerek verinin tutarlılığı test edilmektedir. 
+Verinin zamansal tutarlılığı: Veriler, 2003 yılından günümüze kadar aylık olarak yayımlanmaktadır, seride 
+herhangi bir kırılma söz konusu değildir ve zamansal olarak tutarlıdır. 
+Verinin sektörler arası ve alanlar arası tutarlılığı: Kamu Net Borç Stoku, Avrupa Birliği Tanımlı Genel Yönetim 
+Borç Stoku, Türkiye Brüt Dış Borç Stoku raporları ile uyumludur. 
+Notlar 
+Metaverinin son 
+gönderilme tarihi  
+Metaverinin son 
+onaylanma tarihi  
+Metaverinin son 
+güncellenme tarihi 29/08/2024 
+ Resmi İstatistik Metaveri Şablonu, Versiyon 1.2 
+ 

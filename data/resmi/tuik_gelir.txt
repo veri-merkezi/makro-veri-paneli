@@ -1,77 +1,64 @@
- | 
- | 
- | 
- | 
- | 
- | 
- | | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | JavaScript Gerekli
- | Bu web sitesini kullanabilmek iÃ§in tarayÄ±cÄ±nÄ±zda JavaScript'i etkinleÅtirmeniz gerekmektedir.
- | 
- | 
- | JavaScript Required
- | You need to enable JavaScript in your browser to use this website.
- | 
- | 
- | 
+https://veriportali.tuik.gov.tr/tr/search?q=gelir%20da%C4%9F%C4%B1l%C4%B1m%C4%B1
+Giriş Yap
+TR
+İstatistiksel Temalar
+Haber Bültenleri
+Gösterge Panelleri
+Veri Karşılaştırma
+İnfografikler
+SDMX
+Portallar
+Kullanım Kılavuzu
+İhtiyacınız olan veriyi bulun, görüntüleyin ve kullanın
+Filtreler
+Arşiv
+Arşivde Ara
+Ara
 
+"gelir dağılımı" kelimesine ait bir sonuç bulunamadı
 
-=== HAM ===
-<!doctype html>
-<html lang="tr">
+Lütfen farklı bir anahtar kelime deneyin veya filtreleri değiştirin
 
-<head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title></title>
-  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+Erişim
+Kullanım Kılavuzu
+Bilgi Talebi
+Sıkça Sorulan Sorular
+Yasal Uyarı
+Çerez Kullanımı (Cookie)
+İletişim
+Devlet Mahallesi Necatibey Cad. No:114 06420 Çankaya/Ankara
+0 (312) 454 70 00
+ty.tuik.gov.tr
+Bize Ulaşın
 
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-H0JSM1QN0T"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-H0JSM1QN0T');
-  </script>
-  <script type="module" crossorigin src="/assets/index-SETwwOjD.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/toFullyQualifiedUrl-BPmCG_8O.js">
-  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-BWaJ3C7D.js">
-  <link rel="modulepreload" crossorigin href="/assets/vendor-react-DRDiczmg.js">
-</head>
+Türkiye İstatistik Kurumu ©2026 Tüm hakları saklıdır.
 
-<body>
-  <div id="root"></div>
+Sizlere daha iyi hizmet verebilmek için sitemizde çerezlere yer veriyoruz. Çerez politikamız hakkında bilgi edinmek için tıklayınız.
 
-  <noscript>
-    <div style="display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:100vh;padding:20px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
-      <img src="/tuik-siyah-logo.svg" alt="TÃÄ°K Logo" width="200" />
-      <div style="background:white;padding:40px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.1);max-width:500px;text-align:center">
-        <div style="margin-bottom:30px">
-          <h1 style="color:#111;font-size:24px;margin:0 0 12px 0;font-weight:600">JavaScript Gerekli</h1>
-          <p style="color:#333;margin:0;line-height:1.6;font-size:15px">Bu web sitesini kullanabilmek iÃ§in tarayÄ±cÄ±nÄ±zda JavaScript'i etkinleÅtirmeniz gerekmektedir.</p>
-        </div>
-        <div style="border-top:1px solid #e5e7eb;margin:20px 0"></div>
-        <div>
-          <h1 style="color:#111;font-size:24px;margin:0 0 12px 0;font-weight:600">JavaScript Required</h1>
-          <p style="color:#333;margin:0;line-height:1.6;font-size:15px">You need to enable JavaScript in your browser to use this website.</p>
-        </div>
-      </div>
-    </div>
-  </noscript>
-</body>
+Tamam
 
-</html>
+=== BAĞLANTILAR ===
+ | https://www.tuik.gov.tr/
+ | https://veriportali.tuik.gov.tr/tr
+İstatistiksel Temalar | https://veriportali.tuik.gov.tr/tr/statistical-themes
+Haber Bültenleri | https://veriportali.tuik.gov.tr/tr/press-releases
+Veri Karşılaştırma | https://veriportali.tuik.gov.tr/tr/popular-comparisons
+İnfografikler | https://veriportali.tuik.gov.tr/tr/infographics
+Kullanım Kılavuzu | https://veriportali.tuik.gov.tr/tr/manual
+Kullanım Kılavuzu | https://veriportali.tuik.gov.tr/tr/manual
+Bilgi Talebi | https://www.tuik.gov.tr/Kurumsal/Bilgi_Edinme
+Sıkça Sorulan Sorular | https://www.tuik.gov.tr/Kurumsal/Sikca_Sorulan_Sorular
+Yasal Uyarı | https://www.tuik.gov.tr/Kurumsal/Yasal_Uyari
+Çerez Kullanımı (Cookie) | https://www.tuik.gov.tr/Kurumsal/Cerez_Kullanimi
+Devlet Mahallesi Necatibey Cad. No:114 06420 Çankaya/Ankara | https://maps.app.goo.gl/WZ1M6jYrYnRKMq12A
+0 (312) 454 70 00 | tel:+903124547000
+ty.tuik.gov.tr | https://ty.tuik.gov.tr/
+Bize Ulaşın | https://veriportali.tuik.gov.tr/tr/contact-us
+ | https://www.facebook.com/tuikbilgi
+ | https://x.com/tuikbilgi
+ | https://www.instagram.com/tuikbilgi
+ | https://www.linkedin.com/company/tuikbilgi/
+ | https://nsosyal.com/tuikbilgi
+ | https://www.youtube.com/channel/UC-V_n-aPRbjdI9NQ-1JtNrQ
+ | https://www.tuik.gov.tr/Kurumsal/Alo_124
+tıklayınız | https://www.tuik.gov.tr/Kurumsal/Cerez_Kullanimi

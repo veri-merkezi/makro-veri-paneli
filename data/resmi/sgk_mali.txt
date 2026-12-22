@@ -1,0 +1,976 @@
+bc7d0b64-4102-4791-b495-644b42e7d189.xlsx
+--- İçindekiler
+"SOSYAL GÜVENLİK KURUMU AYLIK BÜLTENİ
+MALİ İSTATİSTİKLER
+EYLÜL 2026
+Social Security Instutition Monthly Bulletin, Fiscal Statistics, September 2026"|
+|
+ İÇİNDEKİLER|
+Contents|
+|
+METAVERİ|
+Metadata|
+|METAVERİ - Mali İstatistikler
+|Metadata - Fiscal Statistics
+"BÖLÜM IV
+MALİ İSTATİSTİKLER"|
+"BÖLÜM IV
+MALİ İSTATİSTİKLER"|
+Part IV - Fiscal Statistics|
+Tablo 25|4/a Kapsamındaki Emekli Aylığı Artışları 
+|Pension Levels Of EUSC and Insurable Earnings (4/a)
+Tablo 26.1|4/b (1479) Kapsamındaki Emekli Aylık Artışları 
+|Amount of Premium And Pension of Self Employed Insured Persons Accordong To Law No: 1479
+Tablo 26.2|4/b (2926) Kapsamındaki Emekli Aylığı Artışları 
+|Amount Of Premium And Pension of Self Employed Insured Persons According to Law No: 2926
+Tablo 27|4/c Kapsamındaki Emeklilerin Aylık Artışları
+|Pension Levels of Civil Servants Retireds (4/c)
+Tablo 28|Sosyal Güvenlik Kurumu Gelir Gider Dengesi
+|Revenues and Expenditures  of Social Security Institution
+Tablo 29|Sosyal Güvenlik Kurumu Prim Gelirleri, Emekli Aylığı Ve Sağlık  Ödemeleri
+|Premium Revenues, Pension and Health Payments of Social Security Institution
+Tablo 30|Sosyal Güvenlik Kurumu Gelir Gider Dengesi 
+|Revenues and Expenditures of Social Security Institution
+Tablo 31|Sosyal Güvenlik Kurumu Bütçe Transferleri 
+|Budgetary Transfers to Social Security Institution 
+*Aktüerya ve Fon Yönetimi Daire Başkanlığı tarafından hazırlanmaktadır.|
+İrtibat Telefon|0 (312) 207 87 33
+|0 (312) 207 78 52
+Mail|istatistik@sgk.gov.tr
+
+--- Metaveri
+||
+||
+||
+"METAVERİ - MALİ İSTATİSTİKLER
+Metadata - Fiscal Statistics"||
+||
+||
+||
+Gösterge|Verinin Adı|Tanımı
+MALİ İSTATİSTİKLER|Prim Gelirleri |5510 SK kapsamında uzun ve kısa vadeli sigorta kollarına tabi olanlar ile genel sağlık sigortası kapsamındaki kişilerden kanunun 81. maddesindeki prim oranları karşılığında elde edilen geliri ifade etmektedir.
+|Prim Yapılandırma Gelirleri|"Sigortalıların prim borçları için çıkarılan yapılandırma kanunları kapsamındaki prim gelirleridir.
+"
+|Devlet Katkısı|5510 sayılı kanunun 81. madedesi gereğince devletin, Kurumun ay itibariyle tahsil ettiği maluuluk, yaşlılık ve ölüm sigortaları ile sağlık sigortası primlerinin 1/4'ü oranında Kuruma yaptığı katkıdır.
+|Ek Ödeme|5454 sayılı kanunun 1. maddesi uyarınca gelir ve aylık alanlar ile hak sahiplerine aylık veya gelir olarak her ay ödenen tutarlara göre belirli oranlarda yapılan ek ödemeler için Hazinece Kuruma ödenen tutardır. 
+|Faturalı Ödemeler|"Makam, görev, temsil tazminatları, terör emsal tazminatları, harp malullüğü zamları, emekli ikramiyeleri vb. gibi tutarlardan oluşan faturalı ödemelerin karşılığı olarak Hazinece Kuruma aktarılan tutarlar ile 5510 sayılı kanunun 81 inci maddesi gereğince 4/1/c kapsamındaki sigortalılara bağlanan veya bağlanacak vazife malüllüğü aylıkları ile bunların hak sahiplerine bağlanacak ölüm aylıklarının karşılığı olarak kamu idarelerinin bütçelerinden Kuruma ödeneklerinin %20'si oranında aktarılan ek karşılık tutarlarından oluşmaktadır.
+Faturalı Ödemeler kapsamındaki ödemeler,
+5774 SK kapsamında başarılı sporculara Kurum tarafından yapılan ödemeler, faturası karşılığında iki ay içerisinde Hazineden tahsil edilir.
+926 SK kapsamındaki kadrosuzluk tazminatı ödemeleri  3 aylık devreler halinde Hazineden tahsil edilir.
+2330 SK nakdi tazminat ve aylık bağlanması hakkındaki kanuna göre bağlanan aylıkların tamamı Kurumca ödenir ve faturası karşılığında hazineden tahsil edilir.
+3292 sayılı vatani hizmet tertibi aylıkları hiçbir karşılık ve menfaat gözetmeksizin Türk Vatanına hizmet etmiş Türk vatandaşlarından bu hizmetleri ilgili kamu kurumları tarafından kayıt altına alınmış kişilere ödenen aylıklardır.
+3713 sayılı Terörle Mücadele Kanununa göre kamu görevlilerinden yurtiçinde ve yurtdışında görevlerini ifa ederlerken bu görevlerini yapmalarından dolayı terör eylemlerine muhatap olarak yaralanan, engelli hâle gelen, ölen veya öldürülenler hakkında 2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında Kanun hükümleri uygulanır.
+1005 sayılı kanuna göre Milli mücadeleye iştirak eden ve bu sebeple kendilerine İstiklal Madalyası verilmiş bulunan Türk vatandaşları ile Kore Savaşı ile Kobrıs Barış Harekatına katılmış olan Türk Vatandaşlarına, hayatta bulundukları sürece, vatani hizmet tertibinden aylık bağlanır.
+2913 sayılı kanun kapsamına giren sporculara, kırk yaşını doldurdukları tarihte başlamak üzere; bunların ölümleri halinde, aile fertlerine, Vatani Hizmet Tertibinden Aylık Alanların Aylıklarının Yükseltilmesi Hakkında Kanun hükümlerine göre aylık bağlanır.
+5434 Sayılı kanun Ek 79. maddesine göre  şehit ve malûllerin çocuklarına; ilköğretim öğrencileri için (1250), lise öğrencileri için (1875) ve yüksek öğrenim öğrencileri için (2500) gösterge rakamlarının memur aylık katsayısı ile çarpımı sonucu bulunacak tutar kadar her ay eğitim ve öğretim yardımı yapılır.
+5510 sayılı kanunun ek 18. maddesi gereğince bu kanun kapsamında  gelir ve aylık ödemesi yapılanlara ödemenin yapılacağı tarihte gelir ve aylık alma şartıyla, Ramazan Bayramı ve Kurban Bayramında Kanunda belirtilen tutarda bayram ikramiyesi ödenir. "
+|Diğer Gelirler|Kurumca tahsil edilen idari para cezaları, faiz gelirleri, taşınır ve taşınmaz gelirleri, kira gelirleri ve katılım payları gibi gelirlerden oluşmaktadır.
+|Emekli Aylıkları|5510 sayılı kanunun  kapsamında sigortalı veya hak sahiplerine yapılan malüllük, yaşlılık ve ölüm aylıkları ile sürekli iş göremezlik ödemelerini ifade etmektedir.
+|Sigorta Ödemeleri|5510 sayılı kanunun sigortalıya veya hak sahiplerine ödenen emzirme, cenaze ve evlenme yardımları ile geçici iş göremezlik ödeneğinden oluşmaktadır.
+|Sağlık Giderleri|Kurumun 5510 sayılı kanun kapsamında yaptığı ilaç, tedavi, yolluk, tıbbi malzeme ve optik gibi ödemeleri içermektedir.
+|Yönetim Gideri|Kurumca yapılan personel ödemeleri ile idame giderlerinden oluşmaktadır.
+|Yatırım Gideri|Kurum için yapılan yatırımlara ilişkin ödemelerden oluşmaktadır.
+|Diğer Giderler|Emekli aylıkları, sağlık giderleri, sigorta ödemeleri, ek ödeme ve faturalı ödemeler ile yönetim ve yatırım giderleri dışındaki Kurumca yapılan diğer ödemeleri kapsamaktadır.
+|Bütçe Transferleri|Ek ödeme transferi, faturalı ödemeler, devlet katkısı, ödeme gücü olmayanların GSS primi ve teşvikler kapsamında Kuruma aktarılan tutar ile açık finansmanından oluşmaktadır.
+|Açık Finansmanı|Bütçe transferi kapsamında, Kurum açığı için Hazine tarafından aktarılan tutardır.
+|  Teşvikler|"
+İlgili kanunlarca ;
+5510 sayılı kanunun 81inci maddesi uyarınca 4(a) sigortalıları için puan teşviği (uygulama yıllarına göre 5 puan/4puan/2 puan),
+5510 sayılı kanunun 81inci maddesi uyarınca 4(a) sigortalıları için 5 puan teşviği (imalat sektörü için),
+5510 sayılı kanunun 81inci maddesi uyarınca 4(b) sigortalıları için 5 puan teşviği, 
+5510 sayılı kanunun 81inci maddesi uyarınca yurt dışına götürülen sigortalılar için 5 puan teşviği,
+5510 sayılı kanunun 81/1/k  maddesi uyarınca 4(b) sigortalıları için uygulanan genç girişimci teşviği,
+5510 sayılı kanunun 81/2 maddesi uyarınca 4(a) sigortalıları için 6 puanlık bölgesel istihdam teşviği,
+5510 sayılı kanunun Ek 2 maddesi uyarınca yatırımlarda devlet yardımı teşviği,
+5510 sayılı kanunun Geçici 68, Geçici 71 inci maddeleri uyarınca işveren desteği,
+5510 sayılı kanunun Geçici 112 maddesi gereği 2026 yılı Asgari Ücret desteği,
+4447 sayılı kanunun 50 maddesi uyarınca işsizlik ödeneği alanların istihdamı halinde prim teşviği,
+4447 sayılı kanunun Ek 4 maddesi uyarınca çok tehlikeli sınıfta yer alan işyerlerinde işsizlik sigortası prim teşviği,
+4447 sayılı kanunun Geçici 10 maddesi uyarınca genç, kadın ve mesleki belge sahibi olan sigortalılar için sigorta primi teşviği,
+4857 sayılı kanunun 30 maddesi uyarınca engelli teşviği,
+6331 sayılı kanunun 7 maddesi gereği İş Sağlığı ve Güvenliği hizmetlerinin desteklenmesi teşviği,
+5225 sayılı kanunun 5 maddesi uyarınca kültür ve turizm yatırımları teşviği,
+5746 sayılı kanunun 3 maddesi uyarınca Ar-Ge yatırımları teşviği,
+2828 sayılı kanunun Ek 1 maddesi uyarınca sosyal hizmetler kapsamındaki sigortalılar için uygulanan teşvik,
+3294 sayılı kanunun Ek 5 maddesi uyarınca sosyal yardım kapsamındaki sigortalılar için uygulanan teşvik,
+kapsamaktadır.
+
+
+
+
+
+
+
+
+"
+|Ödeme Gücü Olmayanların GSS Primi|5510 sayılı kanunun 60/1/c. maddesi kapsamındakiler için Aile ve Sosyal Hizmetler Bakanlığı tarafından ödenen genel sağlık sigortası primleridir.
+
+--- Bölüm IV
+""
+""
+""
+""
+""
+""
+BÖLÜM IV
+""
+""
+PART IV
+""
+""
+MALİ İSTATİSTİKLER
+""
+""
+""
+ FISCAL STATISTICS
+
+--- 25-4-a Emekli Aylığı
+|||||||||||||
+|||||||||||||
+TABLO 25- 4/1-a KAPSAMINDAKİ EMEKLİ AYLIĞI ARTIŞLARI |||||||||||||
+Table 25- Pension Levels Of EUSC and Insurable Earnings (4/a)|||||||||31.12.1999 tarihinde gösterge sistemine göre bağlanan aylıklar baz alınmıştır.||||TL
+"Yıl/ Dönem
+Year/Period"|"Emekli Aylığı    
+Pension "||||||||"Dönemler
+Periods               "|"Prime Esas Kazanç
+Insurable Earnings"|||
+|"Asgari Emekli
+ Aylığı                             Minimum Pension"|"Artış 
+Yüzdesi
+Percentage Increase"||"Azami Emekli
+ Aylığı                    Maximum Pension"|"Artış 
+Yüzdesi 
+Percentage Increase"||"Ortalama Emekli 
+Aylığı (Yıllık) 
+Average Pension (Per Annum)"|"Yıllık Artış 
+Yüzdesi 
+ Percentage Increase Per Annum"||"Alt Sınır              Lower Limit
+"|"Artış 
+Yüzdesi 
+Percentage Increase"|"Üst Sınır
+Upper Limit
+"|"Artış 
+Yüzdesi 
+ Percentage Increase"
+||"6 Aylık   
+ 6 Months "|"Yıllık    
+Per Annum"||"6 Aylık   
+ 6 Months "|"Yıllık  
+Per Annum"|||||||
+"2000 Ocak-Haziran
+         January - June"|89|||168.6| || ||01.01.2000-31.03.2000|120||360|
+"        Temmuz-Aralık
+        July - December"|119.1|0.3382022471910111||214.2|0.2704626334519573||133.3||01.04.2000-31.07.2000|150|0.25|450|0.25
+"2001 Ocak-Haziran
+         January - June"|121.9|0.02350965575146935||250.9|0.1713352007469655||||01.08.2000-31.03.2001|150|0|600|0.33333333333333326
+"        Temmuz-Aralık
+        July - December"|196|0.6078753076292043|0.6456759026028549|414.6|0.652451175767238|0.935574229691877|219.9|0.6496624156039008|01.04.2001-31.03.2002|210|0.3999999999999999|1050|0.75
+"2002 Ocak - Haziran
+          January-June"|216.4|0.10408163265306136| |416.4|0.004341534008682979| |||01.04.2002-30.06.2002|277.9|0.32333333333333325|1389.4|0.3232380952380953
+"        Temmuz-Aralık
+         July - December"|239.7|0.10767097966728278|0.22295918367346923|461.9|0.1092699327569644|0.11408586589483827|288.5|0.31195998180991347|01.07.2002-31.03.2003|327.6|0.17884130982367785|1637.9|0.17885418166114864
+"2003 Ocak-Haziran
+         January - June"|332|0.3850646641635378| |535.3|0.15890885473046112| |||01.04.2003-30.06.2003|393.1|0.1999389499389499|1965.5|0.2000122107576774
+"        Temmuz-Aralık
+        July - December"|332|0|0.3850646641635378|574.7|0.07360358677377188|0.2442087031825071|370.5|0.2842287694974004|01.07.2003-31.12.2003|458|0.16509793945560913|2290.1|0.1651488170948867
+"2004 Ocak - Haziran
+          January-June"|364.8|0.0987951807228915| |652.4|0.13520097442143708| | | |01.01.2004-30.06.2004|549.6|0.19999999999999996|2748.2|0.2000349329723592
+"        Temmuz-Aralık
+         July - December"|400.8|0.09868421052631571|0.20722891566265056|717.1|0.09917228694052738|0.24778145119192607|451.2|0.21781376518218631|01.07.2004-31.12.2004(*)|444.2||2887|
+"2005 Ocak-Haziran
+         January - June"|424.6|0.05938123752495006| |759.9|0.059684841723608884| |||01.01.2005-31.12.2005|488.7|0.10018009905447989|3176.6|0.10031174229303774
+"        Temmuz-Aralık
+        July - December"|449.8|0.05934997644842199|0.12225548902195604|805.2|0.05961310698776168|0.12285594756658758|510.5|0.13142730496453914|||||
+"2006 Ocak - Haziran
+          January-June"|463.1|0.02956869719875499| |829.2|0.02980625931445613| | | |01.01.2006-31.12.2006|531|0.08655616942909772|3451.5|0.08653906692690305
+"        Temmuz-Aralık
+         July - December"|476.9|0.029799179442884904|0.060248999555357896|865.2|0.04341534008683068|0.07451564828613999|543.8|0.06523016650342783|||||
+"2007 Ocak-Haziran
+         January - June"|500.5|0.04948626546445811| |908.3|0.04981507165973165| | | |01.01.2007-30.06.2007|562.5|0.05932203389830515|3656.3|0.05933652035346948
+"        Temmuz-Aralık
+        July - December"|526.5|0.051948051948051965|0.10400503250157267|943.2|0.03842342838269297|0.09015256588072118|604.8|0.11217359323280629|01.07.2007-31.12.2007|585|0.040000000000000036|3802.5|0.03998577797226699
+"2008 Ocak - Haziran
+          January-June"|536.9|0.01975308641975304| |962|0.0199321458863444| | | |01.01.2008-30.06.2008|608.4|0.040000000000000036|3954.6|0.040000000000000036
+"        Temmuz-Aralık
+         July - December"|575.3|0.07152169864034263|0.09268755935422601|1030.9|0.07162162162162167|0.0929813401187447|663.1|0.09639550264550278|01.07.2008-31.12.2008|638.7|0.04980276134122308|4151.6|0.04981540484499081
+"2009 Ocak-Haziran
+         January - June"|597.4|0.03841474013558144| |1070.5|0.03841303715200306| |||01.01.2009-30.06.2009|666|0.04274307186472526|4329|0.042730513536949566
+"        Temmuz-Aralık
+        July - December"|608.3|0.018245731503180318|0.05736137667304009|1090.1|0.018309201307800116|0.057425550489863086|692.3|0.04403559040868643|01.07.2009-31.12.2009|693|0.04054054054054057|4504.5|0.04054054054054057
+"2010 Ocak - Haziran
+          January-June"|668.3|0.09863554167351629| |1150.1|0.05504082194294102| | | |01.01.2010-30.06.2010|729|0.051948051948051965|4738.5|0.051948051948051965
+"        Temmuz-Aralık
+         July - December"|692.3|0.03591201556187351|0.1380897583429228|1191.4|0.03590992087644573|0.09292725438033234|782.4|0.13014589050989467|01.07.2010-31.12.2010|760.5|0.043209876543209846|4943.3|0.04322042840561369
+"2011 Ocak-Haziran
+         January - June"|752.3|0.08666762964032926| |1251.4|0.050360919926137226| | | |01.01.2011-30.06.2011|796.5|0.047337278106508895|5177.3|0.0473367993041085
+"        Temmuz-Aralık
+        July - December"|782.4|0.040010634055563044|0.13014589050989467|1301.4|0.03995525011986567|0.09232835319791843|885.4|0.13164621676891608|01.07.2011-31.12.2011|837|0.05084745762711873|5440.5|0.05083730902207706
+"2012 Ocak - Haziran
+          January-June"|835.5|0.06786809815950923| |1389.8|0.0679268480098354| | | |01.01.2012-30.06.2012|886.5|0.05913978494623651|5762.3|0.059148975278007665
+"        Temmuz-Aralık
+         July - December"|851.8|0.019509275882704902|0.08870143149284249|1416.9|0.019499208519211386|0.08875057630244343|964.2|0.08899932234018526|01.07.2012-31.12.2012|940.5|0.060913705583756306|6113.3|0.06091317703000532
+"2013 Ocak-Haziran
+         January - June"|887.1|0.041441652970180876| |1804.7|0.2736960971134166| |||01.01.2013-30.06.2013|978.6|0.040510366826156385|6360.9|0.040501856607723985
+"        Temmuz-Aralık
+        July - December"|922.5|0.0399053094352384|0.08300070439070217|1876.9|0.04000664930459363|0.3246524101912627|||01.07.2013-31.12.2013|1021.5|0.043838136112814174|6639.8|0.04384599663569633
+"2014 Ocak - Haziran
+          January-June"|952.7|0.032737127371273766| |1938.3|0.03271351696947078| |||01.01.2014-30.06.2014|1071|0.048458149779735615|6961.5|0.04845025452573859
+"        Temmuz-Aralık
+         July - December"|1007|0.056995906371365646|0.09159891598915992|2048.8|0.057008718980550155|0.09158719164579887|||01.07.2014-31.12.2014|1134|0.05882352941176472|7371|0.05882352941176472
+"2015 Ocak-Haziran
+         January - June"|1030.4|0.023237338629592985| |2096.5|0.023281921124560734| |||01.01.2015-30.06.2015|1201.5|0.059523809523809534|7809.8|0.05953059286392626
+"        Temmuz-Aralık
+        July - December"|1100|0.06754658385093149|0.09235352532274077|2196.3|0.04760314810398292|0.07199336196798134|||01.07.2015-31.12.2015|1273.5|0.059925093632958726|8277.8|0.05992470997976884
+"2016 Ocak - Haziran
+          January-June"|1242.5|0.12954545454545463| |2381.1|0.0841415107225787| |||01.01.2016-31.12.2016|1647|0.29328621908127217|10705.5|0.2932784073062893
+"        Temmuz-Aralık
+         July - December"|1287.6|0.0362977867203218|0.17054545454545456|2467.6|0.036327747679643974|0.1235259299731366|||||||
+"2017 Ocak-Haziran
+         January - June"|1348.5|0.04729729729729737| |2584.3|0.04729291619387266| |||01.01.2017-31.12.2017|1777.5|0.0792349726775956|13331.3|0.24527579281677636
+"        Temmuz-Aralık
+        July - December"|1427.8|0.05880608083055239|0.10888474681578142|2736.5|0.058894091243276714|0.10897228075863197|||||||
+"2018 Ocak - Haziran
+          January-June"|1509.1|0.056940748003922126| |2892.2|0.056897496802484904| |||01.01.2018-31.12.2018|2029.5|0.14177215189873427|15221.3|0.14177162017207623
+"        Temmuz-Aralık
+         July - December"|1647.5|0.09171029090186211|0.15387309146939354|3157.4|0.09169490353364229|0.15380961081673683|||||||
+"2019 Ocak-Haziran
+         January - June"|1815.4|0.10191198786039468| |3479.1|0.1018876290618862| |||01.01.2019-31.12.2019|2558.4|0.26060606060606073|19188|0.26060191967834556
+"        Temmuz-Aralık
+        July - December"|1906.4|0.05012669384157764|0.15714719271623667|3653.5|0.050127906642522424|0.15712294926205095|||||||
+"2020 Ocak - Haziran
+          January-June"|2030.3|0.06499160721779251||3890.9|0.06497878746407548||||01.01.2020-31.12.2020|2943|0.15032833020637892|22072.5|0.15032833020637892
+"        Temmuz-Aralık
+        July - December"|2147.04225|0.05750000000000011|0.1262286246328157|4114.62675|0.05750000000000011|0.12621506774326008|||||||
+"2021 Ocak - Haziran
+          January-June"|2326.7496863250003|0.08370000000000011||4459.021008975001|0.08370000000000011||||01.01.2021-31.12.2021|3577.5|0.21593611960584447|26831.4|0.21593611960584447
+"        Temmuz-Aralık
+        July - December"|2523.3600348194627|0.08450000000000002||4835.808284233389|0.08450000000000002|0.17527265000000014|||||||
+"2022 Ocak - Haziran
+          January-June"|3166.0598356879796|0.2546999999999999||6067.488654227633|0.2546999999999999||||01.01.2022-30.06.2022|5004|0.39835126449629743|37530|0.3987421384
+"        Temmuz-Aralık
+        July - December"|4506.886176101839|0.4235||8637.070099293034|0.42349999999999977|0.7860654499999997|||01.07.2022 - 31.12.2022|6471|0.29316546762589923|48532.5|0.29316546762589923
+"2023 Ocak - Haziran
+          January-June"|5858.952028932391|0.3||11228.191129080946|0.3||||01.01.2023-31.12.2023| 10.008,0|0.5465924895688457|75060|0.5465924895688457
+"        Temmuz-Aralık
+        July - December"|7323.7|0.25||14035.24|0.25|0.6250001260437632|||01.07.2023 - 31.12.2023|13414.5|0.34|100608.75|0.34
+"2024 Ocak - Haziran
+          January-June"|10930.622249999999|0.4925||20947.595699999998|0.4925||||01.01.2024-31.12.2024|20002.5|0.49111036564911115|150018.9|0.49111036564911115
+"        Temmuz-Aralık
+        July - December"|13633.765132424998|0.2473||26127.93611661|0.2473||||||||
+"2025 Ocak - Haziran
+          January-June"|15781.083140781935|0.1575||30243.086054976073|0.1575||||01.01.2025-31.12.2025|26005.5|0.300112485939258|195041.4|0.300112485939258
+"        Temmuz-Aralık
+        July - December"|18411.789700350284|0.16670000000000007||35284.60850034059|0.1667000000000003||||||||
+"2026 Ocak - Haziran
+          January-June"|20656.85|0.12193601687765332||39585.8|0.12189993548087386||||01.01.2026-31.12.2026|33030|0.2701159370133241|247725|0.2701149602084481
+"        Temmuz-Aralık
+        July - December"|24325.5|0.1776||46616.24|0.1776||||||||
+"NOT: 1- 2002 yılına kadar aylıklar her ay TÜFE ile artırıldığı için, 2002 yılında Ocak-Haziran ve Temmuz-Aralık dönemlerinde asgari ve ortalama aylıklar 6 aylık ortalama olarak alınmıştır.
+         2-2006 yılından itibaren olan aylıklara SYZ (4,69 TL) dahil ve ek ödeme dahil değildir."|||||||||||||
+        (*) 06/07/2004  tarihindeki 25514 sayılı Resmi Gazete ile prime esas kazanç alt sınırı ile brüt asgari ücret tutarı eşitlenmiştir.  |||||||||||||
+*Aylıklar, 5510 Sayılı Kanunun Ek 19 uncu maddesine göre 2023 Nisan ödeme dönemi itibariyle ek ödeme hariç 7.211,54 TL, ek ödeme dahil 7.500,00 TL olarak ödenmektedir.|||||||||||| |
+|||||||||||||
+||||||||||| | |
+|||||||||||||
+||||||||||| | |
+||||||||||| ||
+
+--- 26-4-b Emekli Aylığı
+"SOSYAL GÜVENLİK KURUMU AYLIK BÜLTENİ
+MALİ İSTATİSTİKLER
+ŞUBAT 2023
+Social Security Instutition Monthly Bulletin, Fiscal Statistics, February 2023"||||||||||||||||
+||||||||||||||||
+TABLO 26.1 - 4/1-b (1479) KAPSAMINDAKİ EMEKLİ AYLIK ARTIŞLARI ||||||||||||||||
+Table 26.1 - Amount of Premıum And Pension of Self Employed Insured Persons Accordong To Law No: 1479|||||||||31.12.1999 tarihinde  bağlanan aylıklar baz alınmıştır.|||||||TL.
+"Yıl/ Dönem
+Year/Period"|"Emekli Aylığı     
+Pension "||||||||||||"Prim Miktarı    
+Contribution Amount  "|||
+|"Basamak
+Step"||||"6 Aylık Artış Yüzdesi 
+Percentage change over previous six monthly period"||||"Yıllık Artış Yüzdesi
+Percentage change over previous year"||||"Basamak
+Step"|||
+|||||"Basamak
+Step"||||"Basamak
+Step"|||||||
+|1|6|12|24.0|1|6.0|12.0|24.0|1|6.0|12.0|24.0|1|6.0|12.0|24
+"2000 Temmuz-Aralık
+         July - December"|70.1|91.2|119.2|300.7||||||||||||
+"2001 Ocak-Haziran
+         January - June"|86.2|112.7|147.8|375.3|0.22967189728958645|0.2357456140350877|0.23993288590604034|0.24808779514466253|||||47.6|55.0|69.8|182.4
+"        Temmuz-Aralık
+        July - December"|112.8|148|194.7|497.6|0.30858468677494194|0.31322094055013305|0.3173207036535857|0.32587263522515325|0.6091298145506421|0.6228070175438596|0.6333892617449663|0.6548054539408049|47.6|55.0|69.8|182.4
+"2002 Ocak - Haziran
+          January-June"|124.5|169.5|223.2|553.3|0.10372340425531917|0.14527027027027026|0.14637904468412943|0.11193729903536963|||||74|83.8|105.6|275.8
+"        Temmuz-Aralık
+         July - December"|137.7|195.7|258|663.1|0.10602409638554208|0.15457227138643062|0.1559139784946237|0.19844568949936758|0.22074468085106375|0.3222972972972972|0.3251155624036981|0.332596463022508|87.2|98.8|124.5|325.1
+"2003 Ocak-Haziran
+         January - June"|185.7|235.4|299.8|723.6|0.3485838779956427|0.20286152273888614|0.16201550387596902|0.09123812396320313|||||104.7|118.6|149.4|390.1
+"        Temmuz-Aralık
+        July - December"|248.7|295.7|358|795.5|0.33925686591276255|0.2561597281223449|0.19412941961307534|0.09936428966279709|0.8061002178649238|0.510986203372509|0.3875968992248062|0.19966822500377013|121.9|138.2|174.0|454.5
+"2004 Ocak - Haziran
+          January-June"|272.9|324.7|393.2|874.6|0.09730599115400076|0.09807237064592493|0.09832402234636868|0.09943431803896922|||||146.3|165.8|208.8|545.4
+"        Temmuz-Aralık
+         July - December"|299.7|356.6|432|961.7|0.09820447050201545|0.09824453341546054|0.098677517802645|0.0995883832609193|0.20506634499396864|0.20595197835644247|0.20670391061452514|0.20892520427404154|146.3|165.8|208.8|545.4
+"2005 Ocak-Haziran
+         January - June"|323.2|384.6|466.1|1038.2|0.07841174507841175|0.07851934941110487|0.07893518518518523|0.07954663616512425|||||161|182.4|229.7|600
+"        Temmuz-Aralık
+        July - December"|348.5|414.9|493.7|1080.0|0.07827970297029707|0.07878315132605292|0.05921476078094822|0.04026199190907335|0.16282949616282955|0.1634885025238361|0.14282407407407405|0.12301133409587184|161|182.4|229.7|600
+"2006 Ocak - Haziran
+          January-June"|358.8|427.2|508.4|1112.2|0.02955523672883791|0.029645697758496053|0.029775167105529653|0.029814814814814856|||||174.9|198.2|249.6|651.9
+"        Temmuz-Aralık
+         July - December"|374.2|445.6|530.4|1160.6|0.04292084726867329|0.04307116104868922|0.043273013375295044|0.04351735299406569|0.07374461979913914|0.07399373342974222|0.07433664168523392|0.07462962962962955|174.9|198.2|249.6|651.9
+"2007 Ocak-Haziran
+         January - June"|392.7|467.6|556.5|1218.4|0.04943880277926243|0.04937163375224416|0.04920814479638014|0.049801826641392544|||||185.3|210.0|264.4|690.6
+"        Temmuz-Aralık
+        July - December"|407.6|485.5|577.9|1265.4|0.03794244970715568|0.0382805816937553|0.03845462713387238|0.03857518056467498|0.08925708177445225|0.08954219030520641|0.08955505279034691|0.09029812166120989|192.7|218.4|275.0|718.2
+"2008 Ocak - Haziran
+          January-June"|415.8|495.2|589.4|1290.7|0.0201177625122669|0.019979402677651883|0.019899636615331374|0.019993677888414694|||||200.4|227.1|286.0|746.9
+"        Temmuz-Aralık
+         July - December"|445.7|530.8|631.8|1383.2|0.07190957190957185|0.0718901453957996|0.0719375636240244|0.0716665375377702|0.09347399411187429|0.0933058702368691|0.09326873161446614|0.09309309309309305|         (*)|||
+"2009 Ocak-Haziran
+         January - June"|462.3|551.2|656|1436.4|0.037244783486650265|0.038432554634514116|0.03830326052548282|0.03846153846153849||||||||
+"        Temmuz-Aralık
+        July - December"|470.7|561.3|668.1|1462.6|0.01817001946787795|0.018323657474600703|0.018445121951219546|0.0182400445558339|0.056091541395557554|0.05746043707611154|0.05745489078822423|0.05740312319259678||||
+"2010 Ocak - Haziran
+          January-June"|530.7|621.3|728.1|1530.2|0.12746972594008935|0.10689470871191876|0.08980691513246519|0.046219061944482526||||||||
+"        Temmuz-Aralık
+         July - December"|549.8|643.6|754.2|1585.2|0.03599020162050105|0.03589248350233393|0.03584672435105071|0.035943013985099984|0.16804758869768424|0.14662390878318204|0.1288729232150876|0.08382332831943125||||
+"2011 Ocak-Haziran
+         January - June"|609.8|703.6|814.2|1648.6|0.10913059294288834|0.09322560596643878|0.07955449482895784|0.0399949533181932||||||||
+"        Temmuz-Aralık
+        July - December"|634.2|731.7|846.8|1714.5|0.04001311905542816|0.039937464468448015|0.04003930238270684|0.03997331068785642|0.15351036740632976|0.13688626476072097|0.1227791036860248|0.08156699470098407||||
+"2012 Ocak - Haziran
+          January-June"|677.2|781.4|904.3|1830.9|0.06780195521917376|0.06792401257345897|0.06790269248937175|0.06789151356080496||||||||
+"        Temmuz-Aralık
+         July - December"|690.4|796.6|921.9|1866.6|0.019492025989367882|0.019452265165088363|0.019462567731947388|0.019498607242339733|0.08861557868180374|0.08869755364220305|0.08868682097307513|0.0887139107611548||||
+"2013 Ocak-Haziran
+         January - June"|719|829.6|960.1|1944.2|0.04142526071842414|0.041426060758222444|0.041436164442998205|0.04157291331833287||||||||
+"        Temmuz-Aralık
+        July - December"|747.8|862.8|998.5|2022.0|0.040055632823365724|0.04001928640308574|0.03999583376731588|0.0400164592120152|0.08314020857473925|0.08310318855134312|0.0830892721553314|0.08325297332047578||||
+"2014 Ocak - Haziran
+          January-June"|772.2|891|1031.1|2088.1|0.032629045199251264|0.03268428372739922|0.032648973460190196|0.03269040553907018||||||||
+"        Temmuz-Aralık
+         July - December"|816.2|941.8|1089.9|2207.1|0.056980056980056974|0.05701459034792363|0.05702647657841159|0.0569896077774053|0.09146830703396643|0.09156235512285582|0.0915373059589385|0.0915430267062314||||
+"2015 Ocak-Haziran
+         January - June"|835.3|963.7|1115.3|2258.5|0.023401127174711968|0.023253344659163403|0.02330489035691335|0.023288478093425803||||||||
+"        Temmuz-Aralık
+        July - December"|975|1100|1168.4|2366.1|0.167245301089429|0.1414340562415689|0.04761050838339473|0.04764224042506084|0.1945601568243077|0.167976215757061|0.07202495641802|0.0720402337909474||||
+"2016 Ocak - Haziran
+          January-June"|1112.6|1242.5|1313.5|2557.4|0.14112820512820504|0.12954545454545455|0.12418692228688796|0.08085034444867088||||||||
+"        Temmuz-Aralık
+         July - December"|1153|1287.6|1361.1|2650.2|0.03631134280064722|0.036297786720321856|0.03623905595736575|0.036286853835927|0.18256410256410258|0.17054545454545447|0.16492639507018128|0.12007100291619116||||
+"2017 Ocak-Haziran
+         January - June"|1207.6|1348.5|1425.5|2775.6|0.047354726799653|0.04729729729729737|0.047314671956505835|0.04731718360878428||||||||
+"        Temmuz-Aralık
+        July - December"|1278.6|1428|1509.6|2939.4|0.05879430274925473|0.058954393770856504|0.058996843212907685|0.05901426718547348|0.10893321769297477|0.10904007455731601|0.10910293145250166|0.10912383971021065||||
+"2018 Ocak - Haziran
+          January-June"|1351.4|1509.3|1595.5|3106.7|0.05693727514468965|0.05693277310924367|0.0569024907260202|0.05691637749200508||||||||
+"        Temmuz-Aralık
+         July - December"|1475.3|1647.7|1741.8|3391.5|0.09168269942282067|0.09169813820976618|0.09169539329363834|0.09167283612836778|0.15384013765055535|0.15385154061624653|0.15381558028616857|0.15380689936721775||||
+"2019 Ocak-Haziran
+         January - June"|1625.6|1815.5|1919.3|3737.1|0.10187758422015858|0.10183892698913634|0.10190607417613963|0.1019018133569217||||||||
+"        Temmuz-Aralık
+        July - December"|1707|1906.5|2015.5|3924.4|0.05007381889763785|0.0501239328008813|0.05012244047308917|0.05011907628910123|0.1570528028197655|0.15706742732293497|0.15713629578596858|0.15712811440365623||||
+"2020 Ocak - Haziran
+          January-June"|1818|2030.4|2146.5|4179.4|0.06502636203866433|0.06498819826907952|0.06499627883899776|0.06497808582203637||||||||
+"        Temmuz-Aralık
+         July - December"|1922.535|2147.148|2269.9237500000004|4419.7155|0.057500000000000044|0.05750000000000002|0.057500000000000176|0.05750000000000015|0.12626537785588757|0.1262250196695516|0.12623356487224033|0.12621432575680364||||
+"2021 Ocak - Haziran
+          January-June"|2083.4511795000003|2326.8642876000004|2459.9163678750006|4789.645687350001|0.08370000000000011|0.0837000000000001|0.08370000000000007|0.08370000000000018||||||||
+"        Temmuz-Aralık
+         July - December"|2259.5028041677506|2523.4843199022002|2667.7793009604384|5194.370747931076|0.08450000000000012|0.08449999999999994|0.0845000000000001|0.08449999999999998|0.17527265000000025|0.17527265000000003|0.1752726500000002|0.17527265000000017||||
+"2022 Ocak - Haziran
+          January-June"|2834.9981683892765|3166.2157761812905|3347.262688915062|6517.37697742912|0.2546999999999999|0.2546999999999999|0.2547|0.25469999999999987||||||||
+"        Temmuz-Aralık
+         July - December"|4035.619892702135|4507.108157394067|4764.828437670591|9277.486127370354|0.4235|0.4235000000000002|0.4235|0.4235000000000002|0.7860654499999999|0.78606545|0.7860654499999999|0.7860654499999999||||
+"2023 Ocak - Haziran
+          January-June"|5.246,31*|5859.24|6194.28|12060.73|0.3|0.3|0.3|0.3||||||||
+"        Temmuz-Aralık
+         July - December"|6.557,9**|7.324,1**|7742.9|15075.9|0.25|0.25|0.25|0.25|0.625|0.625|0.625|0.625||||
+"2024 Ocak - Haziran
+          January-June"|9787.665749999998|10931.21925|11556.27825|22500.780749999998|0.4925|0.4925|0.4925|0.4925||||||||
+"        Temmuz-Aralık
+         July - December"|12208.155489974999|13634.509770525001|14414.145861225|28065.223829475|0.2473|0.2473|0.2473|0.2473||||||||
+"2025 Ocak - Haziran
+          January-June"|14130.93997964606|15781.945059382688|16684.37383436794|32485.49658261731|0.1575|0.1575|0.1575|0.1575||||||||
+"        Temmuz-Aralık
+         July - December"|16486.56767425306|18412.79530078178|19465.658952557078|37900.82886293962|0.16670000000000007|0.16670000000000007|0.16670000000000007|0.16670000000000007||||||||
+"2026 Ocak - Haziran
+          January-June"|18.496,28***|20657.31504794708|21838.522778873783|42520.939901331956|0.1218999999999999|0.1218999999999999|0.1218999999999999|0.1218999999999999||||||||
+"        Temmuz-Aralık
+         July - December"|21.781,22****|24326.05|25717.04|50072.66|0.1776|0.1775997966598044|0.1775997974037984|0.17760002756739368||||||||
+NOT: 4/b ( 1479 ) aylık tutarlarına SYZ dahil, ek ödeme dahil değildir.||||||||||||||||
+*Aylıklar, 5510 Sayılı Kanunun Ek 19 uncu maddesine göre 2023 Ocak-Mart ödeme döneminde ek ödeme hariç 5.288,46 TL, ek ödeme dahil 5.500,00 TL olarak ödenmektedir.||||||||||||||||
+**Aylıklar, 5510 Sayılı Kanunun Ek 19 uncu maddesine göre 2023 Nisan ödeme dönemi itibariyle ek ödeme hariç 7.211,54 TL, ek ödeme dahil 7.500,00 TL olarak ödenmektedir.||||||||||||||||
+***Aylıklar, 5510 Sayılı Kanunun Ek 19 uncu maddesine göre 2026 Ocak ödeme dönemi itibariyle ek ödeme hariç 19.230,77 TL, ek ödeme dahil 20.000,00 TL olarak ödenmektedir.||||||||||||||||
+***Aylıklar, 5510 Sayılı Kanunun Ek 19 uncu maddesine göre 2026 Temmuz ödeme dönemi itibariyle ek ödeme hariç 22.646,15 TL, ek ödeme dahil 23.552,00 TL olarak ödenmektedir.||||||||||||||||
+TABLO 26.2 - 4/b (2926) KAPSAMINDAKİ EMEKLİ AYLIĞI ARTIŞLARI ||||||||||||||||
+Table 26.2 - Amount Of Premium And Pension of Self Employed Insured Persons According to Law No: 2926|||||||||31.12.1999 tarihinde  bağlanan aylıklar baz alınmıştır|||||||TL.
+"Yıl/ Dönem
+Year/Period"|"Emekli Aylığı     
+Pension "||||||||||||"Prim Miktarı    
+Contribution Amount  "|||
+|"Basamak
+Step"||||"6 Aylık Artış Yüzdesi 
+Percentage change over previous six monthly period"||||"Yıllık Artış Yüzdesi
+Percentage change over previous year"||||"Basamak
+Step"|||
+|||||"Basamak
+Step"||||"Basamak
+Step"|||||||
+|1|6|12|24.0|1|6.0|12.0|24.0|1|6.0|12.0|24.0|1|6.0|12.0|24
+"2000 Temmuz-Aralık
+         July - December"|33.4|56.1|90.2|187.9||||||||||||
+"2001 Ocak-Haziran
+         January - June"|36|60.4|97.1|202.4|0.07784431137724555|0.07664884135472365|0.07649667405764957|0.07716870675891431||||||||
+"        Temmuz-Aralık
+        July - December"|55.5|93.1|149.7|312.0|0.5416666666666666|0.5413907284768211|0.5417095777548918|0.541501976284585|0.6616766467065869|0.659536541889483|0.6596452328159643|0.6604576902607769||||
+"2002 Ocak - Haziran
+          January-June"|59.6|100|160.8|335.1|0.0738738738738739|0.07411385606874335|0.07414829659318653|0.07403846153846161|||||47.9|60.0|89.1|201.1
+"        Temmuz-Aralık
+         July - December"|65.8|110.4|177.6|370.0|0.10402684563758381|0.10400000000000005|0.10447761194029839|0.10414801551775582|0.18558558558558552|0.1858216970998927|0.186372745490982|0.1858974358974359|50.3|63.1|93.6|211.4
+"2003 Ocak-Haziran
+         January - June"|118.5|153.1|188.5|416.3|0.8009118541033435|0.38677536231884047|0.061373873873873906|0.12513513513513516|||||52.9|66.3|98.4|222.1
+"        Temmuz-Aralık
+        July - December"|165.8|210.4|263.9|470.0|0.39915611814346|0.3742651861528414|0.39999999999999986|0.12899351429257744|1.5197568389057754|0.9057971014492753|0.4859234234234233|0.2702702702702703|52.9|66.3|98.4|222.1
+"2004 Ocak - Haziran
+          January-June"|182.4|231.4|290.3|517.0|0.10012062726176112|0.09980988593155893|0.10003789314134155|0.1|||||63.5|79.5|118.0|266.6
+"        Temmuz-Aralık
+         July - December"|200.6|254.5|319.3|568.7|0.0997807017543859|0.09982713915298182|0.09989665862900447|0.10000000000000009|0.20989143546441483|0.20960076045627374|0.20992800303145145|0.2100000000000001|63.5|79.5|118.0|266.6
+"2005 Ocak-Haziran
+         January - June"|214.3|274.1|343.8|601.1|0.068295114656032|0.07701375245579577|0.07673034763545256|0.05697204149815364|||||69.8|87.5|129.9|293.2
+"        Temmuz-Aralık
+        July - December"|232.1|296.9|372.4|651.1|0.08306112925804938|0.0831813206858809|0.08318789994182654|0.08318083513558476|0.15702891326021934|0.16660117878192526|0.16630128405887867|0.144891858624934|69.8|87.5|129.9|293.2
+"2006 Ocak - Haziran
+          January-June"|238.9|305.7|383.4|670.3|0.02929771650150802|0.02963960929605932|0.02953813104189044|0.029488557825218753|||||75.9|95.1|141.1|318.6
+"        Temmuz-Aralık
+         July - December"|249.5|319.2|400.1|700.0|0.04437002930096272|0.04416094210009814|0.04355764214919157|0.044308518573773006|0.07496768634209396|0.07510946446615026|0.0743823845327606|0.07510367071110424|75.9|95.1|141.1|318.6
+"2007 Ocak-Haziran
+         January - June"|264.2|335.1|420.4|735.0|0.05891783567134264|0.04981203007518808|0.05073731567108211|0.05|||||80.4|100.7|149.5|337.5
+"        Temmuz-Aralık
+        July - December"|274.4|348.1|436.6|763.4|0.038607115821347425|0.03879438973440764|0.03853472882968612|0.03863945578231289|0.0997995991983967|0.0905388471177946|0.09122719320169957|0.09057142857142854|83.6|104.7|155.5|351
+"2008 Ocak - Haziran
+          January-June"|279.9|355.1|445.4|778.7|0.020043731778425656|0.020109164033323756|0.020155748969308187|0.020041917736442323|||||86.9|108.9|161.7|365
+"        Temmuz-Aralık
+         July - December"|300|380.6|477.4|834.7|0.07181136120042882|0.07181075753308927|0.07184553210597217|0.0719147296776679|0.09329446064139951|0.09336397586900315|0.09344938158497469|0.09339795651034853|"         (*)
+"|||
+"2009 Ocak-Haziran
+         January - June"|311.5|395.2|495.7|866.7|0.03833333333333333|0.03836048344718856|0.03833263510682868|0.03833712711153708||||||||
+"        Temmuz-Aralık
+        July - December"|317.2|402.4|504.8|882.6|0.018298555377207027|0.018218623481781347|0.018357877748638337|0.01834544825199028|0.0573333333333333|0.05727798213347334|0.05739421868454134|0.05738588714508203||||
+"2010 Ocak - Haziran
+          January-June"|377.2|462.4|564.8|942.6|0.18915510718789408|0.14910536779324057|0.11885895404120432|0.06798096532970768||||||||
+"        Temmuz-Aralık
+         July - December"|390.8|479|585.1|976.4|0.03605514316012731|0.035899653979238805|0.035941926345609186|0.035858264375132565|0.23203026481715014|0.19035785288270385|0.15907290015847864|0.10627690913210962||||
+"2011 Ocak-Haziran
+         January - June"|450.8|539|645.1|1036.4|0.15353121801432956|0.12526096033402923|0.10254657323534438|0.061450225317492946||||||||
+"        Temmuz-Aralık
+        July - December"|468.8|560.6|670.9|1077.9|0.03992901508429458|0.04007421150278297|0.03999379941094397|0.04004245465071401|0.19959058341862845|0.1703549060542798|0.1466415997265424|0.10395329782875883||||
+"2012 Ocak - Haziran
+          January-June"|500.6|598.7|716.4|1151.1|0.06783276450511948|0.06796289689618269|0.06781934714562528|0.0679098246590591||||||||
+"        Temmuz-Aralık
+         July - December"|510.4|610.3|730.4|1173.5|0.0195765081901717|0.01937531317855338|0.01954215522054718|0.01945964729389288|0.08873720136518763|0.08865501248662135|0.08868683857504844|0.08869097318860739||||
+"2013 Ocak-Haziran
+         January - June"|531.6|635.7|760.7|1222.2|0.041536050156739904|0.04161887596264147|0.0414841182913473|0.04149978696207929||||||||
+"        Temmuz-Aralık
+        July - December"|552.9|661.1|791.2|1271.1|0.040067720090293364|0.03995595406638348|0.040094649664782434|0.04000981836033371|0.0832680250783699|0.08323775192528277|0.0832420591456737|0.08317000426075834||||
+"2014 Ocak - Haziran
+          January-June"|570.9|682.7|817|1312.7|0.032555615843733045|0.03267281803055517|0.03260869565217386|0.032727558807332344||||||||
+"        Temmuz-Aralık
+         July - December"|603.5|721.6|863.6|1387.5|0.057102820108600495|0.056979639666031895|0.057037943696450454|0.05698179325055226|0.09151745342738293|0.09151414309484193|0.0915065722952477|0.09157422704743931||||
+"2015 Ocak-Haziran
+         January - June"|617.6|738.4|883.7|1419.9|0.02336371168185588|0.023281596452328097|0.023274664196387244|0.023351351351351416||||||||
+"        Temmuz-Aralık
+        July - December"|747|873.6|1025.8|1487.5|0.209520725388601|0.18309859154929584|0.16080117686997838|0.04760898654834841|0.23777961888980945|0.2106430155210643|0.18781843446039825|0.07207207207207207||||
+"2016 Ocak - Haziran
+          January-June"|875.8|1007.3|1165.4|1644.9|0.17242302543507357|0.15304487179487172|0.13608890621953612|0.10581512605042023||||||||
+"        Temmuz-Aralık
+         July - December"|907.6|1043.9|1207.7|1704.6|0.03630965973966667|0.03633475627916225|0.03629655054058688|0.03629399963523607|0.21499330655957166|0.19494047619047628|0.17732501462273356|0.1459495798319327||||
+"2017 Ocak-Haziran
+         January - June"|950.5|1093.2|1264.8|1785.2|0.047267518730718355|0.047226745856882794|0.04727995363086852|0.04728382025108538||||||||
+"        Temmuz-Aralık
+        July - December"|1006.6|1157.7|1339.4|1890.5|0.05902156759600213|0.05900109769484083|0.058981657179000745|0.058984987676450794|0.10907888937858087|0.10901427339783498|0.1090502608263642|0.10905784348234196||||
+"2018 Ocak - Haziran
+          January-June"|1063.8|1223.6|1415.7|1998.1|0.05682495529505258|0.056923209812559265|0.05696580558459008|0.056916159746098864||||||||
+"        Temmuz-Aralık
+         July - December"|1161.4|1335.8|1545.5|2181.3|0.09174656890392945|0.09169663288656428|0.09168609168609165|0.09168710274761037|0.15378501887542229|0.15383950937203067|0.15387486934448252|0.1538217402803492||||
+"2019 Ocak-Haziran
+         January - June"|1279.7|1471.9|1703|2403.6|0.10185982434992245|0.10188650995658043|0.10190876738919444|0.10191170402970692||||||||
+"        Temmuz-Aralık
+        July - December"|1343.9|1545.7|1788.3|2524.0|0.05016800812690478|0.05013927576601668|0.050088079859072196|0.050091529372607795|0.15713793697261924|0.1571343015421471|0.15710126172759623|0.1571081465181313||||
+"2020 Ocak - Haziran
+          January-June"|1431.2|1646.1|1904.5|2688.1|0.06496019049036383|0.06495438959694627|0.06497791198344799|0.0650158478605388||||||||
+"        Temmuz-Aralık
+        July - December"|1513.4940000000001|1740.7507500000002|2014.0087500000002|2842.66575|0.057500000000000065|0.05750000000000015|0.0575000000000001|0.05750000000000008|0.1261954014435598|0.12618926699877084|0.12621414192249636|0.12625425911251986||||
+"2021 Ocak - Haziran
+          January-June"|1640.1734478000003|1886.4515877750005|2182.5812823750002|3080.5968732750002|0.0837000000000001|0.08370000000000018|0.08370000000000001|0.08370000000000004||||||||
+"        Temmuz-Aralık
+        July - December"|1778.7681041391004|2045.8567469419881|2367.009400735688|3340.907309066738|0.08450000000000003|0.08450000000000008|0.08450000000000008|0.08450000000000008|0.17527265000000014|0.17527265000000028|0.17527265000000009|0.1752726500000001||||
+"2022 Ocak - Haziran
+          January-June"|2231.820340263329|2566.936460388112|2969.8866951030673|4191.836400686036|0.2546999999999998|0.2546999999999998|0.25469999999999987|0.25469999999999987||||||||
+"        Temmuz-Aralık
+        July - December"|3176.996254364849|3654.034051362478|4227.6337104792165|5967.079116376572|0.4235|0.4235|0.4235|0.4235|0.7860654499999998|0.7860654499999998|0.7860654499999998|0.7860654499999997||||
+"2023 Ocak - Haziran
+          January-June"|4.130,10*|4.750,24*|5495.92|7757.2|0.3|0.3|0.3|0.3||||||||
+"        Temmuz-Aralık
+        July - December"|5.162,6**|5.937,8**|6.869,9**|9696.5|0.25|0.25|0.25|0.25|0.625|0.625|0.625|0.625||||
+"2024 Ocak - Haziran
+          January-June"|7705.1805|8862.1665|10253.325749999998|14472.026249999999|0.4925|0.4925|0.4925|0.4925||||||||
+"        Temmuz-Aralık
+        July - December"|9.610,7***|11.053,8***|12788.973207975|18050.958341625|0.2473|0.2473|0.2473|0.2473||||||||
+"2025 Ocak - Haziran
+          January-June"|11.124,4****|12794.8|14803.236488231061|20893.984280430937|0.1575|0.1575|0.1575|0.1575||||||||
+"        Temmuz-Aralık
+        July - December"|12.978,84*****|14927.69316|17270.93601081918|24377.011459978778|0.1667|0.16670000000000007|0.16670000000000007|0.16670000000000007||||||||
+"2026 Ocak - Haziran
+          January-June"|14.560,96*****|16.747,38*****|19376.267585999998|27348.567518999997|0.12190025913256575|0.12190025913256575|0.12190025913256575|0.12189993280758804||||||||
+"        Temmuz-Aralık
+        July - December"|17146,99****|19721,71****|22817.49|32205.67|0.1776|0.1776|0.1776|0.1776||||||||
+NOT: 1- 4/b ( 2926) aylık tutarlarında  SYZ  ödemesi yapılmamaktadır. Ayrıca ek ödeme dahil değildir. ||||||||||||||||
+         2- Emekli aylık seviyelerinde ±1-2 TL sapma olabilir.||||||||||||||||
+         (*) 1.10.2008 tarihinden itibaren prime esas kazanç sistemine geçilmiştir. ||||||||||||||||
+*Aylıklar, 5510 Sayılı Kanunun Ek 19 uncu maddesine göre 2023 Ocak- Mart ödeme döneminde ek ödeme hariç 5.288,46 TL, ek ödeme dahil 5.500,00 TL olarak ödenmektedir.||||||||||||||||
+**Aylıklar, 5510 Sayılı Kanunun Ek 19 uncu maddesine göre 2023 Nisan ödeme dönemi itibariyle ek ödeme hariç 7.211,54 TL, ek ödeme dahil 7.500,00 TL olarak ödenmektedir.||||||||||||||||
+*Aylıklar, 5510 Sayılı Kanunun Ek 19 uncu maddesine göre 2024 Ocak ödeme dönemi itibariyle ek ödeme hariç 9.615,38 TL, ek ödeme dahil 10.000,00 TL olarak ödenmektedir.||||||||||||||||
+***Aylıklar, 5510 Sayılı Kanunun Ek 19 uncu maddesine göre 2024 Temmuz ödeme dönemi itibariyle ek ödeme hariç 12.019,23 TL, ek ödeme dahil 12.500,00 TL olarak ödenmektedir.||||||||||||||||
+****Aylıklar, 5510 Sayılı Kanunun Ek 19 uncu maddesine göre 2025 Ocak ödeme dönemi itibariyle ek ödeme dahil 14.469,00 TL olarak ödenmektedir.||||||||||||||||
+*****Aylıklar, 5510 Sayılı Kanunun Ek 19 uncu maddesine göre 2025 Temmuz ödeme dönemi itibariyle ek ödeme dahil 16.881,00 TL olarak ödenecektir.||||||||||||||||
+*****Aylıklar, 5510 Sayılı Kanunun Ek 19 uncu maddesine göre 2026 Ocak ödeme dönemi itibariyle ek ödeme dahil 20.000,00 TL olarak ödenmektedir.||||||||||||||||
+***Aylıklar, 5510 Sayılı Kanunun Ek 19 uncu maddesine göre 2026 Temmuz ödeme dönemi itibariyle ek ödeme hariç 22.646,15 TL, ek ödeme dahil 23.552,00 TL olarak ödenmektedir.||||||||||||||||
+
+--- 27-4-c Emekli Aylığı
+||||||||
+||||||||
+TABLO 27- 4/1-c KAPSAMINDAKİ EMEKLİLERİN AYLIK ARTIŞLARI||||||||
+Table 27- Pension Levels of Civil Servants Retireds (4/c)|||||  31.12.1999 tarihinde bağlanan aylıklar baz alınmıştır.|||TL.
+"Yıl/ Dönem 
+Year/Period"|"Emekli Aylığı    
+Pension "|||||||
+|"Asgari Emekli
+ Aylığı                             Minimum Pension"|"Artış Yüzdesi (%)
+Percentage change over previous period"||"Azami Emekli
+ Aylığı                    Maximum Pension"|"Artış Yüzdesi (%)
+Percentage change over previous period"||"Ortalama Emekli 
+Aylığı (Yıllık)
+Average pension (Annual)"|"Yıllık Artış 
+Yüzdesi
+Percentage change over previous year"
+||"6 Aylık 
+Semi-annual"|"Yıllık
+Annual"||"6 Aylık 
+Semi-annual"|"Yıllık
+Annual"||
+"2000 Ocak - Haziran
+          January-June"|124.1|||812.7||||
+"        Temmuz-Aralık
+         July - December"|149.5|0.20467365028203077||1021.9|0.25741355973914093||193.9|
+"2001 Ocak-Haziran
+         January - June"|164.4|0.0996655518394649||1123.3|0.09922693022800666|||
+"        Temmuz-Aralık
+        July - December"|249.9|0.5200729927007299|0.6715719063545151|1697.1|0.5108163446986558|0.6607300127214013|310.9|0.603403816400206
+"2002 Ocak - Haziran
+          January-June"|275|0.1004401760704281||1867.8|0.10058334806434499|||
+"        Temmuz-Aralık
+         July - December"|376.5|0.36909090909090914|0.5066026410564226|2087.9|0.11783916907591818|0.23027517529903974|455.6|0.46542296558378915
+"2003 Ocak-Haziran
+         January - June"|395.6|0.050730411686586985||2193.5|0.05057713492025484|||
+"        Temmuz-Aralık
+        July - December"|448.5|0.13372093023255816|0.19123505976095623|2243|0.022566674264873576|0.07428516691412423|572|0.2554872695346795
+"2004 Ocak - Haziran
+          January-June"|483.8|0.07870680044593081||2388.8|0.06500222915737863|||
+"        Temmuz-Aralık
+         July - December"|512.9|0.06014882182720127|0.14358974358974352|2532.4|0.060113864701942354|0.1290236290682123|653|0.14160839160839167
+"2005 Ocak-Haziran
+         January - June"|543.4|0.059465782803665324||2640.2|0.04256831464223643|||
+"        Temmuz-Aralık
+        July - December"|577|0.061832903938167094|0.12497562877753943|2751.4|0.04211802136201803|0.08647922918970141|748.8|0.14670750382848374
+"2006 Ocak - Haziran
+          January-June"|591.4|0.024956672443674055||2820.7|0.02518717743694099|||
+"        Temmuz-Aralık
+         July - December"|620.4|0.04903618532296239|0.07521663778162901|2959.2|0.0491012869145957|0.07552518717743695|787.8|0.05208333333333326
+"2007 Ocak-Haziran
+         January - June"|659.7|0.06334622823984537||3115|0.05264936469316028|||
+"        Temmuz-Aralık
+        July - December"|688.9|0.04426254358041515|0.11041263700838178|3214.9|0.0320706260032102|0.08640848878075169|878.7|0.11538461538461542
+"2008 Ocak - Haziran
+          January-June"|713|0.034983306720859364||3298|0.02584839341814682|||
+"        Temmuz-Aralık
+         July - December"|743.3|0.04249649368863939|0.07896646828276954|3430.6|0.04020618556701039|0.06709384428753618|933.6|0.06247866165926941
+"2009 Ocak-Haziran
+         January - June"|773|0.0399569487420961||3567.7|0.03996385471929109|| | 
+"        Temmuz-Aralık
+        July - December"|810.4|0.048382923673997436|0.09027310641732811|3731.1|0.04579981500686725|0.08759400687926311|1011.9|0.08386889460154245
+"2010 Ocak - Haziran
+          January-June"|831.6|0.026159921026653654||3828.7|0.026158505534560783|| | 
+"        Temmuz-Aralık
+         July - December"|863.7|0.038600288600288524|0.06576999012833173|3968.3|0.03646146211507828|0.06357374500817459|1078.7|0.06601442830319204
+"2011 Ocak-Haziran
+         January - June"|900.1|0.04214426305430119||4135.8|0.04220951036967979|| | 
+"        Temmuz-Aralık
+        July - December"|938.5|0.04266192645261624|0.08660414495773994|4305|0.04091106920063825|0.08484741576997701|1121.6|0.039770093631222636
+"2012 Ocak - Haziran
+          January-June"|1002.3|0.06798082045817799||4597.2|0.06787456445993034|||
+"        Temmuz-Aralık
+         July - December"|1042.4|0.04000798164222297|0.11070857751731489|4781.1|0.040002610284521234|0.11059233449477368||
+"2013 Ocak-Haziran
+         January - June"|1075.1|0.031369915579431806||4931.2|0.031394448976176825|||
+"        Temmuz-Aralık
+        July - December"|1118.1|0.03999627941586836|0.07262087490406732|5128.5|0.040010545100584105|0.07266110309343032||
+"2014 Ocak - Haziran
+          January-June"|1261.1|0.12789553707181822||5273.6|0.02829287315979334|||
+"        Temmuz-Aralık
+         July - December"|1261.1|0|0.12789553707181822|5273.6|0|0.02829287315979334||
+"2015 Ocak-Haziran
+         January - June"|1299|0.030053128221394054||5431.8|0.029998483009708643|||
+"        Temmuz-Ağustos
+           July - August"|1360.8|0.04757505773672044||5690.4|0.04760852755992473|||
+"        Ağustos - Aralık
+        August - December"|1455.5|0.06959141681363912|0.15415113789548807|5779.2|0.015605229860818248|0.09587378640776678||
+"2016 Ocak - Haziran
+          January-June"|1555.9|0.06897973205084162||6178|0.06900609080841646|||
+"        Temmuz-Aralık
+         July - December"|1633.7|0.05000321357413706|0.12243215389900386|6486.9|0.050000000000000044|0.12245639534883712||
+"2017 Ocak-Haziran
+         January - June"|1682.7|0.02999326681765324||6681.5|0.02999892090212586|||
+"        Temmuz-Aralık
+        July - December"|1799.2|0.06923396921614078|0.10130378894533876|7143.9|0.06920601661303594|0.10128104333348742||
+"2018 Ocak - Haziran
+          January-June"|1901.6|0.056914184081814145||7550.4|0.05690169235291642|||
+"        Temmuz-Aralık
+         July - December"|2066.1|0.08650610012620952|0.14834370831480648|8203.5|0.08649872854418317|0.14832234493763918||
+"2019 Ocak-Haziran
+         January - June"|2287.7|0.1072552151396351| |9083.7|0.10729566648381805| ||
+"        Temmuz-Aralık
+        July - December"|2425.5|0.06023517069545847|0.17395092202700746|9630.6|0.06020674394795078|0.17396233315048448||
+"2020 Ocak - Haziran
+          January-June"|2558.7|0.054916512059369094| |10159.7|0.0549394637924947| ||
+"        Temmuz-Aralık
+        July - December"|2705.82525|0.05750000000000011|0.11557421150278291|10743.882750000002|0.05750000000000011|0.11559848296056341||
+"2021 Ocak - Haziran
+          January-June"|2904.214946792394|0.07331947870336197||11531.618632480046|0.07331947870336197| ||
+"        Temmuz-Aralık
+        July - December"|3149.6|0.0844927313243895||12506.2|0.08451383960747205|0.16402982897407337||
+"2022 Ocak - Haziran
+          January-June"|4124.4012|0.3095000000000001||16376.868900000003|0.3095000000000001| ||
+"        Temmuz-Aralık
+        July - December"|5843.864060280001|0.41690000000000005||23204.385544410005|0.41690000000000005|0.8554305500000003||
+"2023 Ocak - Haziran
+          January-June"|7597.02|0.3||30165.7|0.3|||
+"        Temmuz-Aralık
+        July - December"|9496.55|25,0%*|62,5%*|39216.7|25,0%*|69,0%*||
+"2024 Ocak - Haziran
+          January-June"|14173.600874999998|0.4925||58531|0.4925|||
+"        Temmuz-Aralık
+        July - December"|16910.523203962497|0.1931||69833.3|0.1931|||
+"2025 Ocak - Haziran
+          January-June"|18861.99758169977|0.1154||77892.2|0.1154|||
+"        Temmuz-Aralık
+        July - December"|21798.81060517042|0.15569999999999995||90020.01554|0.15569999999999995|||
+"2026 Ocak - Haziran
+          January-June"|26704.14|0.22502738721286453||107593.26|0.19521485699134766|**||
+"        Temmuz-Aralık
+        July - December"|30314.55|0.1352||122139.87|0.1352|||
+Not: 1- 2006 yılından itibaren olan aylıklara SYZ dahil ve ek ödeme dahil değildir. Azami aylık olarak,  emekli Başbakanlık Müsteşarının aylığı baz alınmıştır. ||||||||
+       2- Emekli aylık seviyelerinde ±2-3 TL sapma olabilir.||||| || |
+       3- Aylıklar 25 hizmet yılına göre hesap edilmiştir.||||||||
+       * Asgari ve azami aylık artış oranlarının birbirinden farklı olmasının sebebi ek göstergelerde yapılan değişikliklerdir.||||||||
+      ** Asgari ve azami aylık artış oranlarının birbirinden farklı olmasının sebebi taban aylık katsayısına yapılan ilave artış oranıdır.||| |||||
+
+--- 28-SGK Toplam Gelir Gider
+||||||||||||||
+||||||||||||||
+TABLO 28- SOSYAL GÜVENLİK KURUMU GELİR GİDER DENGESİ||||||||||||||
+Table 28- Revenues and Expenditures  of Social Security Institution||||||||Bin TL /Thousand TL||||||
+"Yıl
+Year"||"GELİRLER   
+Revenues"||||"Artış Oranı (%) 
+Rate of Increase"|Giderler Expenditures|Artış Oranı (%) Rate of Increase|"Açık  
+Deficit"|"Toplam Gelirlerin Toplam Giderleri Karşılama Oranı (%)
+Compensation Rate (%)"| |||
+||"Prim Gelirleri
+Premium Revenues"|"Devlet Katkısı
+State Contribution"|"Diğer Gelirler (Diğer Gelirler+Primsiz ödemeler)
+Other Revenues+ Payments without Premium"|" Toplam 
+  Total"|||||||||
+2002||14821913||5196276|20018189|49.8|27982464|56.9|-7964275|71.5|7964275|2002.0|20018189.0|27982464.0
+2003||21178426||6738113|27916539|39.5|41336077|47.7|-13419538|67.5|13419538|2003.0|27916539.0|41336077.0
+2004||27423790||7265458|34689248|24.3|50621622|22.5|-15932374|68.5|15932374|2004.0|34689248.0|50621622.0
+2005||30882405||10367033|41249438|18.9|59941373|18.4|-18691935|68.8|18691935.493274033|2005.0|41249438.0|59941373.49327403
+2006||41619875||12211011|53830886|30.5|71867475|19.9|-18036589|74.9|18036589.235|2006.0|53830886.0|71867475.0
+2007||44051735||12823153|56874888|5.7|81915401|14|-25040513|69.4|25040512.762335956|2007.0|56874888.0|81915400.72344339
+2008||54546453|1718521|10992510|67257484|18.3|93159462|13.7|-25901978|72.2|25901978.304220453|2008.0|67257484.0|93159461.89582303
+2009||54579182|10879293|12614312|78072788|16.1|106775443|14.6|-28702655|73.1|28702655.079490006|2009.0|78072788.0|106775443.09640001
+2010||66912858|15170035|13190291|95273183|22|121997301|14.3|-26724118|78.1|26724117.927770004|2010.0|95273183.0|121997300.95081
+2011|2011|89560568|21176053|13743319|124479940|30.7|140715252|15.3|-16235312|88.5|16235311.668483749|2011.0|124479940.0|140715251.881053
+2012||99359243|23537149|20032113|142928505|14.8|160223453|13.9|-17294948|89.2|17294947.95589733|2012.0|142928505.0|160223453.04310733
+2013|2013|118728578|27471369|16813608|163013555|14.1|182688916|14|-19675361|89.2|19675361.04166007|2013.0|163013555.0|182688915.83969003
+2014|2013|135238559|30512184|18578189|184328932|13.1|204400437|11.9|-20071505|90.2|20071505.27253|2014.0|184328932.0|204400436.83421004
+2015||159480052|37526042|23096254|220102348|19.4|231545969|13.3|-11443621|95.1|11443620.64609003|2015.0|220102348.0|231545968.56691003
+2016||184445994|46457369|24976820|255880183|16.3|276535786|19.4|-20655602|92.5|20655602|2016.0|255880183.0|276535785.89721996
+2017||208064459|51767064|28728319|288559843|12.8|312734591|13.1|-24174748|92.3|24174748|2017.0|288559843.0|312734591.00982004
+2018||255619125|57560198|56031926|369211250|27.9|384961895|23.1|-15750645|95.9|15750645|2018.0|369211250.0|384961894.53042233
+2019||293828025|71221979|59178306|424228310|14.9|464172903|20.6|-39944593|91.4|39944593|2019.0|424228310.0|464172902.58181
+2020||323181065.5629299|85070016.151|64374826.468550004|472625908.18248|11.408384834684892|540095250.30047|16.35647983968378|-67469343.13213001|87.50788086352269|67469343.13213|2020.0|472625908.18248|540095250.30047
+2021||440130381.3985199|106847990.66299999|86228244.84764998|633206616.9091698|33.9|654819630.04466|21.2|-21613013.135490045|96.69939443721073|21613013.13549|2021.0|633206616.9091698|654819630.04466
+2022||724107544.0556899|174712111.72800004|101259254.8845701|1000078910.6682601|57.9387965889997|1039811397.10708|58.79355923342781|-39732486.4388199|96.17887565481952|39732486.438819885|2022.0|1000078910.6682601|1039811397.10708
+2023|2023|1497925468.9132302|325629773.45199996|369399397.5315099|2192954639.8967395|119.3|2232339176.51566|114.7|-39384536.618920095|98.23572792910468|39384536.618920326|2023.0|2192954639.8967395|2232339176.51566
+2024|2023|2810531587.2954|637657416.57198|514277504.00521994|3962466507.8726|80.69076467806842|3972816383.9465895|77.96652165319915|-10349876.073990107|99.739482647227|10349876.073989391|2024.0|3962466507.8726|3972816383.9465895
+2025|2025|4047280833.1245904|888670390.7479799|663114792.503956|5599066016.376526|41.302544898545925|5563325427.247027|40.03479873188673|35740589.13349822|100.64243211361419|-35740589.12949848|2025.0|5599066016.376526|5563325427.247027
+2026||4037230689.3596992|622861920.7118|737227783.9163097|5397320393.987809||5461248517.530777||-63928123.54296733|98.82942291789585|-99.01170577082104|2026.0|5397320393.987809|5461248517.530777
+2026|Ocak - January |328351499.51775|87919999.24746|39120105.09319|455391603.85840005||545564949.03536||-90173345.17695993|83.47156551453683||||
+|Şubat - February|369243282.19384|121614298.3163|62084787.05209|552942367.5622301|21.421291670138622|556533666.40058|2.010524573584571|-3591298.8383499384|99.35470231988356||||
+|Mart - March|517865560.930029|0|131181538.9452|649047099.875229|17.38060563828705|607983478.77274|9.244690030149517|41063621.102488995|106.75406857853753||||
+|Nisan - April |473905383.23611|0|68075739.6450598|541981122.8811698|-16.49587171942395|574511329.25609|-5.5054373490898145|-32530206.37492025|94.33776068140514||||
+|Mayıs-May|399249636.16334|28879000|167476069.4315|595604705.5948399|9.893994541471729|605758937.75288|5.4389890861249235|-10154232.15804|98.32371731968031||||
+|Haziran - June|494646189.38073|16121000|65790706.30138|576557895.68211|-3.1978944648712315|566981391.37583|-6.401481506966933|9576504.306279898|101.68903326492634| |||
+|Temmuz - July|482612337.62554|125207623.29487|56288965.53372|664108926.45413|15.185123892621544|647784845.4121|14.25151782145675|16324081.042030096|102.51998501626652||||
+|Ağustos - August|482812247.49846|123842000|62880003.58681|669534251.08527|0.8169329480492538|684353473.341906|5.6451811413621655|-14819222.256636|97.83456607821844||||
+|Eylül - September|488544552.8139|119277999.85317|84329868.32736|692152420.99443|3.3781945990809747|671776446.18329|-1.8377969351420886|20375974.8111398|103.03314814428317||||
+|Ekim - October|||||||||||||
+|Kasım - November|||||||||||||
+|Aralık - December|||||||||||||
+NOT:  1- Nakit hareketler tablosu dikkate alınarak hazırlanan geçici gerçekleşme tutarlarıdır.||||||||||| |||
+|   2- Prim gelirlerine  prim yapılandırma  gelirleri dahildir.|||||||||||||
+|   3- Diğer  gelirlerin içinde faiz, gayrimenkul, katılım payları, faturalı ödemeler, ek ödeme vs. vardır.|||||||||| |||
+|||||||| ||||||
+    2003**|||||3251931|-88.35123866894818|7107369|-82.80589374748843|3855438|||||
+
+--- 29-SGK Prim.Emek.Öd
+|||||||||||||||||
+|||||||||| |||||||
+TABLO 29- SOSYAL GÜVENLİK KURUMU PRİM GELİRLERİ, EMEKLİ AYLIĞI ve SAĞLIK  ÖDEMELERİ|||||||||||||||||
+Table  29- Premium Revenues, Pension and Health Payments of Social Security Institution||||||||||Bin TL / Thousand TL|||||||
+"Yıl
+Year"||"Prim Gelirleri
+Premium Revenue "| Değişim Oranı  (%)  Rate of Change (%)|"Emekli Aylığı Ödemeleri      
+Pension Payments        "||||"Sağlık Ödemeleri      
+Health 
+Payments                              "|"Toplam Ödeme     Total
+ Payments"|"Prim Gelirlerinin Emekli Aylıklarını ve Sağlık Ödemelerini Karşılama Oranı (%)              
+Compensation Rate of Pension and Health Payments by Premium Income (%)   "|||||||
+||||4/a|4/b|4/c|"Toplam   
+ Total"||||||||||
+2002||14821913.22|52.18318457345079|8953900|1993200|5740300|16687400|7653305.5985|24340705.5985|60.893523238346056|||||||
+2003||21178425.936|42.88591237616219|13676400|3725300|7772500|25174200|10696456.288599998|35870656.2886|59.041088530991516|2003|||||35835917.600999996|0.0
+2004||27423789.81|29.489273154072603|16555700|4679000|9426000|30660700|13188608.492|43849308.492|62.540985828780585|2004|||||43810828.745000005|0.0
+2005||30882405.341|12.611734391790103|21944000|5526100|11067000|38537100|13644045.28052|52181145.28052|59.1830730716615|2005|||||52144983.57938|0.0
+2006||41619875|34.768890377670026|24978000|7003855|13094000|45075855|17691249.527949996|62767104.52795|66.30841953441838|2006|||||62742529.054299995|0.0
+2007||44051734.96110743|5.843025624434079|29410420.65929272|8101755|14799552|52311727.65929272|20045262.600507334|72356990.25980005|60.88110464923747|2007|||||72295002.65929273|0.0
+2008||54546453.173067|23.82362061613507|33507897.030670002|9099325.97478|16529315.72693|59136538.73238|25403506.752677467|84540045.48505747|64.52143816590225|2008|||||84482452.2145539|0.0
+2009||54579182.36223713|0.06000241494398402|38800036|11330535|18473401.4|68603972.4|28863268.515976496|97467240.9159765|55.997463198212586|2009|||||97414656.84|0.0
+2010||66912857.616|22.597764788606337|45455424.84449|13337123.138510002|20164950.65951|78957498.64251|32556356.673530005|111513855.31604001|60.004075212325056|2010|||||111466381.63365999|0.0
+2011|2011|89560568.17099999|33.84657502594022|53380120.52262999|15929064.077099998|22306193.839700002|91615378.43942998|36541980.84607001|128157359.28549999|69.88328151447256|2011|||||128115756.25085998|0.0
+2012|2012|99359242.5622649|10.940835449543027|61536617.482839994|18427246.51478|25329935.074359998|105293799.07197998|44150593.775139995|149444392.84712|66.485761472435|2012|||||149404360.19055998|0.0
+2013|2012|118728577.845824|19.494246115474386|71427291.41466|20066957.47005|27667412.95465|119161661.83936001|49937607.43456|169099269.27392|70.21235417256494|2013||||||0.0
+2014|2014|135238558.63818|13.905650258689327|80386244.52055|22004314.161441002|32000954.947130002|134391513.629121|54602537.88952|188994051.518641|71.55704507707273|2014|||||188942688.15239102|0.0
+2015||159480052.03713|17.924986514982162|91265231.9113|25491997.09175|35233172.7887|151990401.79175|59410943.07037|211401344.86212003|75.43946900675864|2015|||||211345978.18322|0.0
+2016||184445994.18865064|15.654586158341665|111384684.74842|31415133.510989998|42357749.45360999|185157567.71301997|68048370.21502|253205937.92803997|72.84426095926288|2016|||||253150436.20667997|0.0
+2017||208064459.40441465|12.805084393216553|126813695.57292001|34530841.53334|48201116.28755999|209545653.39382|77686816.86232|287232470.25614|72.43765275523093|2017|||||287232470.25614|0.0
+2018||255619125.30471152|22.855737128975456|149006656.51548|39173915.050459996|56925133.35539|245105704.92133003|91565807.51602|336671512.43735003|75.92538004007059|2018|||||336671512.43735003|0.0
+2019||293828024.78157|14.947590260044693|182149391.83735|46792337.68411|69672992.65765|298614722.17911|110749230.59846|409363952.77757|71.77672161603907|2019|||||409363952.77757|0.0
+2020||323181065.5629299|9.989871048951438|210558981.94525|52619540.18443|79867044.67351998|343045566.80319995|135704250.14372998|478749816.94692993|67.50520921844132|2020|||||478719349.1968|0.0
+2021||440130381.3985199|36.18693305311154|250762617.96975|60987664.58357|94274140.78722|406024423.34053993|177240549.8139|583264973.1544399|75.4597655707297|2021|||||583232010.1073099|0.0
+2022||724107544.0556899|64.52114524674006|411297441.18184|98070661.46298002|159426420.92678|668794523.5716|283224157.19471|952018680.76631|76.06022427895327|2022|||||952018681.1440401|
+2023||1497925468.9132302|106.86505495073631|905988281.6153|199298249.43644|303337000.80271|1408623531.8544502|553143352.0932801|1961766883.94773|76.35593612931746|2023|||||1961766883.94773|
+2024||2810531587.2954|87.62826626711191|1748230084.59966|348945088.89377|570671122.57125|2667846296.06468|980869814.1546699|3648716110.21935|77.02796003842676|2024|||||3648716110.21935|
+2025||4047280833.1245904|44.00410411395963|2530502422.32891|486577066.48262|758376374.91222|3775455863.72375|1353133755.5987601|5128589619.322509|78.91605945377319|2025||||||
+2026||4037230689.359699||2484898339.62603|476877062.23743004|784995707.5428947|3746771109.4063544|1272509421.656123|5019280531.062478|80.43445000483167|2026||||||
+2026|Ocak - January|328351499.51775||251688079.84676|47282638.09065|91656600.27487|390627318.21228|116877820.00000001|507505138.21228|64.69914781048122|||||||
+|Şubat - February|369243282.19384|12.45366101149159|268173410.02534|52709754.6855|81375678.47879|402258843.18963|121621405.771493|523880248.961123|70.48238274416057| ||||||
+|Mart - March|517865560.930029|40.25050309735014|259759729.65139|50061698.35443|77470726.68824|387292154.69405997|129864321.54841|517156476.24246997|100.13711221267323|||||||
+|Nisan - April|473905383.23611|-8.488723910308194|260959260.15145|50083993.77436|89336969.37124|400380223.29705|139374153.82901|539754377.12606|87.80019270236117|||||||
+|Mayıs-May|399249636.16334|-15.753302180907047|260220840.62892|49939119.81825|81623309.96239|391783270.40956|126753934.35064|518537204.7602|76.99536937720309|||||||
+|Haziran - June|494646189.38073|23.893961215373928|260994132.58787|50035992.95615|77929559.99833|388959685.54235|147429414.98078|536389100.52313|92.21779281091115|||||||
+|Temmuz - July|482612337.62553996|-2.4328200668554123|297809216.59419|55732164.82371|103429089.33632|456970470.75422|146294303.43786|603264774.19208|80.00008591117833|||||||
+|Ağustos - August|482812247.49846|0.04142245386919985|317039048.86967|62158130.5463|92713307.65936|471910487.07533|169705028.79924|641615515.87457|75.2494656929159|||||||
+|Eylül - September|488544552.8139|1.1872742137632564|308254621.27044|58873569.18808|89460465.7733546|456588656.231875|174589038.93869|631177695.170565|77.40206229592431|||||||
+|Ekim - October||||||||||||||||
+|Kasım- November||||||||||||||||
+|Aralık - December||||||||||||||||
+NOT: 1- Nakit hareketler tablosu dikkate alınarak hazırlanan geçici gerçekleşme tutarlarıdır.|||||||||||||||||
+         2- Prim gelirlerine prim  yapılandırma  gelirleri dahildir. |||||||||||||||||
+Emekli aylığı ödemelerine ek ödeme dahil değildir. 2002-2008 yılları arasında emekli aylığı ödemelerine  Sosyal Yardım Zammı (SYZ) dahildir. 2009-2019 yılları emekli aylık ödemelerine  katılım payları, icra, nafaka vb.kesintiler ilave edilmiştir.|   3- Emekli aylığı ödemelerine ek ödeme dahil değildir. 2002-2008 yılları arasında emekli aylığı ödemelerine  Sosyal Yardım Zammı (SYZ) dahildir. 2009-2025 yılları emekli aylık ödemelerine  katılım payları, icra, nafaka vb.kesintiler ilave edilmiştir.||||||||||||||||
+         4- Sağlık ödemelerine yolluk giderleri dahildir.|||||||||||||||||
+|Prim Gelirlerinin Emekli Aylıklarını ve Sağlık Ödemelerini Karşılama Oranı (%)|Prim Gelirleri|"Emekli Aylığı  ve Sağlık Ödemeleri      
+   "||||||||||||||
+||||||||2003|||||||||
+||||||||2004|||||||||
+||||||||2005|||||||||
+||||||||2006|||||||||
+||||||||2007|||||||||
+||||||||2008|| |||||||
+||||||||2009|||||||||
+||||||||2010|||||||||
+||||||||2011|||||||||
+||||||||2012|||||||||
+|||||||||||||||||
+|||||||||||||||||
+|||||||||||||||||
+|||||||||||||||||
+|||||||||||||||||
+|||||||||||||||||
+|||||||||||||||||
+|||||||||||||||||
+|||||||| |||||||||
+|||||||||||||||||
+|||||||||||||||||
+|||||||||||||||||
+|||||||||||||||||
+|||||||||||||||||
+| ||||||||||||||||
+
+--- 30-Gelir-Gider SSI
+|||||||||||||||
+|||||||||||||||
+TABLO 30- SOSYAL GÜVENLİK KURUMU GELİR GİDER DENGESİ |||||||||||||||
+Table 30- Revenues and Expenditures of Social Security Institution||||||||||||||Milyon (Million) TL|
+"GELİR / GİDER
+Revenues / Expenditure"||2026|||||||||||||
+||"Ocak
+January"|"Şubat
+February"|"Mart
+March"|"Nisan
+April"|"Mayıs   
+May"|"Haziran
+June"|Temmuz   July|Ağustos August|Eylül September|Ekim October|Kasım November|Aralık December|" Toplam
+Total"|"Bütçe
+Budget"
+"I-GELİRLER 
+  Revenues"||455391.6038584|552942.3675622301|649047.0998752291|541981.1228811698|595604.7055948399|576557.8956821101|664108.92645413|669534.25108527|692152.4209944301||||5397320.393987809|7086521.289052239
+|"  1- Prim Gelirleri
+      Premium Revenues"|327132.03131387|368546.67350713036|516942.3633039694|473078.3317964791|398535.8639754005|493839.27420180035|481847.5844131904|482164.0379046402|487871.0655219704||||4029957.225938451|5147189.492638436
+|"  2-  Yapılandırma
+       Restructure"|1219.468203880005|696.6086867097168|923.1976260595704|827.0514396308594|713.7721879394531|806.9151789296874|764.7532123496094|648.2095938198242|673.4872919296876||||7273.463421248414|4319.465727174361
+|"  3- Devlet Katkısı
+      State Contribution"|87919.99924745999|121614.2983163|0|0|28879.000000000007|16121|125207.62329487|123841.99999999999|119277.99985316998||||622861.9207118|1162232.923988056
+|"  4- Ek Ödeme
+      Additional Payment"|8717.77364892|22255.25374865|16188.372058440002|16432.58311607|17104.77294977|16541.7565919|16491.28922214|19426.2798249|19772.42286146||||152930.50402225|190848.9660338818
+|"  5- Faturalı Ödemeler ve Ek Karşılık 
+      Invoiced payments and Short Term for Civil Servants"|25672.586475829998|33598.3877098|109899.39834283|40530.90211045|98631.57555400001|38704.6718806|33140.8061409|32411.718565900006|56872.15440675||||469462.20118706|518622.02428210544
+|"  6- Diğer Gelirler
+      Other Revenues"|4729.744968440005|6231.145593640003|5093.768543929999|11112.25441853985|51739.72092773|10544.277828880004|6656.870170680002|11042.005196010017|7685.291059150003||||114835.07870699988|63308.41638258412
+"II-GİDERLER 
+   Expenditures"||545564.9490353601|556533.6664005801|607983.4787727398|574511.32925609|605758.93775288|566981.39137583|647784.8454121|684353.4733419059|671776.4461832901||||5461248.517530776|7130213.224776293
+ |"  1- Emekli Aylıkları
+      Pensions"|390627.31821228|402258.84318962996|387292.15469406|400380.22329705|391783.27040956|388959.68554235005|456970.47075422|471910.4870753298|456588.65623187454||||3746771.109406355|4914208.591537525
+|"  2- Sigorta Ödemeleri
+      Insurance Payments"|4693.981809769999|4265.24680023|4489.85276635|5266.17122311|3545.7132690500002|5459.1673318|6789.1610545899985|6046.272350190001|6644.323747529999||||47199.890352619994|54266.05892107222
+|"  3- Ek Ödeme
+      Additional Payments"|16623.04299646|16375.017719450001|16309.33985366|16966.68346707|16427.101876480003|16352.366246509999|19280.23688045|19614.90853989|18584.3103896||||156533.00796957003|193385.25681882966
+|"  4-  Sağlık Harcamaları (Yolluk Dahil)
+       Health Expenditures (Including Transportation Allowance)"|116877.82000000002|121621.4057714934|129864.32154841001|139374.15382901|126753.93435064002|147429.41498077998|146294.30343785998|169705.02879924|174589.03893868998||||1272509.4216561234|1665236.2989094353
+|"       Sağlık Harcamaları (Yolluk Hariç) 
+       Health Expenditures (Excluding Transportation Allowance)"|116855.17000000003|121596.3237120534|129837.75906284|139345.87164025|126726.95104424002|147404.16017669998|146214.96805514998|169613.73719530003|174547.95068523998||||1272142.8915717732|1664643.5690746848
+|"  5- Faturalı Ödemeler 
+      Invoiced payments "|11232.40575789179|7357.084334720004|65256.52731659|6952.87348129|62128.600500320004|3849.1347509|12680.932175200001|11122.18590679|10111.75030287||||190691.4945265718|235401.8546057236
+|"  6- Yönetim
+      Management"|2821.561681|2531.225144|2665.158240999999|2807.712422|2659.29636|2532.671783|2981.371859|3098.699584|2918.1150180000004||||25015.812091999996|29810.64373435458
+|"  7- Yatırım
+      Investment"|1.26992052|6.19243195|37.38937107|79.25942792|38.162198|37.90791662|566.10936306|34.98597262|151.08877017||||952.3653719299999|1862.4000000000003
+|"  8- Diğer Giderler
+      Other Expenditures"|2687.5486574382967|2118.6510091066716|2068.734981599861|2684.2521086400025|2422.858788830002|2361.0428238701147|2222.259887720129|2820.905113846059|2189.1627845557014||||21575.41615560684|36042.12024935356
+"III- AÇIK
+     Deficit"||-90173.34517696011|-3591.2988383499905|41063.6211024893|-32530.206374920206|-10154.232158040162|9576.504306280054|16324.081042030011|-14819.222256635898|20375.974811139982||||-63928.12354296632|-43691.93572405446
+" AÇIK FİNANSMANI
+Deficit Financing"||0|0|0|0|0|0|0|0|0||||0|43691.935439375695
+ NOT: 1- Nakit hareketler tablosu dikkate alınarak hazırlanan geçici gerçekleşme tutarlarıdır.|||||||||||||||
+            2- Diğer  gelirlerin içinde faiz,gayrimenkul, katılım payları vs. vardır.|||||||||||||||
+            3- Emekli aylık ödemelerine  katılım payları, icra, nafaka vb.kesintiler ilave edilmiştir. 2008 yılında sosyal yardım zammı emekli aylıklarına ayrıca ilave edilmiştir. |||||||||||||||
+|||||||||||||||
+|||||||||||||||
+|||||||||||||||
+|||||||||||||||
+|||||||||||||||
+|||||||||||||||
+|||||||||||||||
+|||||||||||||||
+|||||||||||||||
+|||||||||||||||
+|||||||||||||||
+|||||||||||||||
+|||||||||||||||
+|||||||||||||||
+|||||||||||| |||
+|||||||||||||||
+|||||||||||| |||
+
+--- 31-Bütçe Transferleri Konsolide
+|||||||||
+|||||||||
+TABLO 31- SOSYAL GÜVENLİK KURUMU BÜTÇE TRANSFERLERİ |||||||||
+Table 31 - Budgetary Transfers to Social Security Institution |||Bin TL / Thousand TL||||||
+"Yıl
+Year"|" Bütçe Transferleri  
+ Budget Transfers"|"Değişim Oranı 
+(%)
+ Rate of Change"|"GSYH'ye Oranı (%)   
+ Rate of GDP"||||||
+2008|35016402.52817147|5.9|3.469646947995516||1009220910.7442802|0.03469646947995516|3.469646947995516|1009220910.7442802|1000.0
+2009|52599690.86354|50.21443399624614|5.18985291942523||1013510241.6229043|0.0518985291942523|5.18985291942523|1013510241.6229043|
+2010|55244258.12500001|5.027723961954145|4.697449388318895||1176047968.9760022|0.04697449388318895|4.697449388318895|1176047968.9760022|
+2011|52772218.43959323|-4.474745012980974|3.7321639585685773||1413984461.171243|0.037321639585685774|3.7321639585685773|1413984461.171243|
+2012|58728292.876687355|11.286382519453596|3.6934888152146366||1590049295.2562125|0.036934888152146364|3.6934888152146366|1590049295.2562125|
+2013|71263763.05700001|21.34485708044258|3.8904871098034617||1831743970.502452|0.038904871098034616|3.8904871098034617|1831743970.502452|
+2014|77335890.46791999|8.5206381903566|3.749876779352851||2062358179.1737309|0.03749876779352851|3.749876779352851|2062358179.1737309|
+2015|79038817.45606|2.20198794872144|3.3575544705131395||2354059126.968695|0.0335755447051314|3.3575544705131395|2354059126.968695|
+2016|108073487.24800003|36.734696604084746|4.10927686433953||2629987971.5057917|0.041092768643395304|4.10927686433953|2629987971.5057917|
+2017|128182906.18700002|18.607171334125837|4.067324145468684||3151529152.8905005|0.04067324145468684|4.067324145468684|3151529152.8905005|
+2018|150530374.529|17.434047180517442|3.9545828534529868||3806479219.358441|0.03954582853452987|3.9545828534529868|3806479219.358441|
+2019|196797505.50855|30.7360764392681|4.470587376593836||4402050310.858503|0.04470587376593836|4.470587376593836|4402050310.858503|
+2020|248846194.28024|26.447839690442|4.839754968603418||5141710600.940779|0.04839754968603418|4.839754968603418|5141710600.940779|
+2021|252083979.06106|1.3011188658862|3.3910514430191254||7433799908.28521|0.03391051443019125|3.3910514430191254|7433799908.28521|
+2022|389030604.4127899|54.3257948647972|2.5383937219850123||15325857491.822416|0.025383937219850123|2.5383937219850123|15325857491.822416|
+2023|849844962.3495|118.45195537566302|3.1369467647540707||27091469064.701385|0.03136946764754071|3.1369467647540707|27091469064.701385|
+2024|1442632708.20247|69.7524574616688|3.2355292215645233||44587225440.198395|0.03235529221564523|3.2355292215645233|44587225440.198395|
+2025|1953838684.9543083|35.435629169173936|3.1||63020905823.87433||||
+2026 Ocak-Eylül (January-September)|1594952062.67883||||44587225440.1984|0.002951712428225144|0.2951712428225144||
+NOT:   1- Nakit hareketler tablosu dikkate alınarak hazırlanan geçici gerçekleşme tutarlarıdır.|||| |||||
+            2- GSYH değerleri TÜİK'ten alınmıştır.|||| |||||
+            3- 2008- 2026 yıllarında bütçe transferlerine ek ödeme, açık ve faturalı ödemelerle devlet katkısı dahildir. 2009- 2026 yıllarına teşvik de dahildir.2011-2026 yıllarına ödeme gücü olmayanların GSS primi de dahildir.|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||| |||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+|||||||||
+ |||||||||

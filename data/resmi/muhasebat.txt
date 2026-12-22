@@ -1,10 +1,410 @@
- | | | | T.C. Hazine ve Maliye BakanlÄ±ÄÄ± | | | | | | | | | | | | | | | | | You need to enable JavaScript to run this app. | | 
- | | 
+https://muhasebat.hmb.gov.tr/
+TREN
+ANASAYFAKURUMSALMEVZUATİSTATİSTİKRAPORLAR VE KILAVUZLARPROJELERİLETİŞİM
+⦾
+MUHASEBAT AKADEMİ
+✉
+BİR FİKRİM VAR
+HABERLER
+TÜMÜNÜ GÖR
+Genel Yönetim Mali İstatistiklerinin Kapsamı ve Veri Takvimi Güncellendi
 
-=== HAM ===
-<!doctype html><html translate="no"><head><title>T.C. Hazine ve Maliye BakanlÄ±ÄÄ±</title><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="T.C. Hazine ve Maliye BakanlÄ±ÄÄ± Resmi Web SayfasÄ±"/><meta property="og:image" itemprop="image" content="https://muhasebat.hmb.gov.tr/favicon.png"/><link rel="icon" href="https://muhasebat.hmb.gov.tr/favicon.png"/><link rel="apple-touch-icon" href="https://muhasebat.hmb.gov.tr/favicon.png"/><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,500,600,700&display=swap" rel="stylesheet"><link rel="manifest" href="/manifest.json"/><link href="/static/css/2.0e1dfa48.chunk.css" rel="stylesheet"><link href="/static/css/main.c681e7aa.chunk.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div><script>!function(e){function t(t){for(var n,i,a=t[0],c=t[1],l=t[2],p=0,s=[];p<a.length;p++)i=a[p],Object.prototype.hasOwnProperty.call(o,i)&&o[i]&&s.push(o[i][0]),o[i]=0;for(n in c)Object.prototype.hasOwnProperty.call(c,n)&&(e[n]=c[n]);for(f&&f(t);s.length;)s.shift()();return u.push.apply(u,l||[]),r()}function r(){for(var e,t=0;t<u.length;t++){for(var r=u[t],n=!0,a=1;a<r.length;a++){var c=r[a];0!==o[c]&&(n=!1)}n&&(u.splice(t--,1),e=i(i.s=r[0]))}return e}var n={},o={1:0},u=[];function i(t){if(n[t])return n[t].exports;var r=n[t]={i:t,l:!1,exports:{}};return e[t].call(r.exports,r,r.exports,i),r.l=!0,r.exports}i.e=function(e){var t=[],r=o[e];if(0!==r)if(r)t.push(r[2]);else{var n=new Promise((function(t,n){r=o[e]=[t,n]}));t.push(r[2]=n);var u,a=document.createElement("script");a.charset="utf-8",a.timeout=120,i.nc&&a.setAttribute("nonce",i.nc),a.src=function(e){return i.p+"static/js/"+({}[e]||e)+"."+{3:"d34fd511"}[e]+".chunk.js"}(e);var c=new Error;u=function(t){a.onerror=a.onload=null,clearTimeout(l);var r=o[e];if(0!==r){if(r){var n=t&&("load"===t.type?"missing":t.type),u=t&&t.target&&t.target.src;c.message="Loading chunk "+e+" failed.\n("+n+": "+u+")",c.name="ChunkLoadError",c.type=n,c.request=u,r[1](c)}o[e]=void 0}};var l=setTimeout((function(){u({type:"timeout",target:a})}),12e4);a.onerror=a.onload=u,document.head.appendChild(a)}return Promise.all(t)},i.m=e,i.c=n,i.d=function(e,t,r){i.o(e,t)||Object.defineProperty(e,t,{enumerable:!0,get:r})},i.r=function(e){"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},i.t=function(e,t){if(1&t&&(e=i(e)),8&t)return e;if(4&t&&"object"==typeof e&&e&&e.__esModule)return e;var r=Object.create(null);if(i.r(r),Object.defineProperty(r,"default",{enumerable:!0,value:e}),2&t&&"string"!=typeof e)for(var n in e)i.d(r,n,function(t){return e[t]}.bind(null,n));return r},i.n=function(e){var t=e&&e.__esModule?function(){return e.default}:function(){return e};return i.d(t,"a",t),t},i.o=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)},i.p="/",i.oe=function(e){throw console.error(e),e};var a=this["webpackJsonphmb-portal-client"]=this["webpackJsonphmb-portal-client"]||[],c=a.push.bind(a);a.push=t,a=a.slice();for(var l=0;l<a.length;l++)t(a[l]);var f=c;r()}([])</script><script src="/static/js/2.69e3e0dd.chunk.js"></script><script src="/static/js/main.6b9fc9b4.chunk.js"></script></body></html><script id="f5_cspm">(function(){var f5_cspm={f5_p:'NOFIEBJLNPPBBIPHKOCDBLIEIONFFHBANEJJGPFEKHAKPJDLKLOHFIOJAJKJDDHNCAFBKDCLAAJDLHDGEBCAHJCJAAAAOEGBIOHHADOFIIECAOJHKHKHCAGFAGJCPLPA',setCharAt:function(str,index,chr){if(index>str.length-1)return str;return str.substr(0,index)+chr+str.substr(index+1);},get_byte:function(str,i){var s=(i/16)|0;i=(i&15);s=s*32;return((str.charCodeAt(i+16+s)-65)<<4)|(str.charCodeAt(i+s)-65);},set_byte:function(str,i,b){var s=(i/16)|0;i=(i&15);s=s*32;str=f5_cspm.setCharAt(str,(i+16+s),String.fromCharCode((b>>4)+65));str=f5_cspm.setCharAt(str,(i+s),String.fromCharCode((b&15)+65));return str;},set_latency:function(str,latency){latency=latency&0xffff;str=f5_cspm.set_byte(str,40,(latency>>8));str=f5_cspm.set_byte(str,41,(latency&0xff));str=f5_cspm.set_byte(str,35,2);return str;},wait_perf_data:function(){try{var wp=window.performance.timing;if(wp.loadEventEnd>0){var res=wp.loadEventEnd-wp.navigationStart;if(res<60001){var cookie_val=f5_cspm.set_latency(f5_cspm.f5_p,res);window.document.cookie='f5avr1034166860aaaaaaaaaaaaaaaa_cspm_='+encodeURIComponent(cookie_val)+';path=/;'+'';}
-return;}}
-catch(err){return;}
-setTimeout(f5_cspm.wait_perf_data,100);return;},go:function(){var chunk=window.document.cookie.split(/\s*;\s*/);for(var i=0;i<chunk.length;++i){var pair=chunk[i].split(/\s*=\s*/);if(pair[0]=='f5_cspm'&&pair[1]=='1234')
-{var d=new Date();d.setTime(d.getTime()-1000);window.document.cookie='f5_cspm=;expires='+d.toUTCString()+';path=/;'+';';setTimeout(f5_cspm.wait_perf_data,100);}}}}
-f5_cspm.go();}());</script>
+Haber Linki İçin Tıklayınız.
+
+Türkiye–Kamboçya Kamu Mali Yönetimi Bilgi ve Tecrübe Paylaşımı Çalıştayı
+
+Haber Linki İçin Tıklayınız.
+
+11. Verimlilik Proje Ödülleri'nde Yapay Zeka Kategorisinde Birincilik Genel Müdürlüğümüzün
+
+Haber Linki İçin Tıklayınız.
+
+Kamu Elektronik Ödeme Sistemlerinin Geliştirilmesine Yönelik Çalıştay Gerçekleştirildi
+
+Haber Linki İçin Tıklayınız.
+
+Merkez Saymanlık Müdürlüklerinde İç Kontrol ve Risk Yönetimi Farkındalık Toplantısı Gerçekleştirildi
+
+Haber Linki İçin Tıklayınız.
+
+Muhasebat Genel Müdürlüğü ile Süleyman Demirel Üniversitesi Arasında İş Birliği Protokolü İmzalandı
+
+Haber Linki İçin Tıklayınız.
+
+Türkiye ile Güney Afrika Arasında IPSAS Alanındaki İş Birliği Kapanış Toplantısı Gerçekleştirildi
+
+Haber Linki İçin Tıklayınız.
+
+Genel Müdürlüğümüzden Emniyet Genel Müdürlüğü ve Sağlık Bakanlığı Merkez Saymanlık Müdürlüklerine Ziyaret
+
+Haber Linki İçin Tıklayınız.
+
+İstanbul İlinde Sunulan Muhasebe Hizmetlerinin Etkinliğinin Artırılmasına Yönelik Görüş ve Değerlendirme Çalıştayı Gerçekleştirildi
+
+Haber Linki İçin Tıklayınız.
+
+DUYURULAR
+TÜMÜNÜ GÖR
+22
+ARA
+2026 Yılı Kesin Hesap Genel Yazısı Yayımlanmıştır.
+GENEL
+
+2026 Yılı Kesin Hesap Genel Yazısı için tıklayınız.
+
+15
+ARA
+2026 Yılı Kasım Ayı Merkezi Yönetim Bütçe İstatistikleri Yayımlandı.
+GENEL
+
+Detaylı Tablolar İçin Tıklayınız
+
+11
+ARA
+Hazine ve Maliye Bakanlığı Stajyer Muhasebat Kontrolörü Alımına İlişkin Duyuru
+GENEL
+
+Detaylar için tıklayınız.
+
+03
+ARA
+2025 Yılı Devlet Mali İstatistikleri Mutabakat Raporu Yayımlandı.
+GENEL
+
+2025 Yılı Devlet Mali İstatistikleri Mutabakat Raporu İçin Tıklayınız.
+
+30
+KAS
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri Yayımlandı.
+GENEL
+
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri için Tıklayınız.
+
+16
+KAS
+2026 Yılı Ekim Ayı Merkezi Yönetim Bütçe İstatistikleri Yayımlandı.
+GENEL
+
+Detaylı Tablolar İçin Tıklayınız
+
+02
+KAS
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri Yayımlandı.
+GENEL
+
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri için Tıklayınız.
+
+15
+EKİ
+2026 Yılı Eylül Ayı Merkezi Yönetim Bütçe İstatistikleri Yayımlandı.
+GENEL
+
+Detaylı Tablolar İçin Tıklayınız
+
+30
+EYL
+2026 Yılı Ocak-Haziran Dönemi Genel Yönetim Sektörü Mali İstatistikleri Yayımlandı.
+GENEL
+
+2026 Yılı Ocak-Haziran Dönemi Genel Yönetim Sektörü Mali İstatistikleri için Tıklayınız.
+
+30
+EYL
+2026 Yılı Ocak-Haziran Dönemi Genel Yönetim Bütçe İstatistikleri Yayımlandı.
+GENEL
+
+2026 Yılı Ocak-Haziran Dönemi Genel Yönetim Bütçe İstatistikleri için Tıklayınız.
+
+30
+EYL
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri Yayımlandı.
+GENEL
+
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri için Tıklayınız.
+
+15
+EYL
+2026 Yılı Ağustos Ayı Merkezi Yönetim Bütçe İstatistikleri Yayımlandı.
+GENEL
+
+Detaylı Tablolar İçin Tıklayınız
+
+31
+AĞU
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri Yayımlandı.
+GENEL
+
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri için Tıklayınız.
+
+17
+AĞU
+2026 Yılı Temmuz Ayı Merkezi Yönetim Bütçe İstatistikleri Yayımlandı.
+GENEL
+
+Detaylı Tablolar İçin Tıklayınız
+
+31
+TEM
+2025 Yılı Genel Yönetim Sektörü Mali İstatistik Analiz Raporu Yayımlandı.
+GENEL
+
+2025 Yılı Genel Yönetim Sektörü Mali İstatistik Analiz Raporuna ulaşmak için Tıklayınız.
+
+31
+TEM
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri Yayımlandı.
+GENEL
+
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri için Tıklayınız.
+
+16
+TEM
+2026 Yılı Haziran Ayı Merkezi Yönetim Bütçe İstatistikleri Yayımlandı.
+GENEL
+
+Detaylı Tablolar İçin Tıklayınız
+
+30
+HAZ
+2026 Yılı Ocak-Mart Dönemi Genel Yönetim Bütçe İstatistikleri Yayımlandı.
+GENEL
+
+2026 Yılı Ocak-Mart Dönemi Genel Yönetim Bütçe İstatistikleri için Tıklayınız.
+
+30
+HAZ
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri Yayımlandı.
+GENEL
+
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri için Tıklayınız.
+
+30
+HAZ
+2026 Yılı Ocak-Mart Dönemi Genel Yönetim Sektörü Mali İstatistikleri Yayımlandı.
+GENEL
+
+2026 Yılı Ocak-Mart Dönemi Genel Yönetim Sektörü Mali İstatistikleri için Tıklayınız.
+
+BÜLTENLER VE RAPORLAR
+
+
+2026 KASIM
+
+
+2025 YILI
+
+
+2025 YILI
+
+
+2024 YILI
+
+
+2026 TEMMUZ
+
+
+2026 TEMMUZ
+
+
+2025 YILI
+
+
+2025 YILI
+
+
+2024 YILI
+
+
+2026 TEMMUZ
+
+
+MUHASEBAT TANITIM VİDEOLARI
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Adres: T.C. Hazine ve Maliye Bakanlığı, Devlet Mahallesi Dikmen Caddesi No:12 06420 Çankaya / ANKARA
+
+Telefon: 0 (312) 415 29 00
+
+Linkedin
+
+X-Twitter
+
+Facebook
+
+Instagram
+
+Youtube
+
+WhatsApp
+
+Vergi İletişim Merkezi (VİMER): 189
+
+KURUMSAL
+Misyon – Vizyon
+Görev ve Yetkiler
+Tanıtım Sayfası
+İletişim
+BAĞLANTILAR
+Cumhurbaşkanlığı
+TBMM
+Merkez Bankası
+TÜİK
+Sosyal Güvenlik Kurumu
+HIZLI ERİŞİM
+Bütünleşik Kamu Mali Yönetim Bilişim Sistemi
+KBS
+Genel Yönetim Mali İstatistikleri
+Veri Yayımlama Takvimi
+Devlet Muhasebesi Standartları Kurulu (DMSK)
+Mevzuat Bilgi Sistemi
+E-Devlet
+Resmi Gazete
+T.C. Hazine ve Maliye Bakanlığı © 2018 Tüm hakları saklıdır.
+
+=== BAĞLANTILAR ===
+ | https://muhasebat.hmb.gov.tr/
+TR | https://www.hmb.gov.tr/
+EN | https://en.hmb.gov.tr/general-government
+TR | https://www.hmb.gov.tr/
+EN | https://en.hmb.gov.tr/general-government
+ANASAYFA | https://muhasebat.hmb.gov.tr/
+KURUMSAL | https://muhasebat.hmb.gov.tr/#
+ | https://muhasebat.hmb.gov.tr/genel-mudur
+ | https://muhasebat.hmb.gov.tr/genel-mudurun-mesaji
+ | https://muhasebat.hmb.gov.tr/misyon-ve-vizyon
+ | https://muhasebat.hmb.gov.tr/#
+ | https://muhasebat.hmb.gov.tr/cumhuriyet-oncesi
+ | https://muhasebat.hmb.gov.tr/#
+ | https://muhasebat.hmb.gov.tr/sivas-mali-kayit-ornekleri
+ | https://muhasebat.hmb.gov.tr/bursa-mali-kayit-ornekleri
+ | https://muhasebat.hmb.gov.tr/cumhuriyet-donemi
+ | https://muhasebat.hmb.gov.tr/teskilat-semasi
+ | https://muhasebat.hmb.gov.tr/organizasyon-yapisi
+ | https://muhasebat.hmb.gov.tr/birim-yonergesi
+ | https://muhasebat.hmb.gov.tr/gorev-ve-yetkiler
+ | https://muhasebat.hmb.gov.tr/tanitim-sayfasi
+ | https://etik.hmb.gov.tr/
+MEVZUAT | https://muhasebat.hmb.gov.tr/#
+ | https://muhasebat.hmb.gov.tr/kanunlar
+ | https://muhasebat.hmb.gov.tr/merkezi-yonetim-kesin-hesap-kanunlari
+ | https://www.hmb.gov.tr/kurumsal-mevzuat
+ | https://muhasebat.hmb.gov.tr/enflasyon-duzeltmesi-egitimi
+ | https://muhasebat.hmb.gov.tr/hesap-planlari
+ | https://muhasebat.hmb.gov.tr/tasinir-kod-listesi
+ | https://muhasebat.hmb.gov.tr/defter-belge-ve-cetveller
+İSTATİSTİK | https://muhasebat.hmb.gov.tr/#
+ | https://muhasebat.hmb.gov.tr/genel-yonetim-mali-istatistikleri
+ | https://muhasebat.hmb.gov.tr/doner-sermaye-istatistikleri
+RAPORLAR VE KILAVUZLAR | https://muhasebat.hmb.gov.tr/#
+ | https://muhasebat.hmb.gov.tr/#
+ | https://muhasebat.hmb.gov.tr/mali-analiz-rehberleri
+ | https://muhasebat.hmb.gov.tr/uygulama-kilavuzlari
+ | https://muhasebat.hmb.gov.tr/#
+ | https://muhasebat.hmb.gov.tr/faaliyet-raporlari
+ | https://muhasebat.hmb.gov.tr/mali-analiz-raporlari-ve-bultenleri
+ | https://muhasebat.hmb.gov.tr/mali-istatistik-analiz-raporu
+ | https://muhasebat.hmb.gov.tr/vatandas-kesin-hesap-raporlari
+ | https://muhasebat.hmb.gov.tr/genel-yonetim-mali-istatistikleri
+ | https://muhasebat.hmb.gov.tr/devlet-mali-istatistikleri-mutabakat-raporlari
+ | https://muhasebat.hmb.gov.tr/uluslararasi-toplanti-calisma-ve-proje-raporlari
+PROJELER | https://muhasebat.hmb.gov.tr/projeler
+İLETİŞİM | https://muhasebat.hmb.gov.tr/iletisim
+⦾ MUHASEBAT AKADEMİ | https://muhasebat.hmb.gov.tr/muhasebat-akademi
+✉ BİR FİKRİM VAR | https://muhasebat.hmb.gov.tr/bir-fikrim-var
+ | https://muhasebat.hmb.gov.tr/bkmybs
+ | https://butunlesik.hmb.gov.tr/
+ | https://dijitalmuhasebat.hmb.gov.tr/arabuluculuk-odemesi
+TÜMÜNÜ GÖR | https://muhasebat.hmb.gov.tr/haberler
+ | https://muhasebat.hmb.gov.tr/#
+ | https://muhasebat.hmb.gov.tr/#
+ | https://muhasebat.hmb.gov.tr/duyuru/genel-yonetim-mali-istatistiklerinin-kapsami-ve-veri-takvimi-guncellendi
+Genel Yönetim Mali İstatistiklerinin Kapsamı ve Veri Takvimi Güncellendi | https://muhasebat.hmb.gov.tr/duyuru/genel-yonetim-mali-istatistiklerinin-kapsami-ve-veri-takvimi-guncellendi
+ | https://muhasebat.hmb.gov.tr/duyuru/turkiye-kambocya-kamu-mali-yonetimi-bilgi-ve-tecrube-paylasimi-calistayi
+Türkiye–Kamboçya Kamu Mali Yönetimi Bilgi ve Tecrübe Paylaşımı Çalıştayı | https://muhasebat.hmb.gov.tr/duyuru/turkiye-kambocya-kamu-mali-yonetimi-bilgi-ve-tecrube-paylasimi-calistayi
+ | https://muhasebat.hmb.gov.tr/duyuru/47872
+11. Verimlilik Proje Ödülleri'nde Yapay Zeka Kategorisinde Birincilik Genel Müdürlüğümüzün | https://muhasebat.hmb.gov.tr/duyuru/47872
+ | https://muhasebat.hmb.gov.tr/duyuru/kamu-elektronik-odeme-sistemlerinin-gelistirilmesine-yonelik-calistay-gerceklestirildi
+Kamu Elektronik Ödeme Sistemlerinin Geliştirilmesine Yönelik Çalıştay Gerçekleştirildi | https://muhasebat.hmb.gov.tr/duyuru/kamu-elektronik-odeme-sistemlerinin-gelistirilmesine-yonelik-calistay-gerceklestirildi
+ | https://muhasebat.hmb.gov.tr/duyuru/45897
+Merkez Saymanlık Müdürlüklerinde İç Kontrol ve Risk Yönetimi Farkındalık Toplantısı Gerçekleştirildi | https://muhasebat.hmb.gov.tr/duyuru/45897
+ | https://muhasebat.hmb.gov.tr/duyuru/muhasebat-genel-mudurlugu-ile-suleyman-demirel-universitesi-arasinda-is-birligi-protokolu-imzalandi
+Muhasebat Genel Müdürlüğü ile Süleyman Demirel Üniversitesi Arasında İş Birliği Protokolü İmzalandı | https://muhasebat.hmb.gov.tr/duyuru/muhasebat-genel-mudurlugu-ile-suleyman-demirel-universitesi-arasinda-is-birligi-protokolu-imzalandi
+ | https://muhasebat.hmb.gov.tr/duyuru/turkiye-ile-guney-afrika-arasinda-ipsas-alanindaki-is-birligi-kapanis-toplantisi-gerceklestirildi
+Türkiye ile Güney Afrika Arasında IPSAS Alanındaki İş Birliği Kapanış Toplantısı Gerçekleştirildi | https://muhasebat.hmb.gov.tr/duyuru/turkiye-ile-guney-afrika-arasinda-ipsas-alanindaki-is-birligi-kapanis-toplantisi-gerceklestirildi
+ | https://muhasebat.hmb.gov.tr/duyuru/genel-mudurlugumuzden-emniyet-genel-mudurlugu-ve-saglik-bakanligi-merkez-saymanlik-mudurluklerine-ziyaret
+Genel Müdürlüğümüzden Emniyet Genel Müdürlüğü ve Sağlık Bakanlığı Merkez Saymanlık Müdürlüklerine Ziyaret | https://muhasebat.hmb.gov.tr/duyuru/genel-mudurlugumuzden-emniyet-genel-mudurlugu-ve-saglik-bakanligi-merkez-saymanlik-mudurluklerine-ziyaret
+ | https://muhasebat.hmb.gov.tr/duyuru/istanbul-ilinde-sunulan-muhasebe-hizmetlerinin-etkinliginin-artirilmasina-yonelik-gorus-ve-degerlendirme-calistayi-gerceklestirildi
+İstanbul İlinde Sunulan Muhasebe Hizmetlerinin Etkinliğinin Artırılmasına Yönelik Görüş ve Değerlendirme Çalıştayı Gerçekleştirildi | https://muhasebat.hmb.gov.tr/duyuru/istanbul-ilinde-sunulan-muhasebe-hizmetlerinin-etkinliginin-artirilmasina-yonelik-gorus-ve-degerlendirme-calistayi-gerceklestirildi
+Tümünü Gör | https://muhasebat.hmb.gov.tr/haberler
+TÜMÜNÜ GÖR | https://muhasebat.hmb.gov.tr/kategori/genel
+ | https://muhasebat.hmb.gov.tr/#
+ | https://muhasebat.hmb.gov.tr/#
+2026 Yılı Kesin Hesap Genel Yazısı Yayımlanmıştır. | https://muhasebat.hmb.gov.tr/duyuru/2026-yili-kesin-hesap-genel-yazisi-yayimlanmistir
+2026 Yılı Kasım Ayı Merkezi Yönetim Bütçe İstatistikleri Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2026-yili-kasim-ayi-merkezi-yonetim-butce-istatistikleri-yayimlandi
+Hazine ve Maliye Bakanlığı Stajyer Muhasebat Kontrolörü Alımına İlişkin Duyuru | https://muhasebat.hmb.gov.tr/duyuru/hazine-ve-maliye-bakanligi-stajyer-muhasebat-kontroloru-alimina-iliskin-duyuru-3
+2025 Yılı Devlet Mali İstatistikleri Mutabakat Raporu Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2025-yili-devlet-mali-istatistikleri-mutabakat-raporu-yayimlandi
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2026-yili-merkezi-yonetim-aylik-mali-istatistikleri-yayimlandi-10
+2026 Yılı Ekim Ayı Merkezi Yönetim Bütçe İstatistikleri Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2026-yili-ekim-ayi-merkezi-yonetim-butce-istatistikleri-yayimlandi
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2026-yili-merkezi-yonetim-aylik-mali-istatistikleri-yayimlandi-9
+2026 Yılı Eylül Ayı Merkezi Yönetim Bütçe İstatistikleri Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2026-yili-eylul-ayi-merkezi-yonetim-butce-istatistikleri-yayimlandi
+2026 Yılı Ocak-Haziran Dönemi Genel Yönetim Sektörü Mali İstatistikleri Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2026-yili-ocak-haziran-donemi-genel-yonetim-sektoru-mali-istatistikleri-yayimlandi
+2026 Yılı Ocak-Haziran Dönemi Genel Yönetim Bütçe İstatistikleri Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2026-yili-ocak-haziran-donemi-genel-yonetim-butce-istatistikleri-yayimlandi
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2026-yili-merkezi-yonetim-aylik-mali-istatistikleri-yayimlandi-8
+2026 Yılı Ağustos Ayı Merkezi Yönetim Bütçe İstatistikleri Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2026-yili-agustos-ayi-merkezi-yonetim-butce-istatistikleri-yayimlandi
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2026-yili-merkezi-yonetim-aylik-mali-istatistikleri-yayimlandi-7
+2026 Yılı Temmuz Ayı Merkezi Yönetim Bütçe İstatistikleri Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2026-yili-temmuz-ayi-merkezi-yonetim-butce-istatistikleri-yayimlandi
+2025 Yılı Genel Yönetim Sektörü Mali İstatistik Analiz Raporu Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2025-yili-genel-yonetim-sektoru-mali-istatistik-analiz-raporu-yayimlandi
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2026-yili-merkezi-yonetim-aylik-mali-istatistikleri-yayimlandi-6
+2026 Yılı Haziran Ayı Merkezi Yönetim Bütçe İstatistikleri Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2026-yili-haziran-ayi-merkezi-yonetim-butce-istatistikleri-yayimlandi
+2026 Yılı Ocak-Mart Dönemi Genel Yönetim Bütçe İstatistikleri Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2026-yili-ocak-mart-donemi-genel-yonetim-butce-istatistikleri-yayimlandi
+2026 Yılı Merkezi Yönetim Aylık Mali İstatistikleri Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2026-yili-merkezi-yonetim-aylik-mali-istatistikleri-yayimlandi-5
+2026 Yılı Ocak-Mart Dönemi Genel Yönetim Sektörü Mali İstatistikleri Yayımlandı. | https://muhasebat.hmb.gov.tr/duyuru/2025-yili-ocak-mart-donemi-genel-yonetim-sektoru-mali-istatistikleri-yayimlandi
+Tümünü Gör | https://muhasebat.hmb.gov.tr/kategori/genel
+2026 KASIM | https://muhasebat.hmb.gov.tr/pdf/1/
+2025 YILI | https://muhasebat.hmb.gov.tr/pdf/2/
+2025 YILI | https://muhasebat.hmb.gov.tr/pdf/3/
+2024 YILI | https://muhasebat.hmb.gov.tr/pdf/4/
+2026 TEMMUZ | https://muhasebat.hmb.gov.tr/pdf/5/
+2026 TEMMUZ | https://muhasebat.hmb.gov.tr/pdf/1/
+2025 YILI | https://muhasebat.hmb.gov.tr/pdf/2/
+2025 YILI | https://muhasebat.hmb.gov.tr/pdf/3/
+2024 YILI | https://muhasebat.hmb.gov.tr/pdf/4/
+2026 TEMMUZ | https://muhasebat.hmb.gov.tr/pdf/5/
+Linkedin | https://www.linkedin.com/in/muhasebatsosyal/
+X-Twitter | https://twitter.com/muhasebatsosyal
+Facebook | https://www.facebook.com/profile.php?id=61552753144897
+Instagram | https://www.instagram.com/muhasebatsosyal/
+Youtube | https://youtube.com/@muhasebatsosyal
+WhatsApp | https://whatsapp.com/channel/0029VabcTjaBadmfbq4nO33m
+Misyon – Vizyon | https://muhasebat.hmb.gov.tr/misyon-ve-vizyon
+Görev ve Yetkiler | https://muhasebat.hmb.gov.tr/gorev-ve-yetkiler
+Tanıtım Sayfası | https://muhasebat.hmb.gov.tr/tanitim-sayfasi
+İletişim | https://muhasebat.hmb.gov.tr/iletisim
+Cumhurbaşkanlığı | https://www.tccb.gov.tr/
+TBMM | https://www.tbmm.gov.tr/
+Merkez Bankası | http://www.tcmb.gov.tr/
+TÜİK | http://www.tuik.gov.tr/
+Sosyal Güvenlik Kurumu | http://www.sgk.gov.tr/
+Bütünleşik Kamu Mali Yönetim Bilişim Sistemi | https://butunlesik.hmb.gov.tr/
+KBS | https://www.kbs.gov.tr/
+Genel Yönetim Mali İstatistikleri | https://muhasebat.hmb.gov.tr/genel-yonetim-mali-istatistikleri
+Veri Yayımlama Takvimi | https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi
+Devlet Muhasebesi Standartları Kurulu (DMSK) | https://www.hmb.gov.tr/dmsk-tarihce
+Mevzuat Bilgi Sistemi | https://www.mevzuat.gov.tr/
+E-Devlet | https://www.turkiye.gov.tr/
+Resmi Gazete | https://www.resmigazete.gov.tr/

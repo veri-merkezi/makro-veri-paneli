@@ -1,28 +1,41 @@
-[TAMAM] hmb_borc: 5089 bayt, 0 bağlantı https://www.hmb.gov.tr/kamu-finansmani-istatistikleri
-[TAMAM] hmb_duyuru: 5089 bayt, 0 bağlantı https://www.hmb.gov.tr/duyurular
-[TAMAM] hmb_haber: 5089 bayt, 0 bağlantı https://www.hmb.gov.tr/haberler
-[TAMAM] kmyd: 5092 bayt, 0 bağlantı https://kmyd.hmb.gov.tr/duyuru/2026-kasim-merkezi-yonetim-butce-gerceklesmeleri
-[TAMAM] muhasebat: 5107 bayt, 0 bağlantı https://muhasebat.hmb.gov.tr/merkezi-yonetim-butce-istatistikleri
-[TAMAM] muhasebat_ana: 5107 bayt, 0 bağlantı https://muhasebat.hmb.gov.tr/
-[TAMAM] sgk_aylik: 95362 bayt, 103 bağlantı https://www.sgk.gov.tr/Istatistik/Aylik/42919466-593f-4600-937d-1f95c9e252e6
-[TAMAM] sgk_ana: 80332 bayt, 103 bağlantı https://www.sgk.gov.tr/istatistik/index/6863b1e8-c384-4f46-90c6-511dac2376d2
-    + sgk_ana_1 html 95362 | Ayl&#x131;k &#x130;statistik B&#xFC;ltenleri | https://www.sgk.gov.tr/Istatistik/Aylik/42919466-593f-4600-937d-1f95c9e252e6/
-    + sgk_ana_2 html 95362 | tıklayınız | https://www.sgk.gov.tr/istatistik/aylik/42919466-593f-4600-937d-1f95c9e252e6
-[TAMAM] sbb_kamu: 129559 bayt, 100 bağlantı https://www.sbb.gov.tr/kamu-sektoru-istihdam-sayilari-2026-3-ceyrek/
-    + sbb_kamu_1 html 103701 | Kamu Sektörü İstihdam Sayıları | https://www.sbb.gov.tr/kamu-istihdami/
-    + sbb_kamu_2 xls 17818 |  | https://www.sbb.gov.tr/wp-content/uploads/2026/11/3-Kamu-Sektoru-Istihdam-Sayilari-2026-3.xlsx
-    + sbb_kamu_3 html 129551 | Masaüstü Görünümüne Geç | https://www.sbb.gov.tr/kamu-sektoru-istihdam-sayilari-2026-3-ceyrek/?device=1
-[TAMAM] tuik_dis_ticaret: 3946 bayt, 0 bağlantı https://veriportali.tuik.gov.tr/tr/press/58241
-[TAMAM] tuik_gsyh2: 2201 bayt, 0 bağlantı https://veriportali.tuik.gov.tr/tr/press/58211
-[TAMAM] tuik_yoksulluk: 2201 bayt, 0 bağlantı https://veriportali.tuik.gov.tr/tr/search?q=yoksulluk
-[TAMAM] tuik_saglik: 2201 bayt, 0 bağlantı https://veriportali.tuik.gov.tr/tr/search?q=sa%C4%9Fl%C4%B1k%20harcamalar%C4%B1
-[TAMAM] tuik_gelir: 2201 bayt, 0 bağlantı https://veriportali.tuik.gov.tr/tr/search?q=gelir%20da%C4%9F%C4%B1l%C4%B1m%C4%B1
-[YOK] gib: HTTP 404 https://www.gib.gov.tr/vergi-istatistikleri
-[TAMAM] aile: 173196 bayt, 140 bağlantı https://www.aile.gov.tr/istatistikler/
-    + aile_1 html 164602 | Engelli ve Yaşlı Hizmetleri Genel Müdürlüğü | https://www.aile.gov.tr/projeler/eyhgm-projeler/
-    + aile_2 html 278075 | Engelli ve Yaşlı Hizmetleri Genel Müdürlüğü | https://www.aile.gov.tr/eyhgm
-    + aile_3 html 227215 | Engelli ve Yaşlı Hizmetleri | https://www.aile.gov.tr/yayinlar/raporlar/engelli-ve-yasli-hizmetleri/
-[TAMAM] bkm: 42434 bayt, 114 bağlantı https://bkm.com.tr/raporlar-ve-yayinlar/donemsel-bilgiler/
-    + bkm_1 html 85945 | Kart Sayıları | https://bkm.com.tr/tr/kart-sayilari/
-    + bkm_2 html 67402 | Temassız Kart Sayıları | https://bkm.com.tr/temassiz-kart-sayilari/
-[YOK] narkotik: HTTP 404 https://www.narkotik.pol.tr/turkiye-uyusturucu-raporlari
+[SGK] Mali İstatistikler: yıllar ['0', '2009', '2010', '2011', '2012', '2013']
+[SGK] aylar ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9']
+    + sgk_mali 427895 bc7d0b64-4102-4791-b495-644b42e7d189.xlsx
+[SGK] Sigortalı İstatistikleri: yıllar ['0', '2009', '2010', '2011', '2012', '2013']
+[SGK] aylar ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9']
+    + sgk_sigortali 449746 04747460-ba3c-46bc-8a7e-f904b8cae7a5.xlsx
+[TAMAM] tuik_dis_ticaret: 632 karakter, 24 bağlantı https://veriportali.tuik.gov.tr/tr/press/58241
+[TAMAM] tuik_yoksulluk: 750 karakter, 24 bağlantı https://veriportali.tuik.gov.tr/tr/search?q=yoksulluk
+[TAMAM] tuik_gelir: 755 karakter, 24 bağlantı https://veriportali.tuik.gov.tr/tr/search?q=gelir%20da%C4%9F%C4%B1l%C4%B1m%C4%B1
+[TAMAM] tuik_saglik: 759 karakter, 24 bağlantı https://veriportali.tuik.gov.tr/tr/search?q=sa%C4%9Fl%C4%B1k%20harcamalar%C4%B1
+[TAMAM] hmb_ana: 4264 karakter, 122 bağlantı https://www.hmb.gov.tr/
+[TAMAM] hmb_ana_1: 1557 karakter, 88 bağlantı https://www.hmb.gov.tr/duyuru/30-kasim-2026-tarihi-itibariyla-merkezi-yonetim-borc-stoku
+[TAMAM] hmb_istatistik: 1989 karakter, 416 bağlantı https://www.hmb.gov.tr/kamu-finansmani-istatistikleri
+[TAMAM] hmb_istatistik_1: 1989 karakter, 416 bağlantı https://www.hmb.gov.tr/kamu-finansmani-istatistikleri#
+    + hmb_istatistik_1_1 dosya 690688 | Merkezi Yönetim Borç Stoku Döviz-Faiz Yapısı | https://ms.hmb.gov.tr/uploads/2026/12/Merkezi_Yonetim_Borc_Stoku_Doviz-Faiz_Yapisi-ea2f8acc7a5b529e.xls
+    + hmb_istatistik_1_2 dosya 481167 |  | https://ms.hmb.gov.tr/uploads/2024/08/Merkezi-Yonetim-Doviz-Faiz-Yapisi.pdf
+    + hmb_istatistik_1_3 dosya 251904 | Merkezi Yönetim Borç Stoku Enstrüman Dağılımı | https://ms.hmb.gov.tr/uploads/2026/12/Merkezi_Yonetim_Borc_Stoku_Enstruman_Dagilimi-84cb7933cd63d42a.xls
+    + hmb_istatistik_2 dosya 690688 | Merkezi Yönetim Borç Stoku Döviz-Faiz Yapısı | https://ms.hmb.gov.tr/uploads/2026/12/Merkezi_Yonetim_Borc_Stoku_Doviz-Faiz_Yapisi-ea2f8acc7a5b529e.xls
+    + hmb_istatistik_3 dosya 251904 | Merkezi Yönetim Borç Stoku Enstrüman Dağılımı | https://ms.hmb.gov.tr/uploads/2026/12/Merkezi_Yonetim_Borc_Stoku_Enstruman_Dagilimi-84cb7933cd63d42a.xls
+    + hmb_istatistik_4 dosya 69632 | Merkezi Yönetim Borç Stokunun Vadeye Kalan Ortalama Süresi | https://ms.hmb.gov.tr/uploads/2026/12/Merkezi_Yonetim_Borc_Stokunun_Vadeye_Kalan_Ortalama_Suresi-28141d28a9cc7b28.xls
+    + hmb_istatistik_5 dosya 54153 | Merkezi Yönetim Borç Servisi | https://ms.hmb.gov.tr/uploads/2026/01/Merkezi_Yonetim_Borc_Servisi-0a66feb4c7adb40c.xlsx
+[TAMAM] hmb_duyuru: 1199 karakter, 88 bağlantı https://www.hmb.gov.tr/duyurular
+[TAMAM] kmyd: 5623 karakter, 57 bağlantı https://kmyd.hmb.gov.tr/
+[TAMAM] kmyd_1: 1339 karakter, 30 bağlantı https://kmyd.hmb.gov.tr/duyuru/2026-kasim-merkezi-yonetim-butce-gerceklesmeleri
+    - kmyd_1_1 TimeoutError APIRequestContext.get: Timeout 60000ms exceeded.
+Call log:
+  - → GET https://ms.hmb.gov.tr | 2026 Kasım Merkezi Yönetim Bütçe Gerçekleşmeleri Raporu | https://ms.hmb.gov.tr/uploads/sites/23/2026/12/Kasim-2026-Aylik-Butce-Gerceklesme-Raporu-6547637f5742552d.pdf
+[TAMAM] muhasebat: 5006 karakter, 131 bağlantı https://muhasebat.hmb.gov.tr/
+[TAMAM] muhasebat_1: 874 karakter, 73 bağlantı https://muhasebat.hmb.gov.tr/duyuru/2026-yili-kasim-ayi-merkezi-yonetim-butce-istatistikleri-yayimlandi
+[TAMAM] muhasebat_2: 872 karakter, 73 bağlantı https://muhasebat.hmb.gov.tr/duyuru/2026-yili-ekim-ayi-merkezi-yonetim-butce-istatistikleri-yayimlandi
+[TAMAM] muhasebat_3: 872 karakter, 73 bağlantı https://muhasebat.hmb.gov.tr/duyuru/2026-yili-eylul-ayi-merkezi-yonetim-butce-istatistikleri-yayimlandi
+[TAMAM] muhasebat_4: 875 karakter, 73 bağlantı https://muhasebat.hmb.gov.tr/duyuru/2026-yili-agustos-ayi-merkezi-yonetim-butce-istatistikleri-yayimlandi
+[TAMAM] muhasebat_5: 876 karakter, 73 bağlantı https://muhasebat.hmb.gov.tr/duyuru/2026-yili-temmuz-ayi-merkezi-yonetim-butce-istatistikleri-yayimlandi
+[TAMAM] gib: 2426 karakter, 43 bağlantı https://www.gib.gov.tr/
+[TAMAM] tcmb_faiz: 2403 karakter, 176 bağlantı https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Merkez+Bankasi+Faiz+Oranlari/1+Hafta+Repo
+[TAMAM] aile: 2559 karakter, 65 bağlantı https://www.aile.gov.tr/eyhgm/istatistikler/
+[TAMAM] narkotik: 2742 karakter, 141 bağlantı https://www.narkotik.pol.tr/
+[TAMAM] narkotik_1: 1439 karakter, 115 bağlantı https://www.narkotik.pol.tr/2026-turkiye-uyusturucu-raporu-yayimlanmistir
+    + narkotik_1_2 dosya 4695284 | tıklayın. | https://www.narkotik.pol.tr/kurumlar/narkotik.pol.tr/Duyurular/Turkiye_Uyusturucu_Raporu_2026_.pdf
+[TAMAM] narkotik_2: 1444 karakter, 115 bağlantı https://www.narkotik.pol.tr/narkolog-2026-profil-analiz-raporu-yayimlanmistir
+    + narkotik_2_2 dosya 7938509 | İÇERİĞE ULAŞMAK İÇİN TIKLAYINIZ | https://www.narkotik.pol.tr/kurumlar/narkotik.pol.tr/TUB%C4%B0M/Narkolog-2026.pdf
