@@ -11,9 +11,18 @@ on:
         description: "Hatalı akışları da yeniden dene (1)"
         required: false
         default: ""
+      zincir:
+        description: "Zincirdeki çalışma sırası (elle başlatırken 0)"
+        required: false
+        default: "0"
+
+concurrency:
+  group: tuik-arsiv
+  cancel-in-progress: false
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   arsiv:
@@ -49,3 +58,15 @@ jobs:
           git add -A
           git diff --cached --quiet || git commit -m "TÜİK arşiv $(date +%F-%H%M)"
           for i in 1 2 3 4; do git pull --rebase -q && git push && break || sleep 5; done
+      - name: Zincir kararı
+        id: zincir
+        if: always()
+        env:
+          ZINCIR: ${{ inputs.zincir }}
+          AKIS: ${{ inputs.akis }}
+        run: python tuik_zincir.py
+      - name: Sonraki çalışmayı başlat
+        if: always() && steps.zincir.outputs.devam == '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run tuik-arsiv.yml --ref main -f zincir=${{ steps.zincir.outputs.sonraki }}

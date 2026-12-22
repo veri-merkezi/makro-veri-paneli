@@ -10,10 +10,11 @@ KATALOG, DURUM, KLASOR = "data/tuik_katalog.csv", "data/tuik_arsiv_durum.csv", "
 SURE = int(os.environ.get("ARSIV_SURE_DK", "48")) * 60
 ISCI = int(os.environ.get("ARSIV_ISCI", "3"))
 ZAMAN = int(os.environ.get("ARSIV_ZAMAN", "180"))
-YENIDEN = os.environ.get("ARSIV_YENIDEN", "") == "1"      # hatalı akışları da yeniden dene
+YENIDEN = os.environ.get("ARSIV_YENIDEN", "") == "1"
+ENFAZLA_DENEME = 3   # bu kadar denemede başarısız akıştan vazgeçilir (ARSIV_YENIDEN=1 ile yeniden denenir)      # hatalı akışları da yeniden dene
 SADECE = [x for x in os.environ.get("ARSIV_AKIS", "").split(",") if x.strip()]  # belirli akışlar (deneme için)
 ENFAZLA_BAYT = 90 * 1024 * 1024                           # GitHub 100 MB üstü dosyayı reddeder
-SUTUN = ["id", "ad_tr", "durum", "boyutlar", "bolge_duzey", "bolge_boyut", "siklik", "mod", "seri_sayisi", "satir", "ilk_donem", "son_donem", "bayt", "parca", "sure_sn", "not"]
+SUTUN = ["id", "ad_tr", "durum", "boyutlar", "bolge_duzey", "bolge_boyut", "siklik", "mod", "seri_sayisi", "satir", "ilk_donem", "son_donem", "bayt", "parca", "sure_sn", "deneme", "not"]
 PENCERE = [(1900, 1999), (2000, 2009), (2010, 2014), (2015, 2017), (2018, 2019)] + [(y, y) for y in range(2020, time.gmtime().tm_year + 1)]
 YAPI_DISI = tp.YAPI_DISI
 
@@ -323,7 +324,10 @@ def main():
                     en = (dz, b)
             e["bolge_duzey"], e["bolge_boyut"] = en
     bitmis = {"tamam", "boş", "eksik parça", "çok büyük"} if not YENIDEN else {"tamam", "boş", "çok büyük"}
-    isler = [a for a in akislar if durum.get(a["id"], {}).get("durum") not in bitmis]
+    def bitti(a):
+        e = durum.get(a["id"], {})
+        return e.get("durum") in bitmis or (not YENIDEN and int(e.get("deneme") or 0) >= ENFAZLA_DENEME and e.get("durum"))
+    isler = [a for a in akislar if not bitti(a)]
     isler.sort(key=lambda a: 1 if a["id"] in durum else 0)   # hiç denenmemişler önce, hatalılar sona
     print(f"{len(akislar)} akış, {len(isler)} iş bekliyor, {ISCI} işçi, zaman aşımı {ZAMAN} sn", flush=True)
     kilit, yerel = threading.Lock(), threading.local()
@@ -331,7 +335,7 @@ def main():
     if not token_yenile(tok, anahtar):
         sys.exit("Token alınamadı.")
     bas = time.time()
-    sayac = [0]
+    sayac, basarili = [0], [0]
 
     def is_yap(a):
         if time.time() - bas > SURE:
@@ -344,8 +348,10 @@ def main():
             s = {k: "" for k in SUTUN}
             s.update(id=a["id"], ad_tr=a["ad_tr"], durum="beklenmeyen hata", **{"not": type(ex).__name__})
         with kilit:
+            s["deneme"] = int(durum.get(a["id"], {}).get("deneme") or 0) + 1
             durum[a["id"]] = s
             sayac[0] += 1
+            basarili[0] += 1 if s["durum"] in ("tamam", "boş", "eksik parça") else 0
             print(f"  {a['id']}: {s['durum']} seri={s['seri_sayisi']} satir={s['satir']} mod={s['mod']} parca={s['parca']} bolge={s['bolge_duzey']} {s['bayt']}B {s['sure_sn']}sn {s['not']}", flush=True)
             if sayac[0] % 5 == 0:
                 yaz(akislar, durum)
@@ -353,7 +359,12 @@ def main():
     with ThreadPoolExecutor(max_workers=ISCI) as ex:
         list(ex.map(is_yap, isler))
     yaz(akislar, durum)
-    kalan = [a for a in akislar if durum.get(a["id"], {}).get("durum") not in bitmis]
+    kalan = [a for a in akislar if not bitti(a)]
+    tamam_say = sum(1 for a in akislar if durum.get(a["id"], {}).get("durum") in ("tamam", "boş", "eksik parça"))
+    ozet = {"zaman": time.strftime("%Y-%m-%d %H:%M:%S", time.gmtime()) + " UTC", "toplam": len(akislar), "kalan": len(kalan), "tamam": tamam_say,
+            "bu_calismada_islenen": sayac[0], "bu_calismada_basarili": basarili[0], "vazgecilen": sum(1 for a in akislar if durum.get(a["id"]) and durum[a["id"]]["durum"] not in bitmis and bitti(a))}
+    with open("data/tuik_arsiv_ozet.json", "w", encoding="utf-8") as f:
+        json.dump(ozet, f, ensure_ascii=False, indent=1)
     d = collections.Counter(durum[a["id"]]["durum"] for a in akislar if a["id"] in durum)
     toplam = sum(int(durum[a["id"]]["bayt"] or 0) for a in akislar if a["id"] in durum)
     print("Özet:", dict(d), "| arşiv boyutu:", round(toplam / 1048576, 1), "MB | kalan:", len(kalan), flush=True)
