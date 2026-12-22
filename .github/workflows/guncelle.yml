@@ -54,7 +54,8 @@ jobs:
         continue-on-error: true
         timeout-minutes: 17
         run: |
-          pip install -q pypdf openpyxl xlrd pandas
+          pip install -q pypdf openpyxl xlrd pandas playwright
+          playwright install --with-deps chromium
           python resmi_kaynak.py
       - name: Değişiklik varsa kaydet
         if: steps.kontrol.outputs.atla != '1'

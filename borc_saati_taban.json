@@ -388,7 +388,7 @@
   "q": ""
  },
  {
-  "n": "Kart kullanıcısı başı borç",
+  "n": "Kredi kartı başına borç",
   "g": "Vatandaşın borcu ve para",
   "v": 126129.82456140351,
   "u": "TL",
@@ -396,12 +396,12 @@
   "b": "2026-12-12T00:00:00+03:00",
   "s": 0.0010247269620016555,
   "a": 0,
-  "d": "Kart sayacı / kullanıcı",
-  "t": "Yaklaşık",
-  "k": "BDDK + basın",
-  "l": "https://www.yeniasir.com.tr/yazarlar/zeki-hozer/2026/12/05/banka-kartlari",
-  "x": "Kullanıcı sayısı 28-29 milyon olarak geçiyor, 28,5 milyon alındı.",
-  "q": "a"
+  "d": "Kart borcu sayacı / kart sayısı",
+  "t": "Hesaplandı",
+  "k": "BDDK + BKM",
+  "l": "https://bkm.com.tr/tr/kart-sayilari/",
+  "x": "Kasım 2026 sonunda 157.410.340 kredi kartı. Bir kişide birden çok kart olabilir.",
+  "q": ""
  },
  {
   "n": "Tüketici kredileri + bireysel kartlar",
@@ -454,18 +454,18 @@
  {
   "n": "M2 para arzı",
   "g": "Vatandaşın borcu ve para",
-  "v": 29869294528000.0,
+  "v": 29869294528307.8,
   "u": "TL",
   "p": "2026-12-11",
   "b": "2026-12-12T00:00:00+03:00",
-  "s": 200774.7141478947,
+  "s": 195591.06763505103,
   "a": 0,
-  "d": "Kasım 2026 yıllık artışı (%26,9) / 365",
+  "d": "2025-12-12 - 2026-12-11 ortalama artışı",
   "t": "Resmi",
-  "k": "TCMB Haftalık Para ve Banka İstatistikleri",
-  "l": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+  "k": "TCMB EVDS TP.HPBITABLO1.11",
+  "l": "https://evds3.tcmb.gov.tr/",
   "x": "",
-  "c": 0.269,
+  "c": 0.2593495279462392,
   "cb": "y",
   "q": ""
  },
@@ -476,13 +476,13 @@
   "u": "TL",
   "p": "2026",
   "b": "2026-01-01T00:00:00+03:00",
-  "s": 200774.7141478947,
+  "s": 195591.06763505103,
   "a": 1,
   "d": "M2 sayacının hızı",
   "t": "Hesaplandı",
-  "k": "TCMB Haftalık Para ve Banka İstatistikleri",
-  "l": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
-  "x": "M2 para arzının ortalama artış hızıyla hesaplanır.",
+  "k": "TCMB EVDS TP.HPBITABLO1.11",
+  "l": "https://evds3.tcmb.gov.tr/",
+  "x": "",
   "q": ""
  },
  {
@@ -586,18 +586,20 @@
  {
   "n": "TCMB altın rezervi",
   "g": "Dış denge",
-  "v": 87605000000.0,
+  "v": 87604915800.0,
   "u": "$",
-  "p": "11.12.2026",
+  "p": "2026-12-11",
   "b": 0,
   "s": 0,
   "a": 0,
   "d": "",
   "t": "Resmi",
-  "k": "TCMB",
-  "l": "https://www.bha.net.tr/ekonomi/merkez-bankasi-rezervleri-1443-milyar-dolara-yukseldi/471939",
+  "k": "TCMB EVDS TP.AB.C1",
+  "l": "https://evds3.tcmb.gov.tr/",
   "x": "",
-  "q": "a"
+  "q": "",
+  "c": -0.21888353268724825,
+  "cb": "y"
  },
  {
   "n": "Türkiye nüfusu",
@@ -723,9 +725,9 @@
   "d": "",
   "t": "Resmi",
   "k": "Strateji ve Bütçe Başkanlığı",
-  "l": "https://www.alomaliye.com/2026/11/11/kamu-sektoru-istihdam-sayilari-aciklandi/",
+  "l": "https://www.sbb.gov.tr/wp-content/uploads/2026/11/3-Kamu-Sektoru-Istihdam-Sayilari-2026-3.xlsx",
   "x": "",
-  "q": "a"
+  "q": ""
  },
  {
   "n": "Mahalli idare personeli",
@@ -739,9 +741,9 @@
   "d": "",
   "t": "Resmi",
   "k": "Strateji ve Bütçe Başkanlığı",
-  "l": "https://www.alomaliye.com/2026/11/11/kamu-sektoru-istihdam-sayilari-aciklandi/",
-  "x": "Belediye şirketleri (Haziran 2026: 696.178) hariç.",
-  "q": "a"
+  "l": "https://www.sbb.gov.tr/wp-content/uploads/2026/11/3-Kamu-Sektoru-Istihdam-Sayilari-2026-3.xlsx",
+  "x": "İl özel idareleri ve belediyeler. Belediye şirketlerindeki 698.626 kişi hariç.",
+  "q": ""
  },
  {
   "n": "Gelir vergisi faal mükellef sayısı",

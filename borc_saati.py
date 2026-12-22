@@ -235,7 +235,7 @@ def evds_ekle(yaz):
             for kod, evds_ad in adaylar:
                 p = evds_cek(requests, anahtar, kod, 0)
                 if dogru_mu(p, carpan, kural):
-                    yaz(ad, dict(cevir(p, carpan), k=f"TCMB EVDS {kod}", x=""))
+                    yaz(ad, dict(cevir(p, carpan), k=f"TCMB EVDS {kod}", l="https://evds3.tcmb.gov.tr/", x="", q=""))
                     print(f"  {ad}: {kod} ({evds_ad})")
                     break
             else:
@@ -293,7 +293,7 @@ def main():
                            ("Kişi başı vergi geliri (yıl içi)", "Vergi gelirleri (yıl içi)", nufus),
                            ("Kişi başı bütçe faizi (yıl içi)", "Bütçe faiz giderleri (yıl içi)", nufus),
                            ("Kişi başı bireysel borç", "Tüketici kredileri + bireysel kartlar", nufus),
-                           ("Kart kullanıcısı başı borç", "Bireysel kredi kartı borcu", 28.5e6)):
+                           ("Kredi kartı başına borç", "Bireysel kredi kartı borcu", 157410340)):
         m = kayit[ana]
         kayit[ad].update(v=m["v"] / bolen, s=m["s"] / bolen, b=m["b"], p=m["p"])
     if "M2 para arzı" in guncel:
