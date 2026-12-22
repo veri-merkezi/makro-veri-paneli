@@ -1,12 +1,20 @@
-10 akış, 10 iş bekliyor, 3 işçi, zaman aşımı 180 sn
-  DF_ATIK_BELEDIYE_HIZMET_V1: tamam seri=574 satir=1722 parca=1 bolge=il 11530B 138sn 
-  DF_ADNKS_T10: tamam seri=1274 satir=22184 parca=1 bolge=il 80710B 146sn 
-  DF_ADNKS_T05: tamam seri=6888 satir=82656 parca=1 bolge=il 217362B 163sn 
-  DF_BD_DOGUM_OLUM_N2_1_C: tamam seri=484 satir=7268 parca=1 bolge=il 16432B 73sn 
-  DF_DOGUM_ANNEEGT_TDH_C: veri alınamadı seri=0 satir=0 parca=0 bolge= B 324sn ReadTimeout
-  DF_EVLENME_1617_ORAN: veri alınamadı seri=0 satir=0 parca=0 bolge= B 318sn ReadTimeout
-  DF_IHRACAT_BIRIM_DEGER_V1: veri alınamadı seri=0 satir=0 parca=0 bolge= B 324sn ReadTimeout
-  DF_SANAYI_ENERJI_YILLIK_NIHAI_TUKETIM_ORJ_V1: tamam seri=768 satir=1536 parca=1 bolge=yok 6283B 136sn 
-  DF_TUFE_SDMX_2003: tamam seri=5 satir=1271 parca=1 bolge=yok 4340B 74sn 
-  DF_TRAFIK_KAZA_GUN_ISIGI_OLU_YARALI_V1: veri alınamadı seri=0 satir=0 parca=0 bolge= B 325sn ReadTimeout
-Özet: {'tamam': 6, 'veri alınamadı': 4} | arşiv boyutu: 0.3 MB | kalan: 4
+577 akış, 571 iş bekliyor, 3 işçi, zaman aşımı 180 sn
+  DF_ADNKS_T02: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 498sn süre doldu
+  DF_ADNKS_T01: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 499sn süre doldu
+  DF_ADNKS_T03: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 499sn süre doldu
+  DF_ADNKS_T06: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 492sn ReadTimeout
+  DF_ADNKS_T07: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 492sn ReadTimeout
+  DF_ADNKS_T08: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 496sn ReadTimeout
+  DF_ADNKS_T12: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 492sn ReadTimeout
+  DF_ADNKS_T13: yapı alınamadı seri= satir= mod= parca= bolge= B sn süre doldu
+  DF_ADNKS_T09: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 500sn süre doldu
+  DF_ADNKS_T15: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 493sn ReadTimeout
+  DF_ADNKS_T16: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 488sn ReadTimeout
+  DF_ADNKS_T14: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 500sn süre doldu
+  DF_ADNKS_T19: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 488sn ReadTimeout
+  DF_ADNKS_T18: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 493sn ReadTimeout
+  DF_ADNKS_T17: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 502sn süre doldu
+  DF_ADNKS_T21: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 494sn ReadTimeout
+  DF_ADNKS_T22: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 488sn ReadTimeout
+  DF_ADNKS_T20: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 504sn süre doldu
+Özet: {'veri alınamadı': 21, 'tamam': 6, 'yapı alınamadı': 1} | arşiv boyutu: 0.3 MB | kalan: 571
