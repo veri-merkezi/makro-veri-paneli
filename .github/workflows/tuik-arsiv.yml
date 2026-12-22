@@ -18,7 +18,7 @@ permissions:
 jobs:
   arsiv:
     runs-on: ubuntu-latest
-    timeout-minutes: 65
+    timeout-minutes: 70
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,11 +31,21 @@ jobs:
           TUIK_SDMX_API_KEY: ${{ secrets.TUIK_SDMX_API_KEY }}
           ARSIV_AKIS: ${{ inputs.akis }}
           ARSIV_YENIDEN: ${{ inputs.yeniden }}
-        run: python tuik_arsiv.py | tee data/tuik_arsiv_log.txt
+        run: |
+          git config user.name "veri-botu"
+          git config user.email "veri-botu@users.noreply.github.com"
+          # her 8 dakikada bir ilerlemeyi kaydet: çalışma iptal olsa ya da çökse de veri kaybolmasın
+          ( while true; do
+              sleep 480
+              git add data/tuik data/tuik_arsiv_durum.csv 2>/dev/null
+              git diff --cached --quiet || { git commit -qm "TÜİK arşiv (ara kayıt)" && git pull --rebase -q && git push -q; }
+            done ) &
+          python -u tuik_arsiv.py 2>&1 | tee data/tuik_arsiv_log.txt
       - name: Kaydet
+        if: always()
         run: |
           git config user.name "veri-botu"
           git config user.email "veri-botu@users.noreply.github.com"
           git add -A
           git diff --cached --quiet || git commit -m "TÜİK arşiv $(date +%F-%H%M)"
-          for i in 1 2 3; do git pull --rebase -q && git push && break || sleep 5; done
+          for i in 1 2 3 4; do git pull --rebase -q && git push && break || sleep 5; done
