@@ -73,7 +73,7 @@ def al(oturum, tok, yol, params=None, accept=None, toplam=ZAMAN, bitis=None):
                     continue
                 return None, f"HTTP {r.status_code}"
             parcalar, n = [], 0
-            for p in r.iter_content(262144):
+            for p in r.iter_content(8192):
                 parcalar.append(p)
                 n += len(p)
                 if time.time() - t0 > sinir:
