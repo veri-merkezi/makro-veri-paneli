@@ -13,7 +13,7 @@ ZAMAN = int(os.environ.get("ARSIV_ZAMAN", "180"))
 YENIDEN = os.environ.get("ARSIV_YENIDEN", "") == "1"      # hatalı akışları da yeniden dene
 SADECE = [x for x in os.environ.get("ARSIV_AKIS", "").split(",") if x.strip()]  # belirli akışlar (deneme için)
 ENFAZLA_BAYT = 90 * 1024 * 1024                           # GitHub 100 MB üstü dosyayı reddeder
-SUTUN = ["id", "ad_tr", "durum", "boyutlar", "bolge_duzey", "siklik", "seri_sayisi", "satir", "ilk_donem", "son_donem", "bayt", "parca", "sure_sn", "not"]
+SUTUN = ["id", "ad_tr", "durum", "boyutlar", "bolge_duzey", "bolge_boyut", "siklik", "seri_sayisi", "satir", "ilk_donem", "son_donem", "bayt", "parca", "sure_sn", "not"]
 PENCERE = [(1900, 1999), (2000, 2009), (2010, 2014), (2015, 2017), (2018, 2019)] + [(y, y) for y in range(2020, time.gmtime().tm_year + 1)]
 YAPI_DISI = tp.YAPI_DISI
 
@@ -45,6 +45,23 @@ def satirlari_isle(metin, boyutlar, seriler):
         seriler[anahtar][d] = deger
         n += 1
     return n
+
+
+SIRA = {"il": 4, "ibbs2": 3, "ibbs1": 2, "ulke_ya_da_diger": 1, "diger": 0, "yok": 0}
+
+
+def bolge_bul(sira, kodlar, liste, seriler):
+    """İl ya da bölge kırılımı REF_AREA'da olmayabilir (örn. nüfusta IKAMET_YERI). Veride geçen değerleri taşıyan her boyuta bakılır, en ayrıntılı düzey seçilir."""
+    en = ("yok", "")
+    for j, b in enumerate(sira):
+        kul = {k[j] for k in seriler}
+        if len(kul) < 2 or b not in liste or liste[b] not in kodlar:
+            continue
+        ad = kodlar[liste[b]]
+        d = tp.bolge_duzey([ad.get(k, k) for k in kul])
+        if SIRA[d] > SIRA[en[0]]:
+            en = (d, b)
+    return en
 
 
 def akis_isle(oturum, tok, a):
@@ -94,14 +111,7 @@ def akis_isle(oturum, tok, a):
     if not seriler:
         s["durum"], s["not"] = ("veri alınamadı", ilk_hata if parca == 0 and 'ilk_hata' in dir() else "") if eksik or parca == 0 else ("boş", "")
         return s
-    # bölge düzeyi: veride gerçekten geçen bölge kodlarından
-    duzey = "yok"
-    if "REF_AREA" in sira:
-        i = sira.index("REF_AREA")
-        kul = {k[i] for k in seriler}
-        ad = kodlar.get(liste.get("REF_AREA", ""), {})
-        duzey = tp.bolge_duzey([ad.get(k, k) for k in kul]) if len(kul) > 1 else "yok"
-    s["bolge_duzey"] = duzey
+    s["bolge_duzey"], s["bolge_boyut"] = bolge_bul(sira, kodlar, liste, seriler)
     donemler = sorted({d for p in seriler.values() for d in p})
     s["ilk_donem"], s["son_donem"] = donemler[0], donemler[-1]
     freq = sorted({k[sira.index("FREQ")] for k in seriler}) if "FREQ" in sira else []
@@ -150,6 +160,20 @@ def main():
     if os.path.exists(DURUM):
         for s in csv.DictReader(open(DURUM, encoding="utf-8")):
             durum[s["id"]] = s
+    for a in akislar:   # bölge boyutu eksik eski satırlar: ağ kullanmadan arşiv dosyasından yeniden hesapla
+        e = durum.get(a["id"])
+        yol = f"{KLASOR}/{a['id']}.json.gz"
+        if e and e.get("durum") in ("tamam", "eksik parça") and not e.get("bolge_boyut") and os.path.exists(yol):
+            d = json.load(gzip.open(yol))
+            kod = {b: {c: n for c, n in v.items()} for b, v in d["kodlar"].items()}
+            sira = d["boyutlar"]
+            kul = [(b, kod[b].values()) for b in sira if b in kod and len(kod[b]) > 1]
+            en = ("yok", "")
+            for b, adlar in kul:
+                dz = tp.bolge_duzey(list(adlar))
+                if SIRA[dz] > SIRA[en[0]]:
+                    en = (dz, b)
+            e["bolge_duzey"], e["bolge_boyut"] = en
     bitmis = {"tamam", "boş", "eksik parça", "çok büyük"} if not YENIDEN else {"tamam", "boş", "çok büyük"}
     isler = [a for a in akislar if durum.get(a["id"], {}).get("durum") not in bitmis]
     print(f"{len(akislar)} akış, {len(isler)} iş bekliyor, {ISCI} işçi, zaman aşımı {ZAMAN} sn", flush=True)
