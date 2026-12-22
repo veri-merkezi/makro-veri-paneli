@@ -13,7 +13,7 @@ ZAMAN = int(os.environ.get("ARSIV_ZAMAN", "180"))
 YENIDEN = os.environ.get("ARSIV_YENIDEN", "") == "1"      # hatalı akışları da yeniden dene
 SADECE = [x for x in os.environ.get("ARSIV_AKIS", "").split(",") if x.strip()]  # belirli akışlar (deneme için)
 ENFAZLA_BAYT = 90 * 1024 * 1024                           # GitHub 100 MB üstü dosyayı reddeder
-SUTUN = ["id", "ad_tr", "durum", "boyutlar", "bolge_duzey", "bolge_boyut", "siklik", "seri_sayisi", "satir", "ilk_donem", "son_donem", "bayt", "parca", "sure_sn", "not"]
+SUTUN = ["id", "ad_tr", "durum", "boyutlar", "bolge_duzey", "bolge_boyut", "siklik", "mod", "seri_sayisi", "satir", "ilk_donem", "son_donem", "bayt", "parca", "sure_sn", "not"]
 PENCERE = [(1900, 1999), (2000, 2009), (2010, 2014), (2015, 2017), (2018, 2019)] + [(y, y) for y in range(2020, time.gmtime().tm_year + 1)]
 YAPI_DISI = tp.YAPI_DISI
 
@@ -59,7 +59,7 @@ def al(oturum, tok, yol, params=None, accept=None, toplam=ZAMAN, bitis=None):
             baslik = {"Authorization": f"Bearer {tok[0]}"}
             if accept:
                 baslik["Accept"] = accept
-            r = oturum.get(tp.TABAN + yol, params=params, headers=baslik, timeout=(15, 60), stream=True)
+            r = oturum.get(tp.TABAN + yol, params=params, headers=baslik, timeout=(15, 240), stream=True)
             if r.status_code == 401:
                 r.close()
                 token_yenile(tok, tok[1])
@@ -258,6 +258,7 @@ def akis_isle(oturum, tok, a):
             else:
                 eksik.append(str(b))
     s["parca"], s["satir"], s["seri_sayisi"] = parca, satir, len(seriler)
+    s["mod"] = mod
     s["boyutlar"] = " ".join(sira)
     if not seriler:
         s["durum"] = "boş" if (parca > 0 and not eksik) else "veri alınamadı"
@@ -345,7 +346,7 @@ def main():
         with kilit:
             durum[a["id"]] = s
             sayac[0] += 1
-            print(f"  {a['id']}: {s['durum']} seri={s['seri_sayisi']} satir={s['satir']} parca={s['parca']} bolge={s['bolge_duzey']} {s['bayt']}B {s['sure_sn']}sn {s['not']}", flush=True)
+            print(f"  {a['id']}: {s['durum']} seri={s['seri_sayisi']} satir={s['satir']} mod={s['mod']} parca={s['parca']} bolge={s['bolge_duzey']} {s['bayt']}B {s['sure_sn']}sn {s['not']}", flush=True)
             if sayac[0] % 5 == 0:
                 yaz(akislar, durum)
 
