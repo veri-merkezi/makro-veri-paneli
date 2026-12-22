@@ -38,6 +38,22 @@ def zaman(d):
     return f"{d.isoformat()}T00:00:00+03:00"
 
 
+def onceki(p, son, tolerans=10):
+    """Bir yıl önceki aynı dönemin değeri; haftalık seride en yakın gözlem. Yoksa None."""
+    m = dict(p)
+    k = f"{int(son[:4]) - 1}{son[4:]}"
+    if k in m or len(son) < 10:
+        return m.get(k)
+    hedef = date(*map(int, son.split("-"))) - timedelta(365)
+    yakin = min(p, key=lambda x: abs((date(*map(int, x[0].split("-"))) - hedef).days))
+    return yakin[1] if abs((date(*map(int, yakin[0].split("-"))) - hedef).days) <= tolerans else None
+
+
+def degisim(yeni, eski, esas="y"):
+    """c: değişim (oran), cb: y = geçen yılın aynı dönemine, b = yılbaşına göre."""
+    return dict(c=yeni / eski - 1, cb=esas) if eski else dict(c=None, cb="")
+
+
 def yil_ici(p, carpan=1):
     """Aylık akım serisi -> yıl içi toplam ve son 12 ayın saniyelik hızı."""
     son = p[-1][0]
@@ -45,7 +61,8 @@ def yil_ici(p, carpan=1):
     if len(p) < 12 or len(ytd) != int(son[5:7]):
         raise ValueError(f"eksik ay var ({son})")
     donem = son[:4] if len(ytd) == 12 else son
-    return dict(v=sum(ytd) * carpan, s=sum(v for _, v in p[-12:]) * carpan / 365 / GUN, a=1,
+    gecen = [v for k, v in p if k[:4] == str(int(son[:4]) - 1) and k[5:] <= son[5:]]
+    return dict(**degisim(sum(ytd), sum(gecen) if len(gecen) == len(ytd) else None), v=sum(ytd) * carpan, s=sum(v for _, v in p[-12:]) * carpan / 365 / GUN, a=1,
                 b=zaman(sonraki_gun(son)), p=f"{donem} sonuna kadar, yıl içi", d="Son 12 ay toplamı / 365", t="Resmi")
 
 
@@ -57,12 +74,110 @@ def stok(p, carpan=1):
     gun = (bit - sonraki_gun(es[0])).days
     if gun < 90:
         raise ValueError("hız için yeterli geçmiş yok")
-    return dict(v=v * carpan, s=(v - es[1]) * carpan / gun / GUN, a=0, b=zaman(bit), p=son,
+    return dict(**degisim(v, es[1], "y" if gun > 355 else "b"), v=v * carpan, s=(v - es[1]) * carpan / gun / GUN, a=0, b=zaman(bit), p=son,
                 d=f"{es[0]} - {son} ortalama artışı", t="Resmi")
 
 
 def sabit(p, carpan=1):
-    return dict(v=p[-1][1] * carpan, s=0, a=0, b=0, p=p[-1][0], t="Resmi")
+    son, v = p[-1]
+    eski = onceki(p, son)
+    if carpan == .01:  # oranlarda fark yüzde puan olarak verilir
+        ek = dict(c=v - eski, cb="p") if eski is not None else dict(c=None, cb="")
+    else:
+        ek = degisim(v, eski)
+    return dict(**ek, v=p[-1][1] * carpan, s=0, a=0, b=0, p=p[-1][0], t="Resmi")
+
+
+def birikimli(p, carpan=1):
+    """Yıl içi birikimli seri (BDDK kâr zarar) -> son değer ve yıl içi ortalama saniyelik hız."""
+    son, v = p[-1]
+    bit = sonraki_gun(son)
+    gun = (bit - date(int(son[:4]), 1, 1)).days
+    return dict(v=v * carpan, s=v * carpan / gun / GUN, a=1, b=zaman(bit), p=f"{son} sonuna kadar, yıl içi",
+                d="Yıl içi toplam / geçen gün", t="Resmi")
+
+
+# ---------------------------------------------------------------- resmi tablodan elle alınan aylık vergi serileri
+# Hazine ve Maliye Bakanlığı, Ekonomik Göstergeler (14.12.2026), Tablo IV.2.10, milyon TL. EVDS anahtarı varsa EVDS geçerli olur.
+def _aylik(*yillar):
+    return [(f"{2025 + i}-{j:02d}", v) for i, y in enumerate(yillar) for j, v in enumerate(y, 1)]
+
+
+HMB_LINK = "https://ms.hmb.gov.tr/uploads/2026/12/ekonomikgosterge14122026_yeniversiyon-ae51498c18941df4.pdf"
+VERGI = {
+    "Gelir vergisi (yıl içi)": _aylik(
+        (197357, 131494, 172588, 235199, 213521, 204303, 292072, 245920, 255084, 303370, 280157, 282169),
+        (338285, 220239, 312337, 321314, 91064, 502050, 432007, 351225, 324501, 398205)),
+    "ÖTV (yıl içi)": _aylik(
+        (135059, 125977, 132558, 141811, 143604, 163851, 181453, 189459, 180386, 186189, 206546, 237423),
+        (172091, 152599, 171058, 125153, 129916, 163634, 190674, 165540, 166218, 149348)),
+    "Gümrük vergileri (yıl içi)": _aylik(
+        (23381, 19634, 26583, 28189, 25408, 24332, 29056, 27485, 29921, 30494, 27346, 31813),
+        (26980, 28406, 32828, 33975, 26495, 34833, 36572, 34620, 38994, 37052)),
+}
+
+
+# ---------------------------------------------------------------- panel serilerinden gelen ek göstergeler
+KAMU, VATANDAS, FIYAT, BANKA = ("Kamu borcu ve bütçe", "Vatandaşın borcu ve para", "Fiyatlar ve faizler",
+                                "Bankalar ve işletmeler")
+GELIR, ADALET, DIS, ISGUCU = ("Milli gelir ve sosyal güvenlik", "İcra ve adalet", "Dış denge", "Nüfus ve iş gücü")
+HAZINE, TUIK, TCMB = "Hazine ve Maliye Bakanlığı (EVDS)", "TÜİK (EVDS)", "TCMB (EVDS)"
+HAFTA, AYLIK, UYAP = "BDDK Haftalık Bülten", "BDDK Aylık Bülten", "Adalet Bakanlığı, UYAP"
+_IC = "uyap-icra-dairelerindeki-icra-esas-ve-iflas-dosya-sayilari-"
+# (ad, grup, birim, kaynak, seri, dönüşüm, çarpan, not)
+EK = [
+    ("Personel giderleri (yıl içi)", KAMU, "TL", HAZINE, "evds-101", yil_ici, 1e3, ""),
+    ("Cari transferler (yıl içi)", KAMU, "TL", HAZINE, "evds-104", yil_ici, 1e3, ""),
+    ("Mal ve hizmet alımları (yıl içi)", KAMU, "TL", HAZINE, "evds-103", yil_ici, 1e3, ""),
+    ("Sermaye giderleri (yıl içi)", KAMU, "TL", HAZINE, "evds-105", yil_ici, 1e3, "Bütçeden yapılan yatırım harcamaları."),
+    ("İhtiyaç kredisi borcu", VATANDAS, "TL", HAFTA, "bddkh-1.0.6-TOPLAM", stok, 1e6, ""),
+    ("Konut kredisi borcu", VATANDAS, "TL", HAFTA, "bddkh-1.0.4-TOPLAM", stok, 1e6, ""),
+    ("Kredili mevduat hesabı borcu", VATANDAS, "TL", HAFTA, "bddkh-1.0.23-TOPLAM", stok, 1e6, "Yalnızca bireysel hesaplar. İhtiyaç kredisi toplamının içinde yer alır."),
+    ("Takipteki bireysel borç", VATANDAS, "TL", HAFTA, "bddkh-2.0.9-TOPLAM", stok, 1e6, "Tüketici kredileri ve bireysel kredi kartları."),
+    ("Tüketici kredisine ödenen faiz (yıl içi)", VATANDAS, "TL", AYLIK, "bddk-0", birikimli, 1e6, "Bankaların tüketici kredilerinden faiz geliri."),
+    ("Kredi kartına ödenen faiz (yıl içi)", VATANDAS, "TL", AYLIK, "bddk-1", birikimli, 1e6, "Bankaların kredi kartlarından faiz geliri."),
+    ("Yıllık enflasyon", FIYAT, "%", TUIK, "evds-1", sabit, .01, "TÜFE, bir önceki yılın aynı ayına göre."),
+    ("Aylık enflasyon", FIYAT, "%", TUIK, "evds-2", sabit, .01, "TÜFE, bir önceki aya göre."),
+    ("Yılbaşından bu yana enflasyon", FIYAT, "%", TUIK, "evds-3", sabit, .01, "TÜFE, bir önceki yılın aralık ayına göre."),
+    ("Yıllık gıda enflasyonu", FIYAT, "%", TUIK, "evds-4", sabit, .01, "Gıda ve alkolsüz içecekler."),
+    ("İhtiyaç kredisi faizi", FIYAT, "%", TCMB, "evds-123", sabit, .01, "Haftalık ortalama, yıllık oran."),
+    ("Konut kredisi faizi", FIYAT, "%", TCMB, "evds-125", sabit, .01, "Haftalık ortalama, yıllık oran."),
+    ("Taşıt kredisi faizi", FIYAT, "%", TCMB, "evds-124", sabit, .01, "Haftalık ortalama, yıllık oran."),
+    ("Ticari kredi faizi", FIYAT, "%", TCMB, "evds-126", sabit, .01, "Haftalık ortalama, yıllık oran."),
+    ("Toplam banka kredileri", BANKA, "TL", HAFTA, "bddkh-1.0.1-TOPLAM", stok, 1e6, ""),
+    ("Toplam mevduat", BANKA, "TL", HAFTA, "bddkh-4.0.1-TOPLAM", stok, 1e6, "Katılım fonları dahil."),
+    ("KOBİ kredileri", BANKA, "TL", HAFTA, "bddkh-1.0.11-TOPLAM", stok, 1e6, ""),
+    ("Takipteki krediler", BANKA, "TL", HAFTA, "bddkh-2.0.1-TOPLAM", stok, 1e6, "Bireysel ve ticari toplam."),
+    ("Bankaların net kârı (yıl içi)", BANKA, "TL", AYLIK, "bddka-2-53-Toplam", birikimli, 1e6, ""),
+    ("Mevduata ödenen faiz (yıl içi)", BANKA, "TL", AYLIK, "bddka-2-16-Toplam", birikimli, 1e6, "Katılım fonlarına ödenen kâr payları dahil."),
+    ("Kapanan şirket (yıl içi)", BANKA, "adet", "TOBB (EVDS)", "evds-82", yil_ici, 1, ""),
+    ("Esnaf ve sanatkâr sayısı", "Sosyal göstergeler", "kişi", "Ticaret Bakanlığı", "tb-esnaf-esnaf-ve-sanatkar-sayisi", sabit, 1, ""),
+    ("Yıllık büyüme", GELIR, "%", TUIK, "evds-9", sabit, .01, "GSYH, bir önceki yılın aynı çeyreğine göre."),
+    ("Kişi başı gelir", GELIR, "$", TUIK, "evds-10", sabit, 1, ""),
+    ("Özel sektör kredisi / GSYH", GELIR, "%", "BIS", "dk-ozel-sektor-kredi-gsyh-orani", sabit, .01, ""),
+    ("Bekleyen icra dosyası", ADALET, "dosya", UYAP, _IC + "derdest-ay-sonu-20", stok, 1, "İcra dairelerindeki derdest icra ve iflas dosyaları. Bir kişinin birden çok dosyası olabilir."),
+    ("Yeni icra dosyası (yıl içi)", ADALET, "dosya", UYAP, _IC + "yil-icinde-gelen-birikimli-21-aylik", yil_ici, 1, ""),
+    ("Yeni hukuk davası (yıl içi)", ADALET, "dosya", UYAP, "uyap-hukuk-mahkemeleri-yil-icinde-gelen-birikimli-4-aylik", yil_ici, 1, "Hukuk mahkemelerine yıl içinde gelen dosyalar."),
+    ("Yeni ceza davası (yıl içi)", ADALET, "dosya", UYAP, "uyap-ceza-mahkemeleri-yil-icinde-gelen-birikimli-1-aylik", yil_ici, 1, "Ceza mahkemelerine yıl içinde gelen dosyalar."),
+    ("Bekleyen hukuk davası", ADALET, "dosya", UYAP, "uyap-hukuk-mahkemeleri-derdest-ay-sonu-3", sabit, 1, ""),
+    ("Bekleyen ceza davası", ADALET, "dosya", UYAP, "uyap-ceza-mahkemeleri-derdest-ay-sonu-0", sabit, 1, ""),
+    ("Süren soruşturma", ADALET, "dosya", UYAP, "uyap-cumhuriyet-bassavciligi-sorusturma-sayilari-derdest-ay-sonu-9", sabit, 1, "Cumhuriyet başsavcılıklarındaki derdest soruşturmalar."),
+    ("Denetimli serbestlik", ADALET, "dosya", UYAP, "uyap-denetim-serbestlik-toplam-ay-sonu-18", sabit, 1, "Ay sonundaki toplam."),
+    ("Kamunun dış borcu", DIS, "$", TCMB, "evds-117", stok, 1e6, ""),
+    ("Özel sektörün dış borcu", DIS, "$", TCMB, "evds-118", stok, 1e6, ""),
+    ("1 yıl içinde ödenecek dış borç", DIS, "$", TCMB, "evds-122", sabit, 1e6, "Vadesine 1 yıl ya da daha az kalan toplam dış borç."),
+    ("İhracat (yıl içi)", DIS, "$", "Ticaret Bakanlığı", "tb-dt-ihracat", yil_ici, 1e6, ""),
+    ("İthalat (yıl içi)", DIS, "$", "Ticaret Bakanlığı", "tb-dt-ithalat", yil_ici, 1e6, ""),
+    ("Cari açık (son 12 ay)", DIS, "$", TCMB, "evds-95", sabit, -1e6, ""),
+    ("TCMB brüt rezervi", DIS, "$", TCMB, "evds-72", sabit, 1e6, "Resmi rezerv varlıkları, altın dahil."),
+    ("İstihdam", ISGUCU, "kişi", TUIK, "evds-23", sabit, 1e3, "Mevsim etkisinden arındırılmış."),
+    ("İşsizlik oranı", ISGUCU, "%", TUIK, "evds-26", sabit, .01, "Mevsim etkisinden arındırılmış."),
+    ("Kadın işsizlik oranı", ISGUCU, "%", TUIK, "evds-28", sabit, .01, "Mevsim etkisinden arındırılmış."),
+    ("Genç işsizlik oranı", ISGUCU, "%", TUIK, "evds-29", sabit, .01, "15-24 yaş, mevsim etkisinden arındırılmış."),
+]
+KAYNAK_LINK = {HAFTA: "https://www.bddk.org.tr/BultenHaftalik/", AYLIK: "https://www.bddk.org.tr/BultenAylik/",
+               UYAP: "https://istatistikler.uyap.gov.tr/", "Ticaret Bakanlığı": "https://ticaret.gov.tr/istatistikler",
+               "BIS": "https://data.bis.org/"}
 
 
 # ---------------------------------------------------------------- EVDS: ada göre seri bulma
@@ -71,7 +186,7 @@ def sabit(p, carpan=1):
 EVDS_HEDEF = [
     ("Gelir vergisi (yıl içi)", "bie_kbmgel", ["gelir vergisi"], 1e3, yil_ici, ("2026-01", 338285e6)),
     ("ÖTV (yıl içi)", "bie_kbmgel", ["ozel tuketim vergisi"], 1e3, yil_ici, ("2026-01", 172091e6)),
-    ("Gümrük vergileri (yıl içi)", "bie_kbmgel", ["gumruk vergileri", "gumruk vergisi"], 1e3, yil_ici, (1e9, 1e11)),
+    ("Gümrük vergileri (yıl içi)", "bie_kbmgel", ["gumruk vergileri", "gumruk vergisi"], 1e3, yil_ici, ("2026-01", 26980e6)),
     ("M2 para arzı", "?para arzi", ["m2", "m2 para arzi", "para arzi m2"], 1e3, stok, (25e12, 60e12)),
     ("TCMB altın rezervi", "bie_abres2", ["altin", "altin rezervleri", "altin milyon abd dolari"], 1e6, sabit, (3e10, 3e11)),
 ]
@@ -160,19 +275,30 @@ def main():
         dene(ad, lambda sid=sid: sabit(V[sid], 1e3))
     dene("Atıl işgücü oranı", lambda: sabit(V["tuik-isgucu_aylik_tamamlayici_gosterge_c-11-y-t"], .01))
     dene("İmalat sanayi ücretli çalışan", lambda: sabit(V["tuik-ucretli_calisan_istatistikleri_c-20-c-y"]))
+    for ad, grup, birim, kaynak, sid, cevir, carpan, notu in EK:
+        kayit.setdefault(ad, {}).update(n=ad, g=grup, u=birim, k=kaynak, x=notu,
+                                        l=KAYNAK_LINK.get(kaynak, "https://evds3.tcmb.gov.tr/"))
+        kayit[ad].setdefault("d", "")
+        dene(ad, lambda: cevir(V[sid] if sid in V else B[sid], carpan))
+        if "v" not in kayit[ad]:  # ne yeni veri ne taban değeri var
+            del kayit[ad]
+    for ad, p in VERGI.items():
+        kayit[ad].update(k="Hazine ve Maliye Bakanlığı, Ekonomik Göstergeler", l=HMB_LINK, x="", q="")
+        dene(ad, lambda: yil_ici(p, 1e6))
     evds_ekle(yaz)
 
     # kişi başı sayaçlar ana sayaçtan türetilir
     nufus = kayit["Türkiye nüfusu"]["v"]
     for ad, ana, bolen in (("Kişi başı merkezi yönetim borcu", "Merkezi yönetim brüt borç stoku", nufus),
                            ("Kişi başı vergi geliri (yıl içi)", "Vergi gelirleri (yıl içi)", nufus),
+                           ("Kişi başı bütçe faizi (yıl içi)", "Bütçe faiz giderleri (yıl içi)", nufus),
                            ("Kişi başı bireysel borç", "Tüketici kredileri + bireysel kartlar", nufus),
                            ("Kart kullanıcısı başı borç", "Bireysel kredi kartı borcu", 28.5e6)):
         m = kayit[ana]
         kayit[ad].update(v=m["v"] / bolen, s=m["s"] / bolen, b=m["b"], p=m["p"])
     if "M2 para arzı" in guncel:
         yil = date.today().year
-        kayit["Bu yıl M2'ye eklenen TL"].update(v=0, s=kayit["M2 para arzı"]["s"], b=zaman(date(yil, 1, 1)), p=str(yil),
+        kayit["M2'ye eklenen TL (yıl içi)"].update(v=0, s=kayit["M2 para arzı"]["s"], b=zaman(date(yil, 1, 1)), p=str(yil),
                                                 k=kayit["M2 para arzı"]["k"], t="Hesaplandı", x="")
     OUT.write_text(json.dumps(dict(guncelleme=date.today().isoformat(), seriler=list(kayit.values())),
                               ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

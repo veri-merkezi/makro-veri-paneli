@@ -6,13 +6,16 @@
   "u": "TL",
   "p": "30.11.2026",
   "b": "2026-12-01T00:00:00+03:00",
-  "s": 103577.84431137718,
+  "s": 105035.51496702181,
   "a": 0,
-  "d": "31.12.2025 - 30.11.2026 ortalama artışı",
+  "d": "30.11.2025 - 30.11.2026 ortalama artışı",
   "t": "Resmi",
   "k": "Hazine ve Maliye Bakanlığı",
   "l": "https://www.alomaliye.com/2026/12/22/kasim-2026-merkezi-yonetim-borc-stoku-ve-hazine-alacaklari/",
-  "x": "2025 sonu 13.662.092.000.000 TL"
+  "x": "Bir yıl önce 13.338.700.000.000 TL (Hazine, Ekonomik Göstergeler).",
+  "c": 0.2483300471560197,
+  "cb": "y",
+  "q": "a"
  },
  {
   "n": "Kişi başı merkezi yönetim borcu",
@@ -27,7 +30,8 @@
   "t": "Hesaplandı",
   "k": "Hazine + TÜİK",
   "l": "https://www.alomaliye.com/2026/12/22/kasim-2026-merkezi-yonetim-borc-stoku-ve-hazine-alacaklari/",
-  "x": ""
+  "x": "",
+  "q": "a"
  },
  {
   "n": "Aktif sigortalı başı borç",
@@ -36,13 +40,14 @@
   "u": "TL",
   "p": "30.11.2026",
   "b": "2026-12-01T00:00:00+03:00",
-  "s": 0.004028087856741492,
+  "s": 0.004084775901430655,
   "a": 0,
   "d": "Borç sayacı / aktif sigortalı",
   "t": "Hesaplandı",
   "k": "Hazine + SGK",
   "l": "https://www.alomaliye.com/2026/12/09/butce-odeneklerine-gore-emekli-ayliklarinda-beklenen-artislar/",
-  "x": "Gelir vergisi mükellefi (2.999.823) ücretlileri kapsamadığı için payda aktif sigortalı alındı."
+  "x": "Gelir vergisi mükellefi (2.999.823) ücretlileri kapsamadığı için payda aktif sigortalı alındı.",
+  "q": "a"
  },
  {
   "n": "Bütçe giderleri (yıl içi)",
@@ -56,8 +61,9 @@
   "d": "Son 12 ay toplamı / 365",
   "t": "Resmi",
   "k": "EVDS TP.KB.GID001",
-  "l": "https://github.com/veri-merkezi/makro-veri-paneli",
-  "x": ""
+  "l": "https://evds3.tcmb.gov.tr/",
+  "x": "",
+  "q": ""
  },
  {
   "n": "Bütçe açığı (yıl içi)",
@@ -71,8 +77,9 @@
   "d": "Son 12 ay açığı / 365",
   "t": "Resmi",
   "k": "EVDS TP.KB.GID001, GEL001",
-  "l": "https://github.com/veri-merkezi/makro-veri-paneli",
-  "x": "Aylık seyir çok oynak, Kasım fazla verdi."
+  "l": "https://evds3.tcmb.gov.tr/",
+  "x": "Aylık seyir çok oynak, Kasım fazla verdi.",
+  "q": ""
  },
  {
   "n": "2030 genel yönetim borcu projeksiyonu",
@@ -87,7 +94,8 @@
   "t": "Tahmin",
   "k": "IMF WEO Ekim 2026 + OVP",
   "l": "https://www.ekonomim.com/kose-yazisi/2027-2029-orta-vadeli-program-uzerine/917042",
-  "x": "OVP 2029 GSYH, IMF büyüme ve enflasyonuyla 2030'a taşındı, IMF borç oranı (%25,1) uygulandı."
+  "x": "OVP 2029 GSYH, IMF büyüme ve enflasyonuyla 2030'a taşındı, IMF borç oranı (%25,1) uygulandı.",
+  "q": "a"
  },
  {
   "n": "2030 genel devlet açığı projeksiyonu",
@@ -102,7 +110,8 @@
   "t": "Tahmin",
   "k": "IMF WEO Ekim 2026 + OVP",
   "l": "https://www.ekonomim.com/kose-yazisi/2027-2029-orta-vadeli-program-uzerine/917042",
-  "x": "Aynı GSYH, IMF açık oranı (%2,9)."
+  "x": "Aynı GSYH, IMF açık oranı (%2,9).",
+  "q": "a"
  },
  {
   "n": "Vergi gelirleri (yıl içi)",
@@ -116,8 +125,9 @@
   "d": "Son 12 ay toplamı / 365",
   "t": "Resmi",
   "k": "EVDS TP.KB.GEL003",
-  "l": "https://github.com/veri-merkezi/makro-veri-paneli",
-  "x": ""
+  "l": "https://evds3.tcmb.gov.tr/",
+  "x": "",
+  "q": ""
  },
  {
   "n": "Kişi başı vergi geliri (yıl içi)",
@@ -131,8 +141,9 @@
   "d": "Vergi sayacı / nüfus",
   "t": "Hesaplandı",
   "k": "EVDS + TÜİK",
-  "l": "https://github.com/veri-merkezi/makro-veri-paneli",
-  "x": ""
+  "l": "https://evds3.tcmb.gov.tr/",
+  "x": "",
+  "q": ""
  },
  {
   "n": "Gelir vergisi (yıl içi)",
@@ -147,7 +158,8 @@
   "t": "Yaklaşık",
   "k": "Hazine ve Maliye Bakanlığı",
   "l": "https://www.saraymedya.com/haber/vergi-gelirlerinde-zirve-belli-oldu_325098/",
-  "x": "Haberde yuvarlak verilmiş. EVDS'ten kesin seri bağlanmalı."
+  "x": "Haberde yuvarlak verilmiş. EVDS'ten kesin seri bağlanmalı.",
+  "q": "a"
  },
  {
   "n": "ÖTV (yıl içi)",
@@ -162,7 +174,8 @@
   "t": "Yaklaşık",
   "k": "Hazine ve Maliye Bakanlığı",
   "l": "https://kronos42.news/iktidar-55-trilyon-liralik-vergi-ve-cezayi-tahsil-edemedi/",
-  "x": "1.586 milyar TL'nin Ocak-Ekim olduğu varsayıldı, Kasım 185,1 milyar TL eklendi. Dönem teyit edilmeli."
+  "x": "1.586 milyar TL'nin Ocak-Ekim olduğu varsayıldı, Kasım 185,1 milyar TL eklendi. Dönem teyit edilmeli.",
+  "q": "a"
  },
  {
   "n": "Gümrük vergileri (yıl içi)",
@@ -177,22 +190,26 @@
   "t": "Tahmin",
   "k": "2026 bütçe hedefi",
   "l": "https://www.ey.com/tr_tr/insights/tax/2026-butce-kanunu-vergi-gelirleri",
-  "x": "Tahsilat değil, 396,08 milyar TL'lik hedef."
+  "x": "Tahsilat değil, 396,08 milyar TL'lik hedef.",
+  "q": "a"
  },
  {
   "n": "Savunma harcamaları (yıl içi)",
   "g": "Kamu borcu ve bütçe",
-  "v": 0,
+  "v": 558603000000.0,
   "u": "TL",
-  "p": "2026 bütçe ödeneği",
-  "b": "2026-01-01T00:00:00+03:00",
-  "s": 38115.16996448503,
+  "p": "2026-06 sonuna kadar, yıl içi",
+  "b": "2026-07-01T00:00:00+03:00",
+  "s": 35719.95856353591,
   "a": 1,
-  "d": "Yıllık ödenek / 365",
-  "t": "Tahmin",
-  "k": "2026 bütçe ödeneği",
-  "l": "https://www.savunmaplus.com/turkiyenin-2026-savunma-ve-ic-guvenlik-butcesi-aciklandi/",
-  "x": "Gerçekleşme değil, 1,202 trilyon TL'lik ödenek. İç güvenlik hariç."
+  "d": "İlk 6 ay toplamı / 181 gün",
+  "t": "Resmi",
+  "k": "Strateji ve Bütçe Başkanlığı, Bütçe Gerçekleşmeleri Raporu",
+  "l": "https://www.sbb.gov.tr/wp-content/uploads/2026/07/2026-Merkezi-Yonetim-Butce-Gerceklesmeleri-ve-Beklentiler-Raporu.pdf",
+  "x": "Fonksiyonel sınıflandırmada savunma hizmetleri. Kamu düzeni ve güvenlik hariç.",
+  "q": "",
+  "c": 0.5032656696977607,
+  "cb": "y"
  },
  {
   "n": "Bütçe faiz giderleri (yıl içi)",
@@ -206,8 +223,9 @@
   "d": "Son 12 ay toplamı / 365",
   "t": "Resmi",
   "k": "EVDS TP.KB.GID152",
-  "l": "https://github.com/veri-merkezi/makro-veri-paneli",
-  "x": ""
+  "l": "https://evds3.tcmb.gov.tr/",
+  "x": "",
+  "q": ""
  },
  {
   "n": "Mahalli idareler borç stoku",
@@ -222,7 +240,8 @@
   "t": "Resmi",
   "k": "Hazine Kamu Borç Yönetimi Raporu",
   "l": "https://ms.hmb.gov.tr/uploads/2026/07/Web_Kamu_Borc_Yonetimi_Raporu_Temmuz_2026-a088c6aa7badca8e.pdf",
-  "x": "Karşılaştırma dönemi bulunamadığı için şimdilik akmıyor."
+  "x": "",
+  "q": ""
  },
  {
   "n": "Kişi başı yerel yönetim borcu",
@@ -237,7 +256,8 @@
   "t": "Hesaplandı",
   "k": "Hazine + TÜİK",
   "l": "https://ms.hmb.gov.tr/uploads/2026/07/Web_Kamu_Borc_Yonetimi_Raporu_Temmuz_2026-a088c6aa7badca8e.pdf",
-  "x": ""
+  "x": "",
+  "q": ""
  },
  {
   "n": "Genel yönetim borcu / GSYH",
@@ -252,22 +272,24 @@
   "t": "Resmi",
   "k": "Hazine ve Maliye Bakanlığı",
   "l": "https://www.alomaliye.com/2026/09/30/genel-yonetim-borcu-16-3-trilyon-tl/",
-  "x": ""
+  "x": "",
+  "q": "a"
  },
  {
   "n": "GSYH (yıl içi)",
   "g": "Milli gelir ve sosyal güvenlik",
-  "v": 0,
+  "v": 60155709000000.0,
   "u": "TL",
-  "p": "2026 OVP tahmini",
-  "b": "2026-01-01T00:00:00+03:00",
-  "s": 2706303.9066463723,
+  "p": "2026-09 sonuna kadar, yıl içi",
+  "b": "2026-10-01T00:00:00+03:00",
+  "s": 2929496.9051932367,
   "a": 1,
-  "d": "OVP yıllık tahmini / 365",
-  "t": "Tahmin",
-  "k": "Orta Vadeli Program 2027-2029",
-  "l": "https://www.ekonomim.com/kose-yazisi/2027-2029-orta-vadeli-program-uzerine/917042",
-  "x": "Resmi 3. çeyrek: 23.285.985.000.000 TL"
+  "d": "3. çeyrek değeri / 92 gün",
+  "t": "Resmi",
+  "k": "TÜİK, Dönemsel GSYH bültenleri",
+  "l": "https://veriportali.tuik.gov.tr/tr/press/58214",
+  "x": "Üç çeyreğin cari fiyatlarla toplamı. Sonradan açıklanan revizyonlar yansımayabilir.",
+  "q": ""
  },
  {
   "n": "İşgücü ödemelerinin katma değerdeki payı",
@@ -282,7 +304,8 @@
   "t": "Resmi",
   "k": "TÜİK",
   "l": "https://veriportali.tuik.gov.tr/tr/press/58214",
-  "x": "Tutar yerine pay. TL tutarı TÜİK tablosundan alınmalı."
+  "x": "",
+  "q": ""
  },
  {
   "n": "SGK prim gelirleri (yıl içi)",
@@ -297,7 +320,8 @@
   "t": "Haber",
   "k": "SGK",
   "l": "https://www.haberturk.com/ekonomi/sgk-85-8-milyar-tl-acik-verdi-3916238",
-  "x": ""
+  "x": "",
+  "q": "a"
  },
  {
   "n": "SGK sağlık harcamaları (yıl içi)",
@@ -312,7 +336,8 @@
   "t": "Haber",
   "k": "SGK",
   "l": "https://www.haberturk.com/ekonomi/sgk-85-8-milyar-tl-acik-verdi-3916238",
-  "x": ""
+  "x": "",
+  "q": "a"
  },
  {
   "n": "SGK emekli aylığı ödemeleri (yıl içi)",
@@ -327,11 +352,12 @@
   "t": "Haber",
   "k": "SGK",
   "l": "https://www.haberturk.com/ekonomi/sgk-85-8-milyar-tl-acik-verdi-3916238",
-  "x": "Temmuz zammı hıza yansımıyor, gerçek hız daha yüksek."
+  "x": "İlk altı ayın hızı. Temmuz zammı yansımadığı için gerçek hız daha yüksek.",
+  "q": "a"
  },
  {
   "n": "Toplam borç (kamu + özel sektör)",
-  "g": "Vatandaşın borcu ve para",
+  "g": "Kamu borcu ve bütçe",
   "v": 52027626950672.65,
   "u": "TL",
   "p": "30.06.2026",
@@ -341,8 +367,9 @@
   "d": "",
   "t": "Hesaplandı",
   "k": "BIS + Hazine",
-  "l": "https://github.com/veri-merkezi/makro-veri-paneli",
-  "x": "Özel sektör kredisi GSYH'nin %49,0'u, genel yönetim borcu %22,3'ü."
+  "l": "https://data.bis.org/",
+  "x": "Özel sektör kredisi GSYH'nin %49,0'u, genel yönetim borcu %22,3'ü.",
+  "q": ""
  },
  {
   "n": "Bireysel kredi kartı borcu",
@@ -356,8 +383,9 @@
   "d": "Son 1 yıldaki artış / 365",
   "t": "Resmi",
   "k": "BDDK haftalık",
-  "l": "https://turkiyedeisdunyasi.com/ekonomi/kredi-karti-borcu-olanlara-48-ay-firsati-basvuru-sartlari-neler-28789",
-  "x": ""
+  "l": "https://www.bddk.org.tr/BultenHaftalik/",
+  "x": "",
+  "q": ""
  },
  {
   "n": "Kart kullanıcısı başı borç",
@@ -372,7 +400,8 @@
   "t": "Yaklaşık",
   "k": "BDDK + basın",
   "l": "https://www.yeniasir.com.tr/yazarlar/zeki-hozer/2026/12/05/banka-kartlari",
-  "x": "Kullanıcı sayısı 28-29 milyon olarak geçiyor, 28,5 milyon alındı."
+  "x": "Kullanıcı sayısı 28-29 milyon olarak geçiyor, 28,5 milyon alındı.",
+  "q": "a"
  },
  {
   "n": "Tüketici kredileri + bireysel kartlar",
@@ -386,8 +415,9 @@
   "d": "02.01.2026 - 11.12.2026 ortalama artışı",
   "t": "Resmi",
   "k": "BDDK haftalık",
-  "l": "https://github.com/veri-merkezi/makro-veri-paneli",
-  "x": ""
+  "l": "https://www.bddk.org.tr/BultenHaftalik/",
+  "x": "",
+  "q": ""
  },
  {
   "n": "Kişi başı bireysel borç",
@@ -401,8 +431,9 @@
   "d": "Bireysel borç sayacı / nüfus",
   "t": "Hesaplandı",
   "k": "BDDK + TÜİK",
-  "l": "https://github.com/veri-merkezi/makro-veri-paneli",
-  "x": ""
+  "l": "https://www.bddk.org.tr/BultenHaftalik/",
+  "x": "",
+  "q": ""
  },
  {
   "n": "Kişi başı mevduat",
@@ -416,42 +447,47 @@
   "d": "",
   "t": "Hesaplandı",
   "k": "BDDK aylık + TÜİK",
-  "l": "https://github.com/veri-merkezi/makro-veri-paneli",
-  "x": "Gerçek kişilerin TL, döviz ve kıymetli maden hesapları. Hane başı tasarruf yerine."
+  "l": "https://www.bddk.org.tr/BultenAylik/",
+  "x": "Gerçek kişilerin TL, döviz ve kıymetli maden hesapları. Hane başı tasarruf yerine.",
+  "q": ""
  },
  {
   "n": "M2 para arzı",
   "g": "Vatandaşın borcu ve para",
-  "v": 30030000000000.0,
+  "v": 29869294528000.0,
   "u": "TL",
-  "p": "Kasım 2026",
-  "b": "2026-12-01T00:00:00+03:00",
-  "s": 219579.78184639034,
+  "p": "2026-12-11",
+  "b": "2026-12-12T00:00:00+03:00",
+  "s": 200774.7141478947,
   "a": 0,
-  "d": "Yıllık %29,97 artış / 365",
-  "t": "Yaklaşık",
-  "k": "TCMB verisi, ikincil site",
-  "l": "https://etrader.com.tr/para-arzi",
-  "x": "Tarihi sayfada net değil, artış oranı M3'e ait olabilir. EVDS'ten bağlanmalı."
+  "d": "Kasım 2026 yıllık artışı (%26,9) / 365",
+  "t": "Resmi",
+  "k": "TCMB Haftalık Para ve Banka İstatistikleri",
+  "l": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+  "x": "",
+  "c": 0.269,
+  "cb": "y",
+  "q": ""
  },
  {
-  "n": "Bu yıl M2'ye eklenen TL",
+  "n": "M2'ye eklenen TL (yıl içi)",
   "g": "Vatandaşın borcu ve para",
   "v": 0,
   "u": "TL",
   "p": "2026",
   "b": "2026-01-01T00:00:00+03:00",
-  "s": 219579.78184639034,
+  "s": 200774.7141478947,
   "a": 1,
   "d": "M2 sayacının hızı",
-  "t": "Yaklaşık",
-  "k": "TCMB verisi, ikincil site",
-  "l": "https://etrader.com.tr/para-arzi",
-  "x": ""
+  "t": "Hesaplandı",
+  "k": "TCMB Haftalık Para ve Banka İstatistikleri",
+  "l": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+  "x": "M2 para arzının ortalama artış hızıyla hesaplanır.",
+  "q": ""
  },
  {
   "n": "Bankaların türev işlemleri",
-  "g": "Vatandaşın borcu ve para",
+  "g": "Bankalar ve işletmeler",
   "v": 34058696000000.0,
   "u": "TL",
   "p": "31.10.2026",
@@ -461,13 +497,14 @@
   "d": "Ocak - Ekim 2026 ortalama artışı",
   "t": "Resmi",
   "k": "BDDK aylık",
-  "l": "https://github.com/veri-merkezi/makro-veri-paneli",
-  "x": ""
+  "l": "https://www.bddk.org.tr/BultenAylik/",
+  "x": "",
+  "q": ""
  },
  {
   "n": "Asgari ücret artışı, 2005'ten bu yana (kat)",
   "g": "Vatandaşın borcu ve para",
-  "v": 80.18135084963588,
+  "v": 80.16990291262137,
   "u": "kat",
   "p": "2026",
   "b": 0,
@@ -475,9 +512,10 @@
   "a": 0,
   "d": "",
   "t": "Hesaplandı",
-  "k": "ÇSGB",
-  "l": "",
-  "x": "Net 350,15 TL (2005) ve 28.075,50 TL (2026). Bu iki tutarı bilgimden yazdım, teyit edilmeli."
+  "k": "Çalışma ve Sosyal Güvenlik Bakanlığı",
+  "l": "https://www.csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/kasim-2026/index.html",
+  "x": "Net asgari ücret 2005: 350,2 TL, 2026: 28.075,50 TL.",
+  "q": ""
  },
  {
   "n": "Brüt dış borç stoku",
@@ -491,8 +529,9 @@
   "d": "Son 1 yıldaki artış / 365",
   "t": "Resmi",
   "k": "EVDS TP.BRUTDBORCLU.G1",
-  "l": "https://github.com/veri-merkezi/makro-veri-paneli",
-  "x": ""
+  "l": "https://evds3.tcmb.gov.tr/",
+  "x": "",
+  "q": ""
  },
  {
   "n": "Dış ticaret açığı (yıl içi)",
@@ -506,8 +545,9 @@
   "d": "Son 12 ay toplamı / 365",
   "t": "Resmi",
   "k": "Ticaret Bakanlığı",
-  "l": "https://github.com/veri-merkezi/makro-veri-paneli",
-  "x": "Kasım öncü veri."
+  "l": "https://ticaret.gov.tr/istatistikler",
+  "x": "Kasım öncü veri.",
+  "q": ""
  },
  {
   "n": "Çin'den ithalat (yıl içi)",
@@ -522,22 +562,26 @@
   "t": "Resmi",
   "k": "TÜİK",
   "l": "https://www.gercekfethiye.com/turkiye-nin-ihracati-ekimde-yuzde-8-artarak-25-9-milyar-dolara-yukseldi/134018",
-  "x": "Çin'e ihracat bulunamadığı için açık değil, ithalat."
+  "x": "",
+  "q": "a"
  },
  {
-  "n": "Enerji ithalatı (aylık)",
+  "n": "Enerji ithalatı (yıl içi)",
   "g": "Dış denge",
-  "v": 8293555000.0,
+  "v": 70400000000.0,
   "u": "$",
-  "p": "Ekim 2026",
-  "b": 0,
-  "s": 0,
-  "a": 0,
-  "d": "",
+  "p": "2026-11 sonuna kadar, yıl içi",
+  "b": "2026-12-01T00:00:00+03:00",
+  "s": 2425.7990867579906,
+  "a": 1,
+  "d": "Son 12 ay toplamı / 365",
   "t": "Resmi",
-  "k": "TÜİK",
-  "l": "https://www.ankaragundemhaber.com/dis-ticaret-istatistikleri-ekim-2026",
-  "x": "10 aylık toplam bulunamadı."
+  "k": "Ticaret Bakanlığı, Ekonomik Görünüm Kasım 2026",
+  "l": "https://ticaret.gov.tr/data/5e18288613b8761dccd355ce/Ekonomik%20G%C3%B6r%C3%BCn%C3%BCm%202026%20Kas%C4%B1m.pdf",
+  "x": "27. fasıl. Kaynakta milyar dolar olarak yuvarlanmış.",
+  "c": 0.24822695035460995,
+  "cb": "y",
+  "q": ""
  },
  {
   "n": "TCMB altın rezervi",
@@ -552,7 +596,8 @@
   "t": "Resmi",
   "k": "TCMB",
   "l": "https://www.bha.net.tr/ekonomi/merkez-bankasi-rezervleri-1443-milyar-dolara-yukseldi/471939",
-  "x": ""
+  "x": "",
+  "q": "a"
  },
  {
   "n": "Türkiye nüfusu",
@@ -565,9 +610,10 @@
   "a": 0,
   "d": "Yıllık binde 5 artış / 365",
   "t": "Resmi",
-  "k": "TÜİK",
-  "l": "https://www.alomaliye.com/2026/08/07/rakamlarla-turkiye-2025/",
-  "x": ""
+  "k": "TÜİK, ADNKS 2025",
+  "l": "https://veriportali.tuik.gov.tr/",
+  "x": "",
+  "q": ""
  },
  {
   "n": "İşgücü",
@@ -581,8 +627,9 @@
   "d": "",
   "t": "Resmi",
   "k": "TÜİK / EVDS TP.MEA.TOPLAM.TIG02",
-  "l": "https://github.com/veri-merkezi/makro-veri-paneli",
-  "x": ""
+  "l": "https://evds3.tcmb.gov.tr/",
+  "x": "",
+  "q": ""
  },
  {
   "n": "İşgücüne dahil olmayanlar",
@@ -596,8 +643,9 @@
   "d": "",
   "t": "Resmi",
   "k": "TÜİK / EVDS TP.MEA.TOPLAM.TIG05",
-  "l": "https://github.com/veri-merkezi/makro-veri-paneli",
-  "x": ""
+  "l": "https://evds3.tcmb.gov.tr/",
+  "x": "",
+  "q": ""
  },
  {
   "n": "İşsiz sayısı",
@@ -611,8 +659,9 @@
   "d": "",
   "t": "Resmi",
   "k": "TÜİK / EVDS TP.MEA.TOPLAM.TIG04",
-  "l": "https://github.com/veri-merkezi/makro-veri-paneli",
-  "x": ""
+  "l": "https://evds3.tcmb.gov.tr/",
+  "x": "",
+  "q": ""
  },
  {
   "n": "Atıl işgücü oranı",
@@ -627,7 +676,8 @@
   "t": "Resmi",
   "k": "TÜİK",
   "l": "https://veriportali.tuik.gov.tr/tr/press/57989",
-  "x": ""
+  "x": "",
+  "q": ""
  },
  {
   "n": "Kayıtlı ve tam zamanlı çalışan",
@@ -642,7 +692,8 @@
   "t": "Resmi",
   "k": "DİSK-AR, TÜİK verisinden",
   "l": "https://bianet.org/haber/calisabilir-67-1-milyon-kisinin-sadece-23-2-milyonu-kayitli-ve-tam-zamanli-calisiyor-325547",
-  "x": "TÜİK'in kendi tam zamanlı serisi değil."
+  "x": "TÜİK'in kendi tam zamanlı serisi değil.",
+  "q": "a"
  },
  {
   "n": "İmalat sanayi ücretli çalışan",
@@ -656,8 +707,9 @@
   "d": "",
   "t": "Resmi",
   "k": "TÜİK Ücretli Çalışan İstatistikleri",
-  "l": "https://github.com/veri-merkezi/makro-veri-paneli",
-  "x": ""
+  "l": "https://veriportali.tuik.gov.tr/",
+  "x": "",
+  "q": ""
  },
  {
   "n": "Kamu personeli",
@@ -672,7 +724,8 @@
   "t": "Resmi",
   "k": "Strateji ve Bütçe Başkanlığı",
   "l": "https://www.alomaliye.com/2026/11/11/kamu-sektoru-istihdam-sayilari-aciklandi/",
-  "x": ""
+  "x": "",
+  "q": "a"
  },
  {
   "n": "Mahalli idare personeli",
@@ -687,7 +740,8 @@
   "t": "Resmi",
   "k": "Strateji ve Bütçe Başkanlığı",
   "l": "https://www.alomaliye.com/2026/11/11/kamu-sektoru-istihdam-sayilari-aciklandi/",
-  "x": "Belediye şirketleri (Haziran 2026: 696.178) hariç."
+  "x": "Belediye şirketleri (Haziran 2026: 696.178) hariç.",
+  "q": "a"
  },
  {
   "n": "Gelir vergisi faal mükellef sayısı",
@@ -702,7 +756,8 @@
   "t": "Resmi",
   "k": "GİB",
   "l": "https://www.alomaliye.com/2026/12/09/faal-mukellef-sayilari-ocak-kasim-2026/",
-  "x": ""
+  "x": "",
+  "q": "a"
  },
  {
   "n": "Sendikalı işçi",
@@ -717,7 +772,8 @@
   "t": "Resmi",
   "k": "ÇSGB",
   "l": "https://csgb.gov.tr/cgm/tr/haberler/28072026/",
-  "x": ""
+  "x": "",
+  "q": ""
  },
  {
   "n": "Emekli ve hak sahibi",
@@ -732,7 +788,8 @@
   "t": "Resmi",
   "k": "SGK",
   "l": "https://www.alomaliye.com/2026/12/09/butce-odeneklerine-gore-emekli-ayliklarinda-beklenen-artislar/",
-  "x": ""
+  "x": "",
+  "q": "a"
  },
  {
   "n": "GSS primi devletçe ödenen",
@@ -747,7 +804,8 @@
   "t": "Resmi",
   "k": "SGK",
   "l": "https://www.alomaliye.com/2026/12/09/butce-odeneklerine-gore-emekli-ayliklarinda-beklenen-artislar/",
-  "x": "Aile Bakanlığı ilk yarı için 8.130.283 veriyor, tanım farkı var."
+  "x": "Aile Bakanlığı ilk yarı için 8.130.283 veriyor, tanım farkı var.",
+  "q": "a"
  },
  {
   "n": "Engelli aylığı alan",
@@ -762,7 +820,8 @@
   "t": "Resmi",
   "k": "Aile ve Sosyal Hizmetler Bakanlığı",
   "l": "https://www.yozgatcamlik.com/ekonomi/bakanlik-1-milyon-292-bin-kisi-icin-odemeleri-baslatti-kimler-yararlanacak-22172270h",
-  "x": ""
+  "x": "",
+  "q": "a"
  },
  {
   "n": "Göreli yoksulluk oranı",
@@ -777,7 +836,8 @@
   "t": "Resmi",
   "k": "TÜİK",
   "l": "https://www.alomaliye.com/2025/12/30/goreli-yoksulluk-2025te-yuzde-13-0a-geriledi-tuik-yoksulluk-ve-yasam-kosullari-verileri/",
-  "x": "2024 gelirleri. 2026 sonuçları Aralık sonunda bekleniyor."
+  "x": "2024 gelirleri. 2026 sonuçları Aralık sonunda bekleniyor.",
+  "q": "a"
  },
  {
   "n": "Kişi başı sağlık harcaması",
@@ -792,7 +852,8 @@
   "t": "Resmi",
   "k": "TÜİK",
   "l": "https://www.alomaliye.com/2026/12/08/saglik-harcamalari-istatistikleri-2025/",
-  "x": ""
+  "x": "",
+  "q": "a"
  },
  {
   "n": "Ortalama yıllık hanehalkı geliri",
@@ -807,11 +868,12 @@
   "t": "Resmi",
   "k": "TÜİK",
   "l": "https://medyascope.tv/2025/12/26/tuike-gore-gelir-adaletsizligi-azaldi/",
-  "x": "Medyan yerine ortalama. 2024 gelirleri."
+  "x": "Medyan yerine ortalama. 2024 gelirleri.",
+  "q": "a"
  },
  {
   "n": "Doğrudan madde bağlantılı ölüm",
-  "g": "Sosyal göstergeler",
+  "g": "İcra ve adalet",
   "v": 427,
   "u": "kişi",
   "p": "2024",
@@ -822,6 +884,87 @@
   "t": "Resmi",
   "k": "EGM Narkotik",
   "l": "https://haber.sol.org.tr/haber/uyusturucu-bilancosu-agirlasiyor-olumlerde-yuzde-42-artis-403820",
-  "x": ""
+  "x": "",
+  "q": "a"
+ },
+ {
+  "b": 0,
+  "s": 0,
+  "a": 0,
+  "d": "",
+  "t": "Resmi",
+  "x": "Bir hafta vadeli repo ihale faizi.",
+  "n": "Politika faizi",
+  "g": "Fiyatlar ve faizler",
+  "v": 0.36,
+  "u": "%",
+  "p": "2026-12-10",
+  "k": "TCMB",
+  "l": "https://www.forbes.com.tr/ekonomi/merkez-bankasi-yilin-son-toplantisinda-politika-faizini-yuzde-36-da-sabit-tuttu",
+  "q": "a"
+ },
+ {
+  "b": 0,
+  "s": 0,
+  "a": 0,
+  "d": "",
+  "t": "Sendika hesabı",
+  "x": "Dört kişilik ailenin aylık gıda harcaması, Ankara.",
+  "n": "Açlık sınırı",
+  "v": 39507.96,
+  "g": "Fiyatlar ve faizler",
+  "u": "TL",
+  "p": "2026-11",
+  "k": "TÜRK-İŞ",
+  "l": "https://www.turkis.org.tr/turk-is-kasim-2026-aclik-ve-yoksulluk-siniri/",
+  "q": ""
+ },
+ {
+  "b": 0,
+  "s": 0,
+  "a": 0,
+  "d": "",
+  "t": "Sendika hesabı",
+  "x": "Dört kişilik ailenin gıda, kira, fatura, ulaşım ve öteki zorunlu harcamaları.",
+  "n": "Yoksulluk sınırı",
+  "v": 128690.42,
+  "g": "Fiyatlar ve faizler",
+  "u": "TL",
+  "p": "2026-11",
+  "k": "TÜRK-İŞ",
+  "l": "https://www.turkis.org.tr/turk-is-kasim-2026-aclik-ve-yoksulluk-siniri/",
+  "q": ""
+ },
+ {
+  "b": 0,
+  "s": 0,
+  "a": 0,
+  "d": "",
+  "t": "Sendika hesabı",
+  "x": "TÜRK-İŞ'in bekâr çalışan için yaşama maliyeti.",
+  "n": "Bekâr çalışanın aylık gideri",
+  "v": 50999,
+  "g": "Fiyatlar ve faizler",
+  "u": "TL",
+  "p": "2026-11",
+  "k": "TÜRK-İŞ",
+  "l": "https://www.turkis.org.tr/turk-is-kasim-2026-aclik-ve-yoksulluk-siniri/",
+  "q": ""
+ },
+ {
+  "b": 0,
+  "s": 0,
+  "a": 1,
+  "d": "Bütçe faizi sayacı / nüfus",
+  "t": "Hesaplandı",
+  "x": "",
+  "n": "Kişi başı bütçe faizi (yıl içi)",
+  "g": "Kamu borcu ve bütçe",
+  "v": 0,
+  "u": "TL",
+  "p": "",
+  "k": "Hazine + TÜİK",
+  "l": "https://evds3.tcmb.gov.tr/",
+  "q": ""
  }
 ]
