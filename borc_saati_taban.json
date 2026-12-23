@@ -614,13 +614,13 @@
   "u": "kişi",
   "p": "31.12.2025",
   "b": "2026-01-01T00:00:00+03:00",
-  "s": 0.013649823693556572,
+  "s": 0,
   "a": 0,
-  "d": "Yıllık binde 5 artış / 365",
+  "d": "",
   "t": "Resmi",
   "k": "TÜİK, ADNKS 2025",
   "l": "https://veriportali.tuik.gov.tr/",
-  "x": "",
+  "x": "31 Aralık 2025 tarihli adrese dayalı nüfus.",
   "q": ""
  },
  {
