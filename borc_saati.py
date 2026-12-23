@@ -98,7 +98,7 @@ def birikimli(p, carpan=1):
 
 
 # ---------------------------------------------------------------- resmi tablodan elle alınan aylık vergi serileri
-# Hazine ve Maliye Bakanlığı, Ekonomik Göstergeler (14.12.2026), Tablo IV.2.10, milyon TL. EVDS anahtarı varsa EVDS geçerli olur.
+# Hazine ve Maliye Bakanlığı, Ekonomik Göstergeler (14.12.2026), Tablo IV.2.10, milyon TL. Gelir vergisi ve ÖTV'nin Kasım değeri: Kasım 2026 Aylık Bütçe Gerçekleşme Raporu. EVDS anahtarı varsa EVDS geçerli olur.
 def _aylik(*yillar):
     return [(f"{2025 + i}-{j:02d}", v) for i, y in enumerate(yillar) for j, v in enumerate(y, 1)]
 
@@ -107,10 +107,10 @@ HMB_LINK = "https://ms.hmb.gov.tr/uploads/2026/12/ekonomikgosterge14122026_yeniv
 VERGI = {
     "Gelir vergisi (yıl içi)": _aylik(
         (197357, 131494, 172588, 235199, 213521, 204303, 292072, 245920, 255084, 303370, 280157, 282169),
-        (338285, 220239, 312337, 321314, 91064, 502050, 432007, 351225, 324501, 398205)),
+        (338285, 220239, 312337, 321314, 91064, 502050, 432007, 351225, 324501, 398205, 369708)),
     "ÖTV (yıl içi)": _aylik(
         (135059, 125977, 132558, 141811, 143604, 163851, 181453, 189459, 180386, 186189, 206546, 237423),
-        (172091, 152599, 171058, 125153, 129916, 163634, 190674, 165540, 166218, 149348)),
+        (172091, 152599, 171058, 125153, 129916, 163634, 190674, 165540, 166218, 149348, 185116)),
     "Gümrük vergileri (yıl içi)": _aylik(
         (23381, 19634, 26583, 28189, 25408, 24332, 29056, 27485, 29921, 30494, 27346, 31813),
         (26980, 28406, 32828, 33975, 26495, 34833, 36572, 34620, 38994, 37052)),
@@ -292,6 +292,8 @@ def main():
     for ad, ana, bolen in (("Kişi başı merkezi yönetim borcu", "Merkezi yönetim brüt borç stoku", nufus),
                            ("Kişi başı vergi geliri (yıl içi)", "Vergi gelirleri (yıl içi)", nufus),
                            ("Kişi başı bütçe faizi (yıl içi)", "Bütçe faiz giderleri (yıl içi)", nufus),
+                           ("Kişi başı yerel yönetim borcu", "Mahalli idareler borç stoku", nufus),
+                           ("Aktif sigortalı başı borç", "Merkezi yönetim brüt borç stoku", 26824266),
                            ("Kişi başı bireysel borç", "Tüketici kredileri + bireysel kartlar", nufus),
                            ("Kredi kartı başına borç", "Bireysel kredi kartı borcu", 157410340)):
         m = kayit[ana]
