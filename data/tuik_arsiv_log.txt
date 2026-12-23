@@ -1,31 +1,27 @@
-577 akış, 519 iş bekliyor, 3 işçi, zaman aşımı 180 sn
-  DF_BIYOTEK_UYGULAMA_FAALIYET: tamam seri=40 satir=240 mod=csv parca=1 bolge=yok 1444B 250sn 
-  DF_BIYOTEK_UYGULAMA: tamam seri=10 satir=60 mod=csv parca=1 bolge=yok 875B 252sn 
-  DF_BOLGESEL_FIYAT_DUZEYI_GENEL_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
-  DF_BOLGESEL_FIYAT_DUZEYI_TUKETIM_ANA_GRUPLAR_V1: tamam seri=351 satir=1404 mod=csv parca=1 bolge=yok 5995B 256sn 
-  DF_BOLGESEL_SGP_TUKETIM_ANA_GRUPLAR_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
-  DF_BOSANMA_ANNEBABA_VEL_VER: tamam seri=14 satir=224 mod=csv parca=1 bolge=yok 1447B 258sn 
-  DF_BOSANMA_CINS_YASGR: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
-  DF_BOSANMA_DAVA_SURE: tamam seri=820 satir=18167 mod=csv parca=1 bolge=il 34953B 264sn 
-  DF_BOSANMA_DOGUMULKE: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
-  DF_BOSANMA_ERKKAD_UYRUK: tamam seri=80 satir=586 mod=csv parca=1 bolge=yok 2838B 260sn 
-  DF_BOSANMA_ES_YASFARK: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 501sn süre doldu
-  DF_BOSANMA_EVLSURE: tamam seri=900 satir=21147 mod=csv parca=1 bolge=il 39419B 267sn 
-  DF_BOSANMA_EVLSURE_YASGR_IL: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 300sn toplam süre aşıldı
-  DF_BOSANMA_KARSILIKLI_EGT: tamam seri=81 satir=1377 mod=csv parca=1 bolge=yok 4739B 10sn 
-  DF_BOSANMA_EVL_SURE_YASGR: tamam seri=630 satir=14779 mod=csv parca=1 bolge=yok 31361B 264sn 
-  DF_BOSANMA_KARSILIKLI_YASGR: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 300sn toplam süre aşıldı
-  DF_BOSANMA_VEL_VER_ORAN: tamam seri=4 satir=64 mod=csv parca=1 bolge=yok 1095B 12sn 
-  DF_BOSANMA_IL_ILCE: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
-  DF_BR_BUYUKLUK_GIRISIM_V1: tamam seri=720 satir=12240 mod=csv parca=1 bolge=il 33202B 17sn 
-  DF_BOSANMA_YASGR_EGT: tamam seri=202 satir=3322 mod=csv parca=1 bolge=yok 10093B 255sn 
-  DF_BOSANMA_VEL_AL: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
-  DF_BR_FAALIYET_BUYUKLUK_GIRISIM_IBBS3_14_18_V1: eksik parça seri=248265 satir=248265 mod=csv parca=1 bolge=il 814942B 300sn eksik: 2015,2016,2017,2018,2019,2020,2021,2022
-  DF_BR_FAALIYET_BUYUKLUK_GIRISIM_IBBS3_09_13_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 502sn süre doldu
-  DF_BR_FAALIYET_BUYUKLUK_GIRISIM_IBBS3_19_23: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 438sn toplam süre aşıldı
-  DF_BR_FAALIYET_BUYUKLUK_GIRISIM_TR_IBBS1_2_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 302sn toplam süre aşıldı
-  DF_BR_FAALIYET_BUYUKLUK_GIRISIM_IBBS3_24_28: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 441sn toplam süre aşıldı
-  DF_BUY_GRUP_BULUT_BILISIM: tamam seri=4 satir=32 mod=csv parca=1 bolge=yok 682B 13sn 
-  DF_BR_FAALIYET_GIRISIM_V1: tamam seri=58920 satir=329295 mod=csv parca=1 bolge=il 710272B 107sn 
-  DF_BR_FAALIYET_GIRISIM_ONCE_V1: eksik parça seri=56508 satir=304616 mod=csv parca=2 bolge=il 657140B 301sn eksik: 2015+,2018+
-Özet: {'tamam': 72, 'veri alınamadı': 51, 'eksik parça': 2} | arşiv boyutu: 4.3 MB | kalan: 503
+577 akış, 503 iş bekliyor, 3 işçi, zaman aşımı 180 sn
+  DF_BUY_GRUP_EKO_FAAL_MAL_HIZMET_SATIS: tamam seri=47 satir=587 mod=csv parca=1 bolge=yok 2436B 256sn 
+  DF_BUY_GRUP_EKO_FAALIYET: tamam seri=16 satir=136 mod=csv parca=1 bolge=yok 1359B 257sn 
+  DF_BUY_GRUP_EKO_FAALIYET_V1: tamam seri=17 satir=17 mod=csv parca=1 bolge=yok 1121B 257sn 
+  DF_BUY_GRUP_WEB_SATIS: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 501sn süre doldu
+  DF_CEVRESEL_VERGI: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 500sn süre doldu
+  DF_BUY_GRUP_EKO_FAAL_MAL_HIZMET_SATIS_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 501sn süre doldu
+  DF_CEVRE_KORUMA_HARCAMA_SEKTORLER: tamam seri=4 satir=32 mod=csv parca=1 bolge=yok 785B 9sn 
+  DF_CINSIYETE_GORE_SATISLAR_V3: tamam seri=492 satir=6315 mod=csv parca=1 bolge=il 13931B 257sn 
+  DF_CIRO_ENDEKS_DEGISIM_O: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 499sn süre doldu
+  DF_CIRO_ENDEKS_DEGISIM_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 508sn süre doldu
+  DF_COCUKLARAD_BILISIM_TEKNOLOJILERI_T5: tamam seri=81 satir=81 mod=csv parca=1 bolge=yok 1990B 253sn 
+  DF_COCUKLARDA_BILISIM_TEKNOLOJILER_T9: tamam seri=45 satir=45 mod=csv parca=1 bolge=yok 1404B 251sn 
+  DF_COCUKLARDA_BILIISIM_TEKNOLOJILERI_T3: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
+  DF_COCUKLARDA_BILISIM_TEKNOLOJILERI_T2: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
+  DF_COCUKLARDA_BILISIM_TEKNOLOJI_T5: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 495sn süre doldu
+  DF_COCUKLARDA_BLISIM_TEKNOLOJILERI_T4: tamam seri=63 satir=63 mod=csv parca=1 bolge=yok 1567B 253sn 
+  DF_COCUK_BILISIM_TEKNO_KULLANIM_ORAN_CINSIYET_YAS: tamam seri=45 satir=45 mod=csv parca=1 bolge=yok 1340B 253sn 
+  DF_DERGI_YAYIN_SIKLIK: tamam seri=14 satir=28 mod=csv parca=1 bolge=yok 829B 252sn 
+  DF_DF_CEVRESEL_MAL_HIZMET_SEKTOR: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 495sn süre doldu
+  DF_DF_CEVRE_KORUMA_V2: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 494sn süre doldu
+  DF_DF_MERKEZI_YONETIM_BUTCESI: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 494sn süre doldu
+  DF_DIJITAL_OYUN_DUSUNCE_T__8: tamam seri=45 satir=45 mod=csv parca=1 bolge=yok 1431B 253sn 
+  DF_DIS_TICARET_HADLERI_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 503sn süre doldu
+  DF_DNG_TDH: tamam seri=195 satir=770 mod=csv parca=1 bolge=ulke_ya_da_diger 4302B 252sn 
+  DF_DNG_NUFUS_ORAN: tamam seri=1365 satir=5400 mod=csv parca=1 bolge=ulke_ya_da_diger 25834B 255sn 
+Özet: {'tamam': 85, 'veri alınamadı': 63, 'eksik parça': 2} | arşiv boyutu: 4.3 MB | kalan: 490
