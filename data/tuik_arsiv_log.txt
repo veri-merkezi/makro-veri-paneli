@@ -1,27 +1,28 @@
-577 akış, 417 iş bekliyor, 3 işçi, zaman aşımı 180 sn
-  DF_INTERNET_ERISIM_SAHIP_V1: tamam seri=66 satir=66 mod=csv parca=1 bolge=yok 1588B 253sn 
-  DF_INTERNET_ERISIM_SAHIP: tamam seri=47 satir=647 mod=csv parca=1 bolge=yok 2576B 253sn 
-  DF_INTERNET_ERISIM: tamam seri=67 satir=460 mod=csv parca=1 bolge=yok 2182B 253sn 
-  DF_INTIHAR_EGITIM_CINS_C: tamam seri=27 satir=672 mod=csv parca=1 bolge=yok 2330B 251sn 
-  DF_INTIHAR_IL_CINS_C: yapı alınamadı seri= satir= mod= parca= bolge= B sn süre doldu
-  DF_INTERNET_ERISIM_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
-  DF_INTIHAR_IL_IKAMET_CINS_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 491sn süre doldu
-  DF_INTIHAR_IL_NEDEN_C: tamam seri=727 satir=12591 mod=csv parca=1 bolge=il 19099B 257sn 
-  DF_INTIHAR_IL_SEKIL_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
-  DF_INTIHAR_IS_KIH_C: tamam seri=2 satir=102 mod=csv parca=1 bolge=yok 1031B 251sn 
-  DF_INTIHAR_IL_YASGR_C: tamam seri=1303 satir=21094 mod=csv parca=1 bolge=il 27928B 261sn 
-  DF_INTIHAR_KIH_IL_C: tamam seri=82 satir=1391 mod=csv parca=1 bolge=il 11130B 253sn 
-  DF_INTIHAR_MEDENI_CINS_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 493sn süre doldu
-  DF_INTIHAR_NEDEN_CINS_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 493sn süre doldu
-  DF_INTIHAR_SEKIL_CINS_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 495sn süre doldu
-  DF_INTIHAR_YASGR_CINS_C: tamam seri=48 satir=1118 mod=csv parca=1 bolge=yok 3099B 254sn 
-  DF_INTIHAR_YOIH_CINS_C: tamam seri=45 satir=765 mod=csv parca=1 bolge=yok 6201B 252sn 
-  DF_ISGUCU_AYLIK_FIIL_CALISMA_SURE_O: tamam seri=120 satir=6276 mod=csv parca=1 bolge=yok 17310B 253sn 
-  DF_ISGUCU_AYLIK_TAMAMLAYICI_GOSTERGE_C: tamam seri=24 satir=3696 mod=csv parca=1 bolge=yok 7067B 253sn 
-  DF_ISGUCU_AYLIK_FIIL_CALISMA_SURE_C: yapı alınamadı seri= satir= mod= parca= bolge= B sn ReadTimeout
-  DF_ISGUCU_AYLIK_TAMAMLAYICI_GOSTERGE_O: tamam seri=120 satir=6276 mod=csv parca=1 bolge=yok 8135B 253sn 
-  DF_ISGUCU_AYLIK_TEMEL_ISGUCU_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 494sn süre doldu
-  DF_ISGUCU_AYLIK_TEMEL_ISGUCU_O: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
-  DF_ISGUCU_CEYREK_ARANILAN_MESLEK_ISSIZ_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
-  DF_ISGUCU_CEYREK_EGITIM_DURUM_C: tamam seri=90 satir=2070 mod=csv parca=1 bolge=yok 6011B 257sn 
-Özet: {'tamam': 172, 'veri alınamadı': 96, 'eksik parça': 2, 'yapı alınamadı': 8} | arşiv boyutu: 6.9 MB | kalan: 403
+577 akış, 403 iş bekliyor, 3 işçi, zaman aşımı 180 sn
+  DF_ISGUCU_CEYREK_FIIL_CALISMA_SURE_C: tamam seri=24 satir=1224 mod=csv parca=1 bolge=yok 4827B 256sn 
+  DF_ISGUCU_CEYREK_IDO_NEDEN_C: tamam seri=27 satir=621 mod=csv parca=1 bolge=yok 2763B 257sn 
+  DF_ISGUCU_CEYREK_FIIL_CALISMA_SURE_O: tamam seri=48 satir=1080 mod=csv parca=1 bolge=yok 4556B 257sn 
+  DF_ISGUCU_CEYREK_IKFA18_ISTIHDAM_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 499sn süre doldu
+  DF_ISGUCU_CEYREK_ISARAMA_KANAL_ISSIZ_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 499sn süre doldu
+  DF_ISGUCU_CEYREK_ISARAMA_SURE_ISSIZ_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 503sn süre doldu
+  DF_ISGUCU_CEYREK_ISTEKI_DURUM_ISTIHDAM_C: tamam seri=45 satir=1035 mod=csv parca=1 bolge=yok 3851B 258sn 
+  DF_ISGUCU_CEYREK_MESLEK_ISTIHDAM_C: tamam seri=30 satir=690 mod=csv parca=1 bolge=yok 3069B 262sn 
+  DF_ISGUCU_CEYREK_NACE_2_1_ISTIHDAM_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 502sn süre doldu
+  DF_ISGUCU_CEYREK_NEET_EGITIM_C: tamam seri=54 satir=1242 mod=csv parca=1 bolge=yok 4113B 256sn 
+  DF_ISGUCU_CEYREK_NEET_YAS_GRUP_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 498sn süre doldu
+  DF_ISGUCU_CEYREK_ONCEKI_SEKTOR_ISSIZ_C: tamam seri=21 satir=483 mod=csv parca=1 bolge=yok 2096B 259sn 
+  DF_ISGUCU_CEYREK_SEKTOR_ISTIHDAM_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
+  DF_ISGUCU_CEYREK_SEKTOR_ISTIHDAM_O: tamam seri=120 satir=3780 mod=csv parca=1 bolge=yok 8614B 262sn 
+  DF_ISGUCU_CEYREK_TAMAMLAYICI_GOSTERGE_C: tamam seri=24 satir=1224 mod=csv parca=1 bolge=yok 3180B 254sn 
+  DF_ISGUCU_CEYREK_SGK_KAYIT_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 502sn süre doldu
+  DF_ISGUCU_CEYREK_TAMAMLAYICI_GOSTERGE_O: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
+  DF_ISGUCU_CEYREK_TEMEL_ISGUCU_C: tamam seri=96 satir=8352 mod=csv parca=1 bolge=yok 19494B 262sn 
+  DF_ISGUCU_CEYREK_TEMEL_ISGUCU_O: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 498sn süre doldu
+  DF_ISGUCU_MALIYET_T1: yapı alınamadı seri= satir= mod= parca= bolge= B sn HTTP 404
+  DF_ISGUCU_GIRDI: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
+  DF_ISGUCU_MALIYET: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
+  DF_ISGUCU_MALIYET_T2: tamam seri=594 satir=1782 mod=csv parca=1 bolge=ulke_ya_da_diger 13019B 254sn 
+  DF_ISGUCU_MALIYET_T4: tamam seri=396 satir=1188 mod=csv parca=1 bolge=ulke_ya_da_diger 10541B 252sn 
+  DF_ISGUCU_MALIYET_TB1: tamam seri=147 satir=441 mod=csv parca=1 bolge=yok 3979B 252sn 
+  DF_ISGUCU_MALIYET_T3: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 500sn süre doldu
+Özet: {'tamam': 185, 'veri alınamadı': 108, 'eksik parça': 2, 'yapı alınamadı': 9} | arşiv boyutu: 7.0 MB | kalan: 390
