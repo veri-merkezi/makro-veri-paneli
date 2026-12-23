@@ -1,27 +1,44 @@
-577 akış, 281 iş bekliyor, 3 işçi, zaman aşımı 180 sn
-  DF_TARIM_BICERDOVER_YAS_GRUP: tamam seri=5 satir=110 mod=csv parca=1 bolge=yok 863B 248sn 
-  DF_TARIM_MAK_TRAKTOR: tamam seri=10 satir=220 mod=csv parca=1 bolge=yok 1384B 257sn 
-  DF_TARIMSAL_ISLETME_ISGUCU_ORTALAMA_UCRET_V2: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 501sn süre doldu
-  DF_TARIM_URUNLERI_GRUP_MADDE_ENDEKS_TAORBA_V2: tamam seri=207 satir=13028 mod=csv parca=1 bolge=ulke_ya_da_diger 42193B 266sn 
-  DF_TARIM_URUNLERI_UFE_MADDE_FIYAT_V2: tamam seri=101 satir=2835 mod=csv parca=1 bolge=ulke_ya_da_diger 11067B 247sn 
-  DF_TARIM_URUNLERI_UFE_DEGISIM_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 493sn süre doldu
-  DF_TARMSAL_ALET: tamam seri=99 satir=1901 mod=csv parca=1 bolge=ulke_ya_da_diger 8529B 249sn 
-  DF_TARKRE_GIR_BUY: tamam seri=187 satir=682 mod=csv parca=1 bolge=yok 4576B 251sn 
-  DF_TARKRE_BIL_BUY: yapı alınamadı seri= satir= mod= parca= bolge= B sn süre doldu
-  DF_TASIT_KILOMETRE_OTOMOBIL_YAKIT_TUR_V1: tamam seri=12 satir=132 mod=csv parca=1 bolge=yok 924B 251sn 
-  DF_TASIT_KILOMETRE_TOPLAM_YAKIT_TURU_V2: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 494sn süre doldu
-  DF_TASIT_KILOMETRE_TASIT_CINS_V2: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
-  DF_TASIT_KILOMETRE_YAS_GRUP_V2: tamam seri=144 satir=1584 mod=csv parca=1 bolge=yok 6521B 249sn 
-  DF_TEKIL_ZIY_SAY_SAYFA_GOR_SAY: tamam seri=21 satir=21 mod=csv parca=1 bolge=yok 826B 257sn 
-  DF_TEKNOGIR_ORT_PROF_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
-  DF_TASIT_KILOMETRE_YIL_V2: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 503sn süre doldu
-  DF_TEKNO_BUYUKLUK_FIKMULK_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
-  DF_TEKNO_EKOFAAL_V1: tamam seri=14 satir=14 mod=csv parca=1 bolge=yok 961B 255sn 
-  DF_TEKNO_FINANSKAYNAK_V1: tamam seri=16 satir=16 mod=csv parca=1 bolge=yok 856B 254sn 
-  DF_TEKNO_IBBS_V1: tamam seri=39 satir=39 mod=csv parca=1 bolge=ibbs2 1410B 254sn 
-  DF_TEKNO_IMAL_PERSAY_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
-  DF_TEKNO_INSAN_KAYNAGI_SAYISI: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
-  DF_TEKNO_UGIHR_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 499sn süre doldu
-  DF_TEKNO_WEBMOBILSAT_V1: tamam seri=98 satir=98 mod=csv parca=1 bolge=yok 1616B 255sn 
-  DF_TEKNO_UZMPER_V1: tamam seri=126 satir=126 mod=csv parca=1 bolge=yok 1894B 262sn 
-Özet: {'tamam': 307, 'veri alınamadı': 153, 'eksik parça': 3, 'yapı alınamadı': 13} | arşiv boyutu: 13.0 MB | kalan: 267
+577 akış, 267 iş bekliyor, 3 işçi, zaman aşımı 180 sn
+  DF_TEMEL_DOGUM_OLUM_C: tamam seri=9 satir=180 mod=csv parca=1 bolge=yok 1854B 232sn 
+  DF_TICARET_SATIS_HACIM_ENDEKS_O: tamam seri=4070 satir=223628 mod=csv parca=1 bolge=yok 637392B 71sn 
+  DF_TRAFIK_KAZA_GUN_ISIGI_OLU_YARALI_V1: tamam seri=20 satir=220 mod=csv parca=1 bolge=yok 1539B 6sn 
+  DF_TEMEL_OLUMLULUK_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 493sn süre doldu
+  DF_TICARET_SATIS_HACIM_ENDEKS_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
+  DF_TRAFIK_KAZA_INCINEBILIR_YOL_KULLANICI_PAY_V1: tamam seri=14 satir=104 mod=csv parca=1 bolge=yok 1261B 8sn 
+  DF_TRAFIK_KAZA_HAFTANIN_GUNLERI_OLU_YARALI_V1: tamam seri=40 satir=440 mod=csv parca=1 bolge=yok 2250B 250sn 
+  DF_TRAFIK_KAZA_OLUMLU_YARALANMALI_KAZAZEDE_V1: tamam seri=48 satir=528 mod=csv parca=1 bolge=yok 2498B 8sn 
+  DF_TRAFIK_KAZA_KAYITLI_ARAC_OLU_YARALI_V1: tamam seri=8 satir=130 mod=csv parca=1 bolge=yok 1297B 251sn 
+  DF_TRAFIK_KAZA_OLUMLU_YARALANMALI_KAZA_KUSUR_V1: tamam seri=56 satir=111 mod=csv parca=1 bolge=yok 2246B 250sn 
+  DF_TRAFIK_KAZA_NUFUS_TASIT_BASINA_OLU_YARALI_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 493sn süre doldu
+  DF_TRAFIK_KAZA_OLUMLU_YARALANMALI_KAZA_SURUCU_V2: tamam seri=88 satir=666 mod=csv parca=1 bolge=yok 3093B 251sn 
+  DF_TRAFIK_KAZA_OLUMLU_YARALANMALI_KUSUR_V1: tamam seri=12 satir=204 mod=csv parca=1 bolge=yok 1818B 250sn 
+  DF_TRAFIK_KAZA_OLU_YARALI_V2: tamam seri=574 satir=6296 mod=csv parca=1 bolge=il 18837B 9sn 
+  DF_TRAFIK_KAZA_OLUM_YARALANMA_KAZA_OLU_YARALI_V1: tamam seri=65 satir=715 mod=csv parca=1 bolge=yok 3086B 253sn 
+  DF_TRAFIK_KAZA_OLUSUM_SONUC_V1: tamam seri=45 satir=495 mod=csv parca=1 bolge=yok 2497B 251sn 
+  DF_TRAFIK_KAZA_TASIT_SAYI_TRAFIK_KAZA_V1: tamam seri=60 satir=660 mod=csv parca=1 bolge=yok 2925B 250sn 
+  DF_TRAFIK_KAZA_YAS_GRUBU_OLEN_YARALANAN_V1: tamam seri=108 satir=1150 mod=csv parca=1 bolge=yok 4236B 252sn 
+  DF_TRAFIK_KAZA_YERLESIM_YER_OLUMLU_YARALANMALI_V1: tamam seri=12 satir=192 mod=csv parca=1 bolge=yok 1444B 249sn 
+  DF_TUFE_SDMX_TT01: tamam seri=84 satir=5460 mod=csv parca=1 bolge=yok 24654B 253sn 
+  DF_TUFE_SDMX_TT04: tamam seri=753 satir=893 mod=csv parca=1 bolge=ulke_ya_da_diger 16159B 8sn 
+  DF_TUFE_SDMX_TT03: tamam seri=70 satir=1274 mod=csv parca=1 bolge=yok 7364B 249sn 
+  DF_TUFE_SDMX_TT05: tamam seri=50 satir=13150 mod=csv parca=1 bolge=yok 37762B 256sn 
+  DF_TUFE_SDMX_TT02: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 498sn süre doldu
+  DF_TUFE_SDMX_TT06: tamam seri=135 satir=35505 mod=csv parca=1 bolge=yok 90264B 260sn 
+  DF_TUFE_SDMX_TT07: tamam seri=6 satir=1578 mod=csv parca=1 bolge=yok 5406B 252sn 
+  DF_TUFE_SDMX_TT10: tamam seri=5 satir=1315 mod=csv parca=1 bolge=yok 4760B 7sn 
+  DF_TUFE_SDMX_TT08: tamam seri=14 satir=154 mod=csv parca=1 bolge=yok 1643B 254sn 
+  DF_TURKIYE_OECD_KARSILASTIRMALI_SGP_GOSTERGE_V3: yapı alınamadı seri= satir= mod= parca= bolge= B sn HTTP 404
+  DF_TUKETICI_EGILIM_SDMX: tamam seri=62 satir=11196 mod=csv parca=1 bolge=yok 77942B 255sn 
+  DF_TU_T2: yapı alınamadı seri= satir= mod= parca= bolge= B sn HTTP 404
+  DF_TU_T1: yapı alınamadı seri= satir= mod= parca= bolge= B sn HTTP 404
+  DF_TU_T4: yapı alınamadı seri= satir= mod= parca= bolge= B sn HTTP 404
+  DF_TUFE_SDMX_TT09: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 494sn süre doldu
+  DF_TU_T3: yapı alınamadı seri= satir= mod= parca= bolge= B sn HTTP 404
+  DF_UFE_INSAAT_V1: tamam seri=120 satir=17040 mod=csv parca=1 bolge=yok 41640B 26sn 
+  DF_UCRETLI_CALISAN_ISTATISTIKLERI_C: tamam seri=470 satir=100580 mod=csv parca=1 bolge=ulke_ya_da_diger 425962B 282sn 
+  DF_UCRETLI_CALISAN_ISTATISTIKLERI_O: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 300sn toplam süre aşıldı
+  DF_UFE_V6: tamam seri=170 satir=38569 mod=csv parca=1 bolge=yok 90362B 30sn 
+  DF_UFE_SANAYI_V2: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 300sn toplam süre aşıldı
+  DF_UGOC_T1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn HTTP 404
+  DF_UGOC_T2: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 493sn süre doldu
+Özet: {'tamam': 335, 'veri alınamadı': 162, 'eksik parça': 3, 'yapı alınamadı': 18} | arşiv boyutu: 14.5 MB | kalan: 239
