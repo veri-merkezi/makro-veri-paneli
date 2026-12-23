@@ -1,21 +1,21 @@
     + hmb_ab_borc dosya 110592 |  | https://ms.hmb.gov.tr/uploads/2026/09/Avrupa_Birligi_Tanimli_Genel_Yonetim_Borc_Stoku-0349c2fdc2bbdac0.xls
     + hmb_butce_kasim dosya 1135157 |  | https://ms.hmb.gov.tr/uploads/sites/23/2026/12/Kasim-2026-Aylik-Butce-Gerceklesme-Raporu-6547637f5742552d.pdf
     + narkotik_rapor dosya 4695284 |  | https://www.narkotik.pol.tr/kurumlar/narkotik.pol.tr/Duyurular/Turkiye_Uyusturucu_Raporu_2026_.pdf
+      api 403 https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text=
       api 403 https://veriportali.tuik.gov.tr/api/tr/press/58241
-      api 403 https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text=
-[TAMAM] tuik_dis_ticaret: 632 karakter, 24 bağlantı https://veriportali.tuik.gov.tr/tr/press/58241
-      api 403 https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text=
+[TAMAM] tuik_dis_ticaret: 593 karakter, 24 bağlantı https://veriportali.tuik.gov.tr/tr/press/58241
       api 403 https://veriportali.tuik.gov.tr/api/tr/data/search
+      api 403 https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text=
       api 403 https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text=sa%C4%9Fl%C4%B1k%20harcamalar%C4%B1
 [TAMAM] tuik_saglik: 759 karakter, 24 bağlantı https://veriportali.tuik.gov.tr/tr/search?q=sa%C4%9Fl%C4%B1k%20harcamalar%C4%B1
 [TAMAM] ticaret: 2797 karakter, 169 bağlantı https://ticaret.gov.tr/istatistikler/bakanlik-istatistikleri/dis-ticaret-istatistikleri
-[TAMAM] ticaret_1: 2941 karakter, 173 bağlantı https://ticaret.gov.tr/yurtdisi-teskilati
+[TAMAM] ticaret_1: 2893 karakter, 170 bağlantı https://ticaret.gov.tr/yurtdisi-teskilati
     + ticaret_1_2 dosya 596917 | İletişim Bilgileri | https://ticaret.gov.tr/data/5d22e2c113b8760d8c272855/SERBEST%20B%C3%96LGE%20M%C3%9CD%C3%9CRL%C3%9CKLER%C4%B0N%C4%B0N%20VE%20B%C3%96LGE%20%C4%B0%C5%9ELET%C4%B0C%C4%B0KURUCU-%C4%B0%C
     + ticaret_1_3 dosya 3687302 | Ekonomik Görünüm | https://ticaret.gov.tr/data/5e18288613b8761dccd355ce/Ekonomik%20G%C3%B6r%C3%BCn%C3%BCm%202026%20Kas%C4%B1m.pdf
 [TAMAM] ticaret_2: 32 karakter, 1 bağlantı https://ticaret.gov.tr/404.html?aspxerrorpath=/blog/ulkelerden-ticari-haberler
     + ticaret_3 dosya 3687302 | Ekonomik Görünüm | https://ticaret.gov.tr/data/5e18288613b8761dccd355ce/Ekonomik%20G%C3%B6r%C3%BCn%C3%BCm%202026%20Kas%C4%B1m.pdf
 [TAMAM] ticaret_kasim: 2839 karakter, 169 bağlantı https://ticaret.gov.tr/istatistikler/bakanlik-istatistikleri/dis-ticaret-istatistikleri/kasim-ayi-dis-ticaret-istatistikleri
-[TAMAM] ticaret_kasim_1: 2941 karakter, 173 bağlantı https://ticaret.gov.tr/yurtdisi-teskilati
+[TAMAM] ticaret_kasim_1: 2893 karakter, 170 bağlantı https://ticaret.gov.tr/yurtdisi-teskilati
     + ticaret_kasim_1_2 dosya 596917 | İletişim Bilgileri | https://ticaret.gov.tr/data/5d22e2c113b8760d8c272855/SERBEST%20B%C3%96LGE%20M%C3%9CD%C3%9CRL%C3%9CKLER%C4%B0N%C4%B0N%20VE%20B%C3%96LGE%20%C4%B0%C5%9ELET%C4%B0C%C4%B0KURUCU-%C4%B0%C
     + ticaret_kasim_1_3 dosya 3687302 | Ekonomik Görünüm | https://ticaret.gov.tr/data/5e18288613b8761dccd355ce/Ekonomik%20G%C3%B6r%C3%BCn%C3%BCm%202026%20Kas%C4%B1m.pdf
 [TAMAM] ticaret_kasim_2: 32 karakter, 1 bağlantı https://ticaret.gov.tr/404.html?aspxerrorpath=/blog/ulkelerden-ticari-haberler

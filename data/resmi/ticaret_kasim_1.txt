@@ -18,11 +18,8 @@ Kamu Hizmet Envanteri
 Bakanlık Evrak Sorgulama
 İletişim
 Web E-Posta
-Aramayı kapat
-Ara
-Ara
+.
 
-T.C. Ticaret Bakanlığı
 ANA SAYFA
 KURUMSAL
 Prof. Dr. Ömer Bolat (Ticaret Bakanı)
@@ -91,7 +88,6 @@ Site Haritası
 Çağrı Merkezi
 Sıkça Sorulan Sorular
 E-BÜLTEN
-Ara
 ENGLISH
 E-HİZMETLER
 E-İşlemler
@@ -133,7 +129,7 @@ Dumlupınar Bulvarı No: 151 Eskisehir Yolu 9. Km. 06800 Çankaya / ANKARA
 2023
 ticaret.gov.tr
 . Tüm Hakları Saklıdır.
- Çerez Politikası
+Çerez Politikası
  Erişilebilirlik
 Youtube
 Facebook
@@ -162,11 +158,11 @@ Kamu Hizmet Envanteri | https://envanter.kaysis.gov.tr/?kurum=24308261
 Bakanlık Evrak Sorgulama | https://ticaret.gov.tr/e-islemler/evrak-sorgu-ekrani
 İletişim | https://ticaret.gov.tr/iletisim
 Web E-Posta | https://e-posta.ticaret.gov.tr/owa
-Aramayı kapat | https://ticaret.gov.tr/yurtdisi-teskilati#
-Ara | https://ticaret.gov.tr/yurtdisi-teskilati#
+ | https://ticaret.gov.tr/yurtdisi-teskilati#
+ | https://ticaret.gov.tr/yurtdisi-teskilati#
  | https://ticaret.gov.tr/
-Menü | https://ticaret.gov.tr/yurtdisi-teskilati#
-Ara | https://ticaret.gov.tr/yurtdisi-teskilati#
+ | https://ticaret.gov.tr/yurtdisi-teskilati#
+search | https://ticaret.gov.tr/yurtdisi-teskilati#
 ANA SAYFA | https://ticaret.gov.tr/
 KURUMSAL | https://ticaret.gov.tr/kurumsal
 Prof. Dr. Ömer Bolat (Ticaret Bakanı) | https://ticaret.gov.tr/kurumsal/prof-dr-omer-bolat
@@ -260,9 +256,8 @@ Site Haritası | https://ticaret.gov.tr/iletisim/site-haritasi
 Çağrı Merkezi | https://ticaret.gov.tr/iletisim/cagri-merkezi1
 Sıkça Sorulan Sorular | https://ticaret.gov.tr/iletisim/sikca-sorulan-sorular
 E-BÜLTEN | https://ticaret.gov.tr/e-bulten
-Ara | https://ticaret.gov.tr/yurtdisi-teskilati#
+ | https://ticaret.gov.tr/yurtdisi-teskilati#
 ENGLISH | https://www.trade.gov.tr/
-E-HİZMETLER | https://ticaret.gov.tr/yurtdisi-teskilati#
 E-İşlemler | https://ticaret.gov.tr/uygulamalar
 Kamu Hizmet Envanteri | https://envanter.kaysis.gov.tr/?kurum=24308261
 Bakanlık Evrak Sorgulama | https://ticaret.gov.tr/e-islemler/evrak-sorgu-ekrani
@@ -307,11 +302,9 @@ Uluslararası Kuruluşlar Nezdinde Daimi Temsilciliklerimiz | https://ticaret.go
 ticaret.gov.tr | https://ticaret.gov.tr/yurtdisi-teskilati#
 Çerez Politikası | https://ticaret.gov.tr/data/65b26ae613b876e190ae5ec4/Ticaret%20Bakanl%C4%B1%C4%9F%C4%B1%20%C3%87erez%20Politikas%C4%B1.pdf
 Erişilebilirlik | https://ticaret.gov.tr/iletisim/erisilebilirlik
- | https://sosyal.teknofest.app/%40ticaretbakanligi
  | https://x.com/ticaret
 Youtube | https://www.youtube.com/channel/UC9MQ2MVIMlRRzjPcsZFQ5PQ?&ab_channel=TicaretBakanl%C4%B1%C4%9F%C4%B1
-Facebook | https://www.facebook.com/T.C.TicaretBakanligi/
+Facebook | https://www.facebook.com/TC.GumrukveTicaret
 Instagram | https://www.instagram.com/ticaret.bakanligi/
 Telegram | http://t.me/ticaretbakanligi
 Site Haritası | https://ticaret.gov.tr/iletisim/site-haritasi
- | https://sosyal.teknofest.app/%40ticaretbakanligi
