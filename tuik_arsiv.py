@@ -48,10 +48,10 @@ def token_yenile(tok, anahtar):
 
 def al(oturum, tok, yol, params=None, accept=None, toplam=ZAMAN, bitis=None):
     """GET; toplam süre sınırlı (yanıt yavaş akıyorsa da kesilir). Döner: (Yanit|None, hata metni)."""
-    if time.time() - tok[2] > 20 * 60:
+    if time.time() - tok[2] > 120:
         token_yenile(tok, tok[1])
     son = "başarısız"
-    for deneme in range(2):
+    for deneme in range(3):
         t0 = time.time()
         sinir = min(toplam, (bitis - t0) if bitis else toplam)
         if sinir < 5:
@@ -183,7 +183,7 @@ def akis_isle(oturum, tok, a):
     seriler = collections.defaultdict(dict)
     adlar, sira = {}, []
     satir, parca, eksik, ilk_hata = 0, 0, [], ""
-    mod = "json"
+    mod = "csv"   # tanı: SDMX-JSON istekleri sunucuda takılıyor, CSV hızlı (TÜFE 2 sn, 11 MB'lık T16 35 sn)
 
     def al_json(bas=None, son=None):
         nonlocal sira, satir, parca
@@ -200,11 +200,13 @@ def akis_isle(oturum, tok, a):
         return True, ""
 
     # 1) SDMX-JSON (yapı sorgusu gerekmez, etiketler yanıtta), tüm akış tek istekte
-    ok, hata = al_json()
-    if not ok:
-        ilk_hata = hata
-        if hata.startswith("json okunamadı") or hata in ("HTTP 406", "HTTP 400", "HTTP 415"):
-            mod = "csv"   # sunucu JSON vermiyor: CSV + yapı sorgusu
+    ok, hata = False, ""
+    if mod == "json":
+        ok, hata = al_json()
+        if not ok:
+            ilk_hata = hata
+            if hata.startswith("json okunamadı") or hata in ("HTTP 406", "HTTP 400", "HTTP 415"):
+                mod = "csv"
     csv_liste = {}
     if mod == "csv":
         r, h = al(oturum, tok, f"dataflow/TR/{a['id']}/latest", params={"references": "descendants"}, bitis=bitis)
@@ -348,7 +350,10 @@ def main():
             s = {k: "" for k in SUTUN}
             s.update(id=a["id"], ad_tr=a["ad_tr"], durum="beklenmeyen hata", **{"not": type(ex).__name__})
         with kilit:
-            s["deneme"] = int(durum.get(a["id"], {}).get("deneme") or 0) + 1
+            eski = durum.get(a["id"], {})
+            s["deneme"] = int(eski.get("deneme") or 0) + 1
+            if s["durum"] not in ("tamam", "boş", "eksik parça") and eski.get("durum") == "tamam" and os.path.exists(f"{KLASOR}/{a['id']}.json.gz"):
+                s = dict(eski)   # önceden başarıyla alınmış arşiv dosyası varsa durum bozulmasın
             durum[a["id"]] = s
             sayac[0] += 1
             basarili[0] += 1 if s["durum"] in ("tamam", "boş", "eksik parça") else 0
