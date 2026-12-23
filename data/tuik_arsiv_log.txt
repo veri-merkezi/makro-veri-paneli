@@ -1,27 +1,27 @@
-577 akış, 546 iş bekliyor, 3 işçi, zaman aşımı 180 sn
-  DF_ALTINSIZ_ITHALAT_BDE: tamam seri=198 satir=13068 mod=csv parca=1 bolge=yok 123115B 262sn 
-  DF_ALTINSIZ_IHRACAT_BDE: tamam seri=189 satir=12474 mod=csv parca=1 bolge=yok 115366B 262sn 
-  DF_ALTINSIZ_IME: tamam seri=189 satir=12474 mod=csv parca=1 bolge=yok 121522B 263sn 
-  DF_ALTINSIZ_ITHALAT_ENERJISIZ_ME: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 506sn süre doldu
-  DF_ANNEYASGR_EGT_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 506sn süre doldu
-  DF_ALTINSIZ_ITHALAT_ME: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 512sn süre doldu
-  DF_ATIK_BELEDIYE_ARITMA_CAMURU_V1: tamam seri=7 satir=21 mod=csv parca=1 bolge=yok 744B 256sn 
-  DF_ATIK_BELEDIYE_ATIKYONETIMI_V1: tamam seri=820 satir=1968 mod=csv parca=1 bolge=il 9585B 256sn 
-  DF_ATIK_BELEDIYE_HIZMET_YONETIM_GOSTERGE_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 498sn süre doldu
-  DF_ATIK_BERTARAF_GERI_KAZANIM_TESIS_V1: tamam seri=26 satir=78 mod=csv parca=1 bolge=yok 1288B 255sn 
-  DF_ATIK_IMALAT_SANAYI_ALT_SEKTORLER_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 498sn süre doldu
-  DF_ATIK_IMALAT_SANAYI_GOSTERGELER_V1: tamam seri=27 satir=297 mod=csv parca=1 bolge=yok 2188B 257sn 
-  DF_ATIK_IMALAT_SANAYI_YONETIM_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
-  DF_ATIK_MADEN_ISLETMELERI_V1: tamam seri=14 satir=42 mod=csv parca=1 bolge=yok 1156B 257sn 
-  DF_ATIK_ORGANIZE_SANAYI_BOLGELERI_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 495sn süre doldu
-  DF_AY_TUR_RESM_ILAN_ADET: tamam seri=65 satir=364 mod=csv parca=1 bolge=yok 3076B 249sn 
-  DF_ATIK_TERMIK_SANTRALLER_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 500sn süre doldu
-  DF_BANKA_ISTIHDAM_GOSTERGE: tamam seri=132 satir=1188 mod=csv parca=1 bolge=yok 6905B 251sn 
-  DF_AY_YAYM_ILAN_ADET: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 499sn süre doldu
-  DF_BD_DOGUM_TEKNO_DUZEY_N2_1_C: tamam seri=8 satir=120 mod=csv parca=1 bolge=yok 910B 254sn 
-  DF_BD_HAYATTA_KALMA_N2_1_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 494sn süre doldu
-  DF_BD_HIZLI_BUYUYEN_N2_1_C: tamam seri=2 satir=22 mod=csv parca=1 bolge=yok 551B 254sn 
-  DF_BD_HUKUKI_DOGUM_OLUM_N2_1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
-  DF_BD_HUKUK_DURUM_ALL_N2_1_C: tamam seri=39 satir=663 mod=csv parca=1 bolge=yok 3272B 255sn 
-  DF_BD_KURULUS_YIL_N2_1_C: tamam seri=40 satir=575 mod=csv parca=1 bolge=yok 1915B 253sn 
-Özet: {'tamam': 45, 'veri alınamadı': 26} | arşiv boyutu: 2.0 MB | kalan: 532
+577 akış, 532 iş bekliyor, 3 işçi, zaman aşımı 180 sn
+  DF_BD_SEKTOREL_ALL_N2_1_C: tamam seri=117 satir=1989 mod=csv parca=1 bolge=yok 7770B 252sn 
+  DF_BD_SEKTOREL_HIZLI_BUYUYEN_N2_1_C: tamam seri=76 satir=836 mod=csv parca=1 bolge=yok 3002B 252sn 
+  DF_BD_SEKTOREL_DOGUM_OLUM_N2_1_C: tamam seri=232 satir=3480 mod=csv parca=1 bolge=yok 9354B 254sn 
+  DF_BESERI_KALKINMA_ENDEKS: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 494sn süre doldu
+  DF_BED_NUFUS_DAGILIM: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 495sn süre doldu
+  DF_BILANCO_BANKA_ISTIHDAM_GOSTERGE: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 493sn süre doldu
+  DF_BILANCO_FINANS_ISTIHDAM_GOSTERGE: tamam seri=319 satir=407 mod=csv parca=1 bolge=yok 4094B 257sn 
+  DF_BILANCO_FAKTORING_ISTIHDAM_GOSTERGE: tamam seri=1144 satir=1496 mod=csv parca=1 bolge=yok 12125B 260sn 
+  DF_BILANCO_FINANS_BANKA_ISTIHDAM_GOSTERGE: tamam seri=253 satir=341 mod=csv parca=1 bolge=yok 3744B 265sn 
+  DF_BILANCO_HESAPLAR_NACEREV2: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
+  DF_BILANCO_KREDI_ISTIHDAM_GOSTERGE: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 495sn süre doldu
+  DF_BILANCO_HESAPLAR_NACEREV21: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 502sn süre doldu
+  DF_BILANCO_MENKUL_ISTIHDAM_GOSTERGE: tamam seri=814 satir=1078 mod=csv parca=1 bolge=yok 8888B 254sn 
+  DF_BILISIM_TEKNOLOJILERI_KULLANIM_T7: tamam seri=72 satir=72 mod=csv parca=1 bolge=yok 1815B 252sn 
+  DF_BILISIM_UZMAN: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
+  DF_BIYOTEKNLOJI_TEKNIK_FAALIYET: tamam seri=27 satir=156 mod=csv parca=1 bolge=yok 1158B 249sn 
+  DF_BILISIM_UZMAN_ALIM: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
+  DF_BIYOTEKNOLOJI_AR_GE_HARCAMALARI_V2: tamam seri=5 satir=30 mod=csv parca=1 bolge=yok 724B 251sn 
+  DF_BIYOTEKNOLOJI_EGITIM_DURUMU: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 492sn süre doldu
+  DF_BIYOTEKNOLOJI_FAALIYET_ENGEL: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 495sn süre doldu
+  DF_BIYOTEKNOLOJI_IST_URUN_STRATEJI: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 492sn süre doldu
+  DF_BIYOTEKNOLOJI_TEKNIK_ARASTIRAN_KULLANAN: tamam seri=9 satir=52 mod=csv parca=1 bolge=yok 799B 252sn 
+  DF_BIYOTEK_FAALIYET: tamam seri=5 satir=30 mod=csv parca=1 bolge=yok 608B 251sn 
+  DF_BIYOTEKNOLOJI_TICARI_ENGEL: tamam seri=11 satir=52 mod=csv parca=1 bolge=yok 950B 253sn 
+  DF_BIYOTEK_PATENT: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 493sn süre doldu
+Özet: {'tamam': 58, 'veri alınamadı': 38} | arşiv boyutu: 2.0 MB | kalan: 519
