@@ -1,0 +1,30 @@
+2026-12-23 07:42:10 UTC
+token: 200 1.2 sn
+--- tek istek, sırayla ---
+[yapı TUFE] HTTP 200 ilk_bayt=1.6sn toplam=1.6sn bayt=1954 tip=application/vnd.sdmx.structure+xml; version=2.1; charset=utf-8 sunucu=None retry=None ratelimit=[]
+[yapı TUFE desc] HTTP 200 ilk_bayt=1.6sn toplam=10.3sn bayt=2815606 tip=application/vnd.sdmx.structure+xml; version=2.1; charset=utf-8 sunucu=None retry=None ratelimit=[]
+[TUFE csv] HTTP 200 ilk_bayt=1.9sn toplam=2.4sn bayt=122989 tip=application/vnd.sdmx.data+csv; charset=utf-8; version=2.0 sunucu=None retry=None ratelimit=[]
+[TUFE json] HATA ReadTimeout 120.8sn
+[TUFE varsayılan (SDMX-ML)] HTTP 200 ilk_bayt=1.0sn toplam=1.8sn bayt=153195 tip=application/vnd.sdmx.genericdata+xml; version=2.1; charset=utf-8 sunucu=None retry=None ratelimit=[]
+[TUFE csv sadece 2025] HTTP 200 ilk_bayt=2.0sn toplam=2.0sn bayt=7144 tip=application/vnd.sdmx.data+csv; charset=utf-8; version=2.0 sunucu=None retry=None ratelimit=[]
+[T30 csv] HTTP 200 ilk_bayt=2.1sn toplam=3.2sn bayt=265662 tip=application/vnd.sdmx.data+csv; version=2.0; charset=utf-8 sunucu=None retry=None ratelimit=[]
+[T30 json] HATA ReadTimeout 122.0sn
+[T16 csv] HTTP 200 ilk_bayt=3.2sn toplam=35.1sn bayt=11462243 tip=application/vnd.sdmx.data+csv; version=2.0; charset=utf-8 sunucu=None retry=None ratelimit=[]
+[T16 json] HTTP 401 ilk_bayt=1.5sn toplam=1.5sn bayt=48 tip=application/json sunucu=None retry=None ratelimit=[]
+   gövde: {   "status": 401,   "message": "Unauthorized" }
+--- 3 eşzamanlı ---
+[eşz2 T30 csv] HTTP 401 ilk_bayt=1.0sn toplam=1.0sn bayt=48 tip=application/json sunucu=None retry=None ratelimit=[]
+   gövde: {   "status": 401,   "message": "Unauthorized" }
+[eşz1 T30 csv] HTTP 401 ilk_bayt=1.0sn toplam=1.0sn bayt=48 tip=application/json sunucu=None retry=None ratelimit=[]
+   gövde: {   "status": 401,   "message": "Unauthorized" }
+[eşz0 T30 csv] HATA ReadTimeout 120.9sn
+--- 6 eşzamanlı ---
+[eşz4 TUFE csv] HTTP 401 ilk_bayt=1.1sn toplam=1.1sn bayt=48 tip=application/json sunucu=None retry=None ratelimit=[]
+   gövde: {   "status": 401,   "message": "Unauthorized" }
+[eşz5 TUFE csv] HTTP 401 ilk_bayt=1.1sn toplam=1.1sn bayt=48 tip=application/json sunucu=None retry=None ratelimit=[]
+   gövde: {   "status": 401,   "message": "Unauthorized" }
+[eşz0 TUFE csv] HTTP 401 ilk_bayt=1.1sn toplam=1.1sn bayt=48 tip=application/json sunucu=None retry=None ratelimit=[]
+   gövde: {   "status": 401,   "message": "Unauthorized" }
+[eşz2 TUFE csv] HATA ReadTimeout 121.0sn
+[eşz3 TUFE csv] HATA ReadTimeout 122.0sn
+[eşz1 TUFE csv] HATA ReadTimeout 122.1sn
