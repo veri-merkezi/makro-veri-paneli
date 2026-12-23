@@ -15,18 +15,19 @@ EK = r"\.(pdf|xlsx?|docx?)(\?|$)|download"
 # (ad, sayfa, izlenecek bağlantıda aranacak söz, en çok bağlantı)
 SAYFALAR = [
     ("tuik_dis_ticaret", T + "press/58241", r"$^", 0),
-    ("tuik_yoksulluk", T + "search?q=yoksulluk", r"yoksulluk.*2025|2025.*yoksulluk", 1),
-    ("tuik_gelir", T + "search?q=gelir%20da%C4%9F%C4%B1l%C4%B1m%C4%B1", r"gelir da[ğg][ıi]l[ıi]m[ıi].*2025", 1),
     ("tuik_saglik", T + "search?q=sa%C4%9Fl%C4%B1k%20harcamalar%C4%B1", r"sa[ğg]l[ıi]k harcama.*2025", 1),
-    ("hmb_ana", "https://www.hmb.gov.tr/", r"bor[cç] stok|kamu finansman[ıi] istat|bor[cç] y[öo]netimi rapor", 5),
-    ("hmb_istatistik", "https://www.hmb.gov.tr/kamu-finansmani-istatistikleri", r"bor[cç] stok|merkezi y[öo]netim bor[cç]", 5),
-    ("hmb_duyuru", "https://www.hmb.gov.tr/duyurular", r"bor[cç] stok", 3),
-    ("kmyd", "https://kmyd.hmb.gov.tr/", r"kas[ıi]m.*b[üu]t[cç]e ger[cç]ekle", 2),
-    ("muhasebat", "https://muhasebat.hmb.gov.tr/", r"kas[ıi]m ay[ıi] merkezi y[öo]netim|merkezi y[öo]netim b[üu]t[cç]e istat|fonksiyonel", 5),
-    ("gib", "https://www.gib.gov.tr/", r"istatistik|m[üu]kellef say", 3),
-    ("tcmb_faiz", "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Merkez+Bankasi+Faiz+Oranlari/1+Hafta+Repo", r"$^", 0),
-    ("aile", "https://www.aile.gov.tr/eyhgm/istatistikler/", r"engelli.*(istatistik|b[üu]lten)|(istatistik|b[üu]lten).*engelli", 3),
-    ("narkotik", "https://www.narkotik.pol.tr/", r"uyu[şs]turucu raporu|rapor.*202[56]", 3),
+    ("ticaret", "https://ticaret.gov.tr/istatistikler/bakanlik-istatistikleri/dis-ticaret-istatistikleri", r"2026.*(kas[ıi]m|ekim)|(kas[ıi]m|ekim).*2026|[üu]lke", 6),
+    ("ticaret_kasim", "https://ticaret.gov.tr/istatistikler/bakanlik-istatistikleri/dis-ticaret-istatistikleri/kasim-ayi-dis-ticaret-istatistikleri", r"2026|[üu]lke", 6),
+    ("muhasebat_butce", "https://muhasebat.hmb.gov.tr/merkezi-yonetim-butce-istatistikleri", r"fonksiyonel|gelir|gider", 12),
+    ("aile_bulten", "https://www.aile.gov.tr/sgbd/istatistik-sayfalari/aylik-istatistik-bulteni/", r"b[üu]lten.*(2026|2025|xlsx|pdf)", 3),
+    ("aile_engelli", "https://www.aile.gov.tr/eyhgm/istatistikler/", r"b[üu]lten|t[üu]rkiye geneli", 3),
+    ("gib", "https://www.gib.gov.tr/yardim-ve-kaynaklar", r"istatistik|m[üu]kellef", 4),
+]
+# Adresi önceki aramada bulunan belgeler
+BELGELER = [
+    ("hmb_ab_borc", "https://ms.hmb.gov.tr/uploads/2026/09/Avrupa_Birligi_Tanimli_Genel_Yonetim_Borc_Stoku-0349c2fdc2bbdac0.xls"),
+    ("hmb_butce_kasim", "https://ms.hmb.gov.tr/uploads/sites/23/2026/12/Kasim-2026-Aylik-Butce-Gerceklesme-Raporu-6547637f5742552d.pdf"),
+    ("narkotik_rapor", "https://www.narkotik.pol.tr/kurumlar/narkotik.pol.tr/Duyurular/Turkiye_Uyusturucu_Raporu_2026_.pdf"),
 ]
 
 
@@ -36,13 +37,13 @@ def yaz(s):
 
 
 def kaydet(ad, icerik):
-    (KLASOR / f"{ad}.txt").write_text(icerik[:900_000], encoding="utf-8")
+    (KLASOR / f"{ad}.txt").write_text(icerik[:1_500_000], encoding="utf-8")
 
 
 def belge(v):
     if v[:4] == b"%PDF":
         from pypdf import PdfReader
-        return "\n".join(f"--- s{i}\n{s.extract_text()}" for i, s in enumerate(PdfReader(io.BytesIO(v)).pages[:140], 1))
+        return "\n".join(f"--- s{i}\n{s.extract_text()}" for i, s in enumerate(PdfReader(io.BytesIO(v)).pages[:260], 1))
     if v[:2] == b"PK" or v[:4] == b"\xd0\xcf\x11\xe0":
         import pandas as pd
         return "\n".join(f"--- {a}\n{t.to_csv(index=False, header=False, sep='|')}"
@@ -62,7 +63,7 @@ def ac(s, url):
 
 
 def ek_al(baglam, ad, b, m):
-    r = baglam.request.get(b, timeout=60_000)
+    r = baglam.request.get(b, timeout=150_000)
     if not r.ok:
         raise ValueError(f"HTTP {r.status}")
     v = r.body()
@@ -127,13 +128,19 @@ def sgk(s):
 
 def main():
     KLASOR.mkdir(parents=True, exist_ok=True)
-    for eski in KLASOR.glob("*.txt"):
-        eski.unlink()
     with sync_playwright() as p:
         t = p.chromium.launch()
         baglam = t.new_context(locale="tr-TR", accept_downloads=True)
         s = baglam.new_page()
-        sgk(s)
+        # açılmayan API çağrılarının nedeni görülsün
+        s.on("response", lambda c: yaz(f"      api {c.status} {c.url[:160]}") if "/api/" in c.url and c.status >= 400 else None)
+        for ad, url in BELGELER:
+            for deneme in (1, 2):
+                try:
+                    ek_al(baglam, ad, url, "")
+                    break
+                except Exception as ex:
+                    yaz(f"[HATA] {ad} ({deneme}): {type(ex).__name__} {str(ex)[:120]}")
         for ad, url, aranan, en_cok in SAYFALAR:
             if time.time() > BITIS:
                 yaz(f"[SÜRE] {ad} atlandı")
