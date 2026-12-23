@@ -1,20 +1,19 @@
 577 akış, 571 iş bekliyor, 3 işçi, zaman aşımı 180 sn
-  DF_ADNKS_T02: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 498sn süre doldu
-  DF_ADNKS_T01: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 499sn süre doldu
-  DF_ADNKS_T03: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 499sn süre doldu
-  DF_ADNKS_T06: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 492sn ReadTimeout
-  DF_ADNKS_T07: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 492sn ReadTimeout
-  DF_ADNKS_T08: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 496sn ReadTimeout
-  DF_ADNKS_T12: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 492sn ReadTimeout
-  DF_ADNKS_T13: yapı alınamadı seri= satir= mod= parca= bolge= B sn süre doldu
-  DF_ADNKS_T09: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 500sn süre doldu
-  DF_ADNKS_T15: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 493sn ReadTimeout
-  DF_ADNKS_T16: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 488sn ReadTimeout
-  DF_ADNKS_T14: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 500sn süre doldu
-  DF_ADNKS_T19: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 488sn ReadTimeout
-  DF_ADNKS_T18: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 493sn ReadTimeout
-  DF_ADNKS_T17: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 502sn süre doldu
-  DF_ADNKS_T21: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 494sn ReadTimeout
-  DF_ADNKS_T22: veri alınamadı seri=0 satir=0 mod=json parca=0 bolge= B 488sn ReadTimeout
-  DF_ADNKS_T20: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 504sn süre doldu
-Özet: {'veri alınamadı': 21, 'tamam': 6, 'yapı alınamadı': 1} | arşiv boyutu: 0.3 MB | kalan: 571
+  DF_ADNKS_T02: tamam seri=543 satir=6087 mod=csv parca=1 bolge=ulke_ya_da_diger 19529B 256sn 
+  DF_ADNKS_T03: tamam seri=252 satir=3024 mod=csv parca=1 bolge=il 14776B 256sn 
+  DF_ADNKS_T01: tamam seri=1835 satir=13857 mod=csv parca=1 bolge=ulke_ya_da_diger 45580B 261sn 
+  DF_ADNKS_T06: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 499sn süre doldu
+  DF_ADNKS_T08: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
+  DF_ADNKS_T07: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 505sn süre doldu
+  DF_ADNKS_T12: tamam seri=246 satir=4661 mod=csv parca=1 bolge=il 14192B 68sn 
+  DF_ADNKS_T13: tamam seri=438 satir=1287 mod=csv parca=1 bolge=ulke_ya_da_diger 7489B 66sn 
+  DF_ADNKS_T09: tamam seri=6724 satir=121029 mod=csv parca=1 bolge=il 293749B 111sn 
+  DF_ADNKS_T16: tamam seri=4920 satir=93480 mod=csv parca=1 bolge=il 296885B 46sn 
+  DF_ADNKS_T17: tamam seri=7 satir=132 mod=csv parca=1 bolge=yok 1315B 10sn 
+  DF_ADNKS_T14: tamam seri=738 satir=12852 mod=csv parca=1 bolge=il 52528B 258sn 
+  DF_ADNKS_T18: tamam seri=6 satir=114 mod=csv parca=1 bolge=yok 928B 254sn 
+  DF_ADNKS_T20: tamam seri=82 satir=1558 mod=csv parca=1 bolge=il 15862B 10sn 
+  DF_ADNKS_T15: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
+  DF_ADNKS_T19: yapı alınamadı seri= satir= mod= parca= bolge= B sn toplam süre aşıldı
+  DF_ADNKS_T23: tamam seri=246 satir=4674 mod=csv parca=1 bolge=il 41595B 17sn 
+  DF_ADNKS_T22: tamam seri=2615 satir=5230 mod=csv parca=1 bolge=il 38175B 83sn 
