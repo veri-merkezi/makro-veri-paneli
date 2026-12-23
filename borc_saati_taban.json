@@ -12,7 +12,7 @@
   "t": "Resmi",
   "k": "Hazine ve Maliye Bakanlığı",
   "l": "https://www.hmb.gov.tr/duyuru/30-kasim-2026-tarihi-itibariyla-merkezi-yonetim-borc-stoku",
-  "x": "Hazine duyurusu 16.651 milyar TL. Bir yıl önce 13.338,7 milyar TL.",
+  "x": "",
   "c": 0.2483300471560197,
   "cb": "y",
   "q": ""
@@ -78,7 +78,7 @@
   "t": "Resmi",
   "k": "EVDS TP.KB.GID001, GEL001",
   "l": "https://evds3.tcmb.gov.tr/",
-  "x": "Aylık seyir çok oynak, Kasım fazla verdi.",
+  "x": "",
   "q": ""
  },
  {
@@ -92,7 +92,7 @@
   "a": 0,
   "d": "",
   "t": "Hesaplandı",
-  "k": "IMF ve OVP verisinden hesaplandı",
+  "k": "IMF, Orta Vadeli Program",
   "l": "https://www.sbb.gov.tr/wp-content/uploads/2026/09/Orta-Vadeli-Program-2027-2029.pdf",
   "x": "OVP 2029 GSYH, IMF büyüme ve enflasyonuyla 2030'a taşındı, IMF borç oranı (%25,1) uygulandı.",
   "q": ""
@@ -108,9 +108,9 @@
   "a": 0,
   "d": "",
   "t": "Hesaplandı",
-  "k": "IMF ve OVP verisinden hesaplandı",
+  "k": "IMF, Orta Vadeli Program",
   "l": "https://www.sbb.gov.tr/wp-content/uploads/2026/09/Orta-Vadeli-Program-2027-2029.pdf",
-  "x": "Aynı GSYH, IMF açık oranı (%2,9).",
+  "x": "2030 GSYH projeksiyonuna IMF açık oranı (%2,9) uygulandı.",
   "q": ""
  },
  {
@@ -274,7 +274,7 @@
   "t": "Resmi",
   "k": "Hazine ve Maliye Bakanlığı",
   "l": "https://ms.hmb.gov.tr/uploads/2026/09/Avrupa_Birligi_Tanimli_Genel_Yonetim_Borc_Stoku-0349c2fdc2bbdac0.xls",
-  "x": "AB tanımlı.",
+  "x": "AB tanımlı genel yönetim borç stokuna göre.",
   "q": "",
   "c": -1.7819000000000003,
   "cb": "p"
@@ -292,7 +292,7 @@
   "t": "Resmi",
   "k": "TÜİK, Dönemsel GSYH bültenleri",
   "l": "https://veriportali.tuik.gov.tr/tr/press/58214",
-  "x": "Üç çeyreğin cari fiyatlarla toplamı. Sonradan açıklanan revizyonlar yansımayabilir.",
+  "x": "Üç çeyreğin cari fiyatlarla toplamı.",
   "q": ""
  },
  {
@@ -404,7 +404,7 @@
   "t": "Hesaplandı",
   "k": "BDDK + BKM",
   "l": "https://bkm.com.tr/tr/kart-sayilari/",
-  "x": "Kasım 2026 sonunda 157.410.340 kredi kartı. Bir kişide birden çok kart olabilir.",
+  "x": "Kasım 2026 sonunda 157.410.340 kredi kartı.",
   "q": ""
  },
  {
@@ -452,7 +452,7 @@
   "t": "Hesaplandı",
   "k": "BDDK aylık + TÜİK",
   "l": "https://www.bddk.org.tr/BultenAylik/",
-  "x": "Gerçek kişilerin TL, döviz ve kıymetli maden hesapları. Hane başı tasarruf yerine.",
+  "x": "Gerçek kişilerin TL, döviz ve kıymetli maden hesapları.",
   "q": ""
  },
  {
@@ -550,7 +550,7 @@
   "t": "Resmi",
   "k": "Ticaret Bakanlığı",
   "l": "https://ticaret.gov.tr/istatistikler",
-  "x": "Kasım öncü veri.",
+  "x": "Kasım verisi öncü istatistiktir.",
   "q": ""
  },
  {
@@ -697,10 +697,10 @@
   "s": 0,
   "a": 0,
   "d": "",
-  "t": "Resmi",
+  "t": "Sendika hesabı",
   "k": "DİSK-AR, TÜİK verisinden",
   "l": "https://bianet.org/haber/calisabilir-67-1-milyon-kisinin-sadece-23-2-milyonu-kayitli-ve-tam-zamanli-calisiyor-325547",
-  "x": "TÜİK'in kendi tam zamanlı serisi değil.",
+  "x": "",
   "q": "a"
  },
  {
@@ -846,7 +846,7 @@
   "t": "Resmi",
   "k": "TÜİK",
   "l": "https://veriportali.tuik.gov.tr/tr/press/53994",
-  "x": "2024 gelirleri. 2026 sonuçları Aralık sonunda bekleniyor.",
+  "x": "2024 gelirlerine göre.",
   "q": ""
  },
  {
@@ -957,7 +957,7 @@
   "a": 0,
   "d": "",
   "t": "Sendika hesabı",
-  "x": "TÜRK-İŞ'in bekâr çalışan için yaşama maliyeti.",
+  "x": "Bir kişilik yaşama maliyeti.",
   "n": "Bekâr çalışanın aylık gideri",
   "v": 50999,
   "g": "Fiyatlar ve faizler",

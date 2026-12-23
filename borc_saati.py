@@ -155,7 +155,7 @@ EK = [
     ("Yıllık büyüme", GELIR, "%", TUIK, "evds-9", sabit, .01, "GSYH, bir önceki yılın aynı çeyreğine göre."),
     ("Kişi başı gelir", GELIR, "$", TUIK, "evds-10", sabit, 1, ""),
     ("Özel sektör kredisi / GSYH", GELIR, "%", "BIS", "dk-ozel-sektor-kredi-gsyh-orani", sabit, .01, ""),
-    ("Bekleyen icra dosyası", ADALET, "dosya", UYAP, _IC + "derdest-ay-sonu-20", stok, 1, "İcra dairelerindeki derdest icra ve iflas dosyaları. Bir kişinin birden çok dosyası olabilir."),
+    ("Bekleyen icra dosyası", ADALET, "dosya", UYAP, _IC + "derdest-ay-sonu-20", stok, 1, "İcra dairelerindeki derdest icra ve iflas dosyaları."),
     ("Yeni icra dosyası (yıl içi)", ADALET, "dosya", UYAP, _IC + "yil-icinde-gelen-birikimli-21-aylik", yil_ici, 1, ""),
     ("Yeni hukuk davası (yıl içi)", ADALET, "dosya", UYAP, "uyap-hukuk-mahkemeleri-yil-icinde-gelen-birikimli-4-aylik", yil_ici, 1, "Hukuk mahkemelerine yıl içinde gelen dosyalar."),
     ("Yeni ceza davası (yıl içi)", ADALET, "dosya", UYAP, "uyap-ceza-mahkemeleri-yil-icinde-gelen-birikimli-1-aylik", yil_ici, 1, "Ceza mahkemelerine yıl içinde gelen dosyalar."),
