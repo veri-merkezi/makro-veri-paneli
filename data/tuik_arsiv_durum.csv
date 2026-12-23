@@ -502,6 +502,11 @@ DF_TUFE_SDMX_TT05,Mevsim etkisinden arındırılmış TÜFE göstergeleri,tamam,
 DF_TUFE_SDMX_TT06,Özel Kapsamlı TÜFE Göstergeleri,tamam,REF_AREA FREQ SINIFLAMA_DUZEYI DEGISIM OZEL_KAPSAM_TUFE BASE_PER YAYIM_DONEMI COICOP_1999 COICOP_2018 INDICATOR,yok,,M,csv,135,35505,2005-01,2026-11,90264,1,260,1,
 DF_TUFE_SDMX_TT07,Tüketici fiyat endeksi seçilmiş maddelere ait ortalama fiyatlar,tamam,REF_AREA FREQ SINIFLAMA_DUZEYI DEGISIM OZEL_KAPSAM_TUFE BASE_PER YAYIM_DONEMI COICOP_1999 COICOP_2018 INDICATOR,yok,,M,csv,6,1578,2005-01,2026-11,5406,1,252,1,
 DF_TUFE_SDMX_TT08,Ana grup ağırlıkları,tamam,REF_AREA FREQ SINIFLAMA_DUZEYI DEGISIM OZEL_KAPSAM_TUFE BASE_PER YAYIM_DONEMI COICOP_1999 COICOP_2018 INDICATOR,yok,,A,csv,14,154,2016,2026,1643,1,254,1,
+DF_TUFE_SDMX_TT09,Harcama gruplarına göre endeks sonuçları,veri alınamadı,REF_AREA FREQ SINIFLAMA_DUZEYI DEGISIM OZEL_KAPSAM_TUFE BASE_PER YAYIM_DONEMI COICOP_1999 COICOP_2018 INDICATOR,,,,csv,0,0,,,,0,494,1,süre doldu
 DF_TUFE_SDMX_TT10,Tüketici fiyat endeksi ve değişim oranları,tamam,REF_AREA FREQ SINIFLAMA_DUZEYI DEGISIM OZEL_KAPSAM_TUFE BASE_PER YAYIM_DONEMI COICOP_1999 COICOP_2018 INDICATOR,yok,,M,csv,5,1315,2005-01,2026-11,4760,1,7,1,
 DF_TUKETICI_EGILIM_SDMX,Tüketici eğilimine ilişkin endeksler ve aylık değişim oranları,tamam,INDICATOR REF_AREA FREQ SEASONAL_ADJUST FAALIYET_KISITLAMA FAALIYET_ARTIRMA FAALIYET_GRUP ENDEKS_DEGISIM EKONOMIK_GUVEN_GRUP YAYIM_DONEMI,yok,,M,csv,62,11196,2004-01,2026-12,77942,1,255,1,
 DF_TURKIYE_OECD_KARSILASTIRMALI_SGP_GOSTERGE_V3,"OECD Ülkelerine Yönelik Karşılaştırmalar Çerçevesinde, Türkiye'de Satınalma Gücü Paritesi Göstergeleri",yapı alınamadı,,,,,,,,,,,,,1,HTTP 404
+DF_TU_T1,İç turizm tüketimi,yapı alınamadı,,,,,,,,,,,,,1,HTTP 404
+DF_TU_T2,Toplam yurt içi arz ve iç turizm tüketimi,yapı alınamadı,,,,,,,,,,,,,1,HTTP 404
+DF_TU_T3,Turizm sektörlerinde doğrudan turizm istihdamı,yapı alınamadı,,,,,,,,,,,,,1,HTTP 404
+DF_TU_T4,Gayrisafi katma değer ve doğrudan turizmin katma değeri,yapı alınamadı,,,,,,,,,,,,,1,HTTP 404
