@@ -1,0 +1,31 @@
+name: TÜİK erişim tanısı
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  tani:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tanı
+        env:
+          TUIK_SDMX_API_KEY: ${{ secrets.TUIK_SDMX_API_KEY }}
+        run: python -u tuik_tani.py
+      - name: Kaydet
+        if: always()
+        run: |
+          git config user.name "veri-botu"
+          git config user.email "veri-botu@users.noreply.github.com"
+          git add data/tuik_tani.txt
+          git diff --cached --quiet || git commit -m "TÜİK erişim tanısı"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && break || sleep 5; done
