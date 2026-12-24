@@ -271,7 +271,7 @@ def turet(kayit, V):
     ortak = dict(g="Vatandaşın borcu ve para", b=0, s=0, a=0, d="", q="")
     kayit["Net asgari ücret"] = dict(
         ortak, n="Net asgari ücret", v=ASGARI[yil], u="TL", o=2, p=str(yil), t="Resmi", k="Çalışma ve Sosyal Güvenlik Bakanlığı",
-        l="https://www.csgb.gov.tr/", x="Bekâr işçinin eline geçen aylık tutar.")
+        l="https://www.csgb.gov.tr/", x="Kesintilerden sonra ele geçen aylık tutar.")
     if yil + 1 in ASGARI:  # açıklanmış yeni ücret, yılbaşında sayfada kendiliğinden geçerli olur
         kayit["Net asgari ücret"]["y"] = [f"{yil + 1}-01-01T00:00:00+03:00", ASGARI[yil + 1], str(yil + 1)]
     kayit["Yoksulluk sınırı kaç asgari ücret?"] = dict(
