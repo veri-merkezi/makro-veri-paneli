@@ -244,6 +244,51 @@ def evds_ekle(yaz):
             print(f"  UYARI {ad}: {type(ex).__name__}: {str(ex)[:140]}")
 
 
+# Elle güncellenen girdiler (otomasyonda EVDS'den alınacak)
+AYLAR = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
+KUR = (51.3992, "2026-12-23")  # TCMB döviz alış, 1 ABD doları
+ASGARI = {2026: 28075.50, 2027: 36521.10}  # net, TL
+KIRA = {"2021-11": 11.57, "2026-11": 162.72}  # gerçek kira endeksi, 2025=100 (Eurostat HICP CP041, veri TÜİK)
+
+
+def turet(kayit, V):
+    """Ana sayaç (TL cinsinden dış borç), asgari ücretin alım gücü ve 5 yıllık fiyat artışları."""
+    tr = lambda x, n: f"{x:,.{n}f}".replace(",", " ").replace(".", ",").replace(" ", ".")
+    d = kayit["Brüt dış borç stoku"]
+    y, a, g = KUR[1].split("-")
+    kayit["Brüt dış borç stoku (TL)"] = dict(
+        d, n="Brüt dış borç stoku (TL)", g="Ana sayaç", u="TL", v=d["v"] * KUR[0], s=d["s"] * KUR[0], t="Hesaplandı",
+        k="TCMB EVDS (TP.BRUTDBORCLU.G1), TCMB döviz alış kuru",
+        x=f"{tr(d['v'] / 1e9, 1)} milyar $, TCMB'nin {g}.{a}.{y} tarihli döviz alış kuruyla ({tr(KUR[0], 4)}) TL'ye çevrildi. "
+          "Hız yalnızca dolar borcundaki artıştır, kur sabit tutulur. Kamu, Merkez Bankası ve özel sektör borcunun toplamıdır.")
+    for k in ("c", "cb"):
+        kayit["Brüt dış borç stoku (TL)"].pop(k, None)
+    son, birikim = V["evds-3"][-1]
+    net = ASGARI[int(son[:4])]
+    eski, yeni = "Asgari ücret artışı, 2005'ten bu yana (kat)", "Asgari ücretin bugünkü alım gücü"
+    r = kayit.pop(eski, None) or kayit[yeni]
+    r.update(n=yeni, v=net / (1 + birikim / 100), u="TL", p=son, b=0, s=0, a=0, d="", t="Hesaplandı", q="",
+             c=1 / (1 + birikim / 100) - 1, cb="b", k="TÜİK (EVDS), Çalışma ve Sosyal Güvenlik Bakanlığı",
+             x=f"{son[:4]} net asgari ücreti {tr(net, 2)} TL. Yılbaşından bu yana %{tr(birikim, 1)} enflasyon düşülünce kalan değer.")
+    kayit[yeni] = r
+    ilk = f"{int(son[:4]) - 5}{son[4:]}"
+
+    def zincir(sid):
+        m, x = dict(V[sid]), 100
+        for yil in range(int(son[:4]) - 4, int(son[:4]) + 1):
+            x *= 1 + m[f"{yil}{son[4:]}"] / 100
+        return x
+
+    evds = ("TÜİK (EVDS)", "https://evds3.tcmb.gov.tr/")
+    for ad, v, (k, l), notu in (
+            ("Kira", KIRA[son] / KIRA[ilk] * 100, ("TÜİK verisi, Eurostat (HICP, CP041)", "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"), "Kiracıların ödediği gerçek kira endeksi."),
+            ("Gıda", zincir("evds-4"), evds, "Gıda ve alkolsüz içecekler endeksi. Yıllık değişimler zincirlendi."),
+            ("Tüm fiyatlar", zincir("evds-1"), evds, "TÜFE genel endeksi. Yıllık değişimler zincirlendi.")):
+        n = "5 yıl önce 100 TL: " + ad
+        kayit[n] = dict(n=n, g="Fiyat endeksi", v=v, u="TL", p=son, b=0, s=0, a=0, d="", t="Hesaplandı", k=k, l=l, q="",
+                        x=f"{notu} {AYLAR[int(ilk[5:]) - 1]} {ilk[:4]} = 100.")
+
+
 def main():
     taban = json.loads(TABAN.read_text(encoding="utf-8"))
     kayit = {r["n"]: r for r in taban}
@@ -302,6 +347,7 @@ def main():
         yil = date.today().year
         kayit["M2'ye eklenen TL (yıl içi)"].update(v=0, s=kayit["M2 para arzı"]["s"], b=zaman(date(yil, 1, 1)), p=str(yil),
                                                 k=kayit["M2 para arzı"]["k"], t="Hesaplandı", x="")
+    turet(kayit, V)
     OUT.write_text(json.dumps(dict(guncelleme=date.today().isoformat(), seriler=list(kayit.values())),
                               ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"Borç saati: {len(kayit)} gösterge, {len(guncel)} tanesi otomatik güncellendi -> {OUT}")
