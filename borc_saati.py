@@ -252,7 +252,7 @@ KIRA = {"2021-11": 11.57, "2026-11": 162.72}  # gerçek kira endeksi, 2025=100 (
 
 
 def turet(kayit, V):
-    """Ana sayaç (TL cinsinden dış borç), asgari ücretin yettiği gün ve 5 yıllık fiyat artışları."""
+    """Ana sayaç (TL cinsinden dış borç), asgari ücret ve 5 yıllık fiyat artışları."""
     tr = lambda x, n: f"{x:,.{n}f}".replace(",", " ").replace(".", ",").replace(" ", ".")
     d = kayit["Brüt dış borç stoku"]
     y, a, g = KUR[1].split("-")
@@ -264,15 +264,20 @@ def turet(kayit, V):
     for k in ("c", "cb"):
         kayit["Brüt dış borç stoku (TL)"].pop(k, None)
     son = V["evds-1"][-1][0]
-    aclik = kayit["Açlık sınırı"]
-    net = ASGARI[int(aclik["p"][:4])]
-    yeni = "Asgari ücret mutfağa kaç gün yetiyor?"
-    r = next((kayit.pop(e) for e in ("Asgari ücret artışı, 2005'ten bu yana (kat)", "Asgari ücretin bugünkü alım gücü", yeni) if e in kayit), {})
-    r.pop("c", None), r.pop("cb", None)
-    r.update(n=yeni, g="Vatandaşın borcu ve para", v=net / aclik["v"] * 30, u="gün", p=aclik["p"], b=0, s=0, a=0, d="", t="Hesaplandı", q="",
-             k="TÜRK-İŞ (açlık sınırı), Çalışma ve Sosyal Güvenlik Bakanlığı (asgari ücret)", l=aclik["l"],
-             x=f"Net asgari ücret {tr(net, 2)} TL, dört kişilik ailenin aylık gıda harcaması {tr(aclik['v'], 2)} TL. Ay 30 gün alındı. Kira ve faturalar dahil değildir.")
-    kayit[yeni] = r
+    for e in ("Asgari ücret artışı, 2005'ten bu yana (kat)", "Asgari ücretin bugünkü alım gücü", "Asgari ücret mutfağa kaç gün yetiyor?"):
+        kayit.pop(e, None)
+    yil, sinir = date.today().year, kayit["Yoksulluk sınırı"]
+    net = ASGARI[int(sinir["p"][:4])]
+    ortak = dict(g="Vatandaşın borcu ve para", b=0, s=0, a=0, d="", q="")
+    kayit["Net asgari ücret"] = dict(
+        ortak, n="Net asgari ücret", v=ASGARI[yil], u="TL", o=2, p=str(yil), t="Resmi", k="Çalışma ve Sosyal Güvenlik Bakanlığı",
+        l="https://www.csgb.gov.tr/", x="Bekâr işçinin eline geçen aylık tutar.")
+    if yil + 1 in ASGARI:  # açıklanmış yeni ücret, yılbaşında sayfada kendiliğinden geçerli olur
+        kayit["Net asgari ücret"]["y"] = [f"{yil + 1}-01-01T00:00:00+03:00", ASGARI[yil + 1], str(yil + 1)]
+    kayit["Yoksulluk sınırı kaç asgari ücret?"] = dict(
+        ortak, n="Yoksulluk sınırı kaç asgari ücret?", v=sinir["v"] / net, u="maaş", p=sinir["p"], t="Hesaplandı",
+        k="TÜRK-İŞ (yoksulluk sınırı), Çalışma ve Sosyal Güvenlik Bakanlığı (asgari ücret)", l=sinir["l"],
+        x=f"Dört kişilik ailenin yoksulluk sınırı {tr(sinir['v'], 2)} TL, net asgari ücret {tr(net, 2)} TL.")
     ilk = f"{int(son[:4]) - 5}{son[4:]}"
 
     def zincir(sid):
