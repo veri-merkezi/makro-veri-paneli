@@ -296,6 +296,124 @@ def turet(kayit, V):
                         x=f"{notu} {AYLAR[int(ilk[5:]) - 1]} {ilk[:4]} = 100.")
 
 
+# ---------------------------------------------------------------- kaynak bağlantıları: verinin bulunduğu sayfa
+# w: sayfada nereye bakılacağı. Bültenler her ay değişir; otomasyonda yeni dönemle birlikte yenilenmeli.
+_T = "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/"
+_OD = _T + "Odemeler+Dengesi+ve+Ilgili+Istatistikler/"
+_P = "https://veriportali.tuik.gov.tr/tr/press/"
+_BUTCE = "https://ms.hmb.gov.tr/uploads/sites/23/2026/12/Kasim-2026-Aylik-Butce-Gerceklesme-Raporu-6547637f5742552d.pdf"
+_DISBORC = "https://evds3.tcmb.gov.tr/raporSayfasi/NjljM2YxZTRkNzc4MmUzMjhkZTdmN2Y2"
+_REZERV = "https://evds3.tcmb.gov.tr/raporSayfasi/Njk3MjI0ODNmYTZlZDc0NGFhNzVjMjI3"
+_FAIZ = _T + "Faiz+Istatistikleri/Haftalik/Kredi+Faiz+Oranlari/"
+_M2 = _T + "Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/"
+_BIS = "https://data.bis.org/topics/TOTAL_CREDIT/BIS,WS_TC,2.0/Q.TR.P.A.M.770.A"
+_DT = "https://ticaret.gov.tr/haberler/2026-yili-kasim-ayi-dis-ticaret-verileri"
+_HF, _AY = "https://www.bddk.org.tr/BultenHaftalik/", "https://www.bddk.org.tr/BultenAylik/"
+_UY = "https://istatistikler.uyap.gov.tr/vatandas_giris/tr/{g}/rapor.html"
+BAGLANTI = {
+    "Bütçe giderleri (yıl içi)": (_BUTCE, "Ocak-Kasım tablosu, Bütçe Giderleri satırı"),
+    "Bütçe açığı (yıl içi)": (_BUTCE, "Ocak-Kasım tablosu, Bütçe Dengesi satırı"),
+    "Vergi gelirleri (yıl içi)": (_BUTCE, "Ocak-Kasım tablosu, Vergi Gelirleri satırı"),
+    "Kişi başı vergi geliri (yıl içi)": (_BUTCE, "Vergi Gelirleri satırı, nüfusa bölündü"),
+    "Bütçe faiz giderleri (yıl içi)": (_BUTCE, "Ocak-Kasım tablosu, Faiz Giderleri satırı"),
+    "Kişi başı bütçe faizi (yıl içi)": (_BUTCE, "Faiz Giderleri satırı, nüfusa bölündü"),
+    "Personel giderleri (yıl içi)": (_BUTCE, "Bütçe giderleri tablosu, Personel Giderleri satırı"),
+    "Cari transferler (yıl içi)": (_BUTCE, "Bütçe giderleri tablosu, Cari Transferler satırı"),
+    "Mal ve hizmet alımları (yıl içi)": (_BUTCE, "Bütçe giderleri tablosu, Mal ve Hizmet Alım Giderleri satırı"),
+    "Sermaye giderleri (yıl içi)": (_BUTCE, "Bütçe giderleri tablosu, Sermaye Giderleri satırı"),
+    "Brüt dış borç stoku": (_DISBORC, "Grafikte TP_BRUTDBORCLU_G1 serisi"),
+    "Brüt dış borç stoku (TL)": (_DISBORC, "Grafikte TP_BRUTDBORCLU_G1 serisi"),
+    "Kamunun dış borcu": (_DISBORC, "Grafikte TP_BRUTDBORCLU_G2 serisi"),
+    "Özel sektörün dış borcu": (_DISBORC, "Grafikte TP_BRUTDBORCLU_G14 serisi"),
+    "1 yıl içinde ödenecek dış borç": (_OD + "Kisa+Vadeli+Dis+Borc+Istatistiklerii/", "Veri (Tablolar), kalan vadeye göre kısa vadeli dış borç"),
+    "Cari açık (son 12 ay)": (_OD + "Odemeler+Dengesi+Istatistikleri/", "Veri (Tablolar), cari işlemler hesabı, son 12 ayın toplamı"),
+    "TCMB altın rezervi": (_REZERV, "Grafikte TP_AB_C1 serisi"),
+    "TCMB brüt rezervi": (_REZERV, "Grafikte altın ve dövizin toplamı"),
+    "M2 para arzı": (_M2, "Veri (Tablolar), para arzı tablosu, M2 satırı"),
+    "M2'ye eklenen TL (yıl içi)": (_M2, "Veri (Tablolar), para arzı tablosu, M2 satırı"),
+    "İhtiyaç kredisi faizi": (_FAIZ, "Veri bağlantısı, İhtiyaç Kredisi (TL)"),
+    "Konut kredisi faizi": (_FAIZ, "Veri bağlantısı, Konut Kredisi (TL)"),
+    "Taşıt kredisi faizi": (_FAIZ, "Veri bağlantısı, Taşıt Kredisi (TL)"),
+    "Ticari kredi faizi": (_FAIZ, "Veri bağlantısı, Ticari Krediler (TL)"),
+    "Yıllık enflasyon": (_P + "58299", "İlk tablo, bir önceki yılın aynı ayına göre"),
+    "Aylık enflasyon": (_P + "58299", "İlk tablo, bir önceki aya göre"),
+    "Yılbaşından bu yana enflasyon": (_P + "58299", "İlk tablo, bir önceki yılın Aralık ayına göre"),
+    "Yıllık gıda enflasyonu": (_P + "58299", "Gıda ve alkolsüz içecekler, yıllık değişim"),
+    "5 yıl önce 100 TL: Gıda": (_P + "58299", "Gıda ve alkolsüz içecekler. Eski yıllar için sayfanın altındaki önceki bültenler"),
+    "5 yıl önce 100 TL: Tüm fiyatlar": (_P + "58299", "Yıllık değişim. Eski yıllar için sayfanın altındaki önceki bültenler"),
+    "5 yıl önce 100 TL: Kira": ("https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table", "Ülke: Türkiye, kalem: CP041 (Actual rentals for housing)"),
+    "Kişi başı gelir": (_P + "58198", "Kişi başına GSYH, ABD doları"),
+    "Yıllık büyüme": (_P + "58214", "Bir önceki yılın aynı çeyreğine göre değişim"),
+    "Türkiye nüfusu": (_P + "53899", "Toplam nüfus, 31 Aralık 2025"),
+    "İmalat sanayi ücretli çalışan": (_P + "57957", "Sektör tablosu, C-İmalat satırı"),
+    "Bireysel kredi kartı borcu": (_HF, "Krediler tablosu, Bireysel Kredi Kartları satırı"),
+    "Tüketici kredileri + bireysel kartlar": (_HF, "Krediler tablosu, Tüketici Kredileri ve Bireysel Kredi Kartları satırı"),
+    "Kişi başı bireysel borç": (_HF, "Krediler tablosu, Tüketici Kredileri ve Bireysel Kredi Kartları satırı, nüfusa bölündü"),
+    "İhtiyaç kredisi borcu": (_HF, "Krediler tablosu, İhtiyaç satırı"),
+    "Konut kredisi borcu": (_HF, "Krediler tablosu, Konut satırı"),
+    "Kredili mevduat hesabı borcu": (_HF, "Krediler tablosu, Kredili Mevduat Hesapları-Tüketici Kredileri satırı"),
+    "Takipteki bireysel borç": (_HF, "Takipteki Alacaklar tablosu, Tüketici Kredileri ve Bireysel Kredi Kartları satırı"),
+    "Toplam banka kredileri": (_HF, "Krediler tablosu, Toplam Krediler satırı"),
+    "Toplam mevduat": (_HF, "Mevduat tablosu, Mevduat (Katılım Fonu) satırı"),
+    "KOBİ kredileri": (_HF, "Krediler tablosu, KOBİ Kredileri satırı"),
+    "Takipteki krediler": (_HF, "Takipteki Alacaklar tablosu, ilk satır"),
+    "Kişi başı mevduat": (_AY, "Mevduat toplamı, nüfusa bölündü"),
+    "Bankaların türev işlemleri": (_AY, "Türev Finansal Araçlar satırı"),
+    "Tüketici kredisine ödenen faiz (yıl içi)": (_AY, "Kâr Zarar tablosu, Tüketici Kredilerinden Alınan Faizler"),
+    "Kredi kartına ödenen faiz (yıl içi)": (_AY, "Kâr Zarar tablosu, Kredi Kartlarından Alınan Faizler"),
+    "Bankaların net kârı (yıl içi)": (_AY, "Kâr Zarar tablosu, Dönem Net Kârı satırı"),
+    "Mevduata ödenen faiz (yıl içi)": (_AY, "Kâr Zarar tablosu, Mevduata Verilen Faizler satırı"),
+    "Bekleyen icra dosyası": (_UY, "İcra tablosu, Seçili Gün Derdest"),
+    "Yeni icra dosyası (yıl içi)": (_UY, "İcra tablosu, Seçili Yıl Gelen"),
+    "Yeni hukuk davası (yıl içi)": (_UY, "Hukuk Mahkemeleri satırı, Seçili Yıl Gelen"),
+    "Yeni ceza davası (yıl içi)": (_UY, "Ceza Mahkemeleri satırı, Seçili Yıl Gelen"),
+    "Bekleyen hukuk davası": (_UY, "Hukuk Mahkemeleri satırı, Seçili Gün Derdest"),
+    "Bekleyen ceza davası": (_UY, "Ceza Mahkemeleri satırı, Seçili Gün Derdest"),
+    "Süren soruşturma": (_UY, "Soruşturma Sayıları satırı, Seçili Gün Derdest"),
+    "Denetimli serbestlik": (_UY, "Denetim Serbestlik satırı, Toplam"),
+    "Dış ticaret açığı (yıl içi)": (_DT, "Ocak-Kasım dönemi, ithalat eksi ihracat"),
+    "İhracat (yıl içi)": (_DT, "Ocak-Kasım dönemi, ihracat"),
+    "İthalat (yıl içi)": (_DT, "Ocak-Kasım dönemi, ithalat"),
+    "Esnaf ve sanatkâr sayısı": ("https://esnafkoop.ticaret.gov.tr/yayinlar/e-bultenler", "Kasım/2026 Esnaf ve Sanatkârlar Özet Bülteni"),
+    "Kapanan şirket (yıl içi)": ("https://www.tobb.org.tr/Sayfalar/Detay.php?rid=16026&lst=Haberler", "Kapanan şirket sayısı, ilk 11 ay"),
+    "Özel sektör kredisi / GSYH": (_BIS, "Türkiye serisinin son değeri"),
+    "Toplam borç (kamu + özel sektör)": (_BIS, "Özel sektör kısmı. Kamu kısmı Hazine borç istatistiklerinden"),
+    "Net asgari ücret": ("https://www.csgb.gov.tr/Media/gm2fekds/asgari-%C3%BCcret-2026.pdf", "Net Asgari Ücret satırı"),
+}
+for _ad in ("İşgücü", "İşgücüne dahil olmayanlar", "İşsiz sayısı", "İstihdam", "İşsizlik oranı", "Kadın işsizlik oranı", "Genç işsizlik oranı", "Atıl işgücü oranı"):
+    BAGLANTI[_ad] = (_P + "57989", "Mevsim etkisinden arındırılmış göstergeler tablosu")
+
+
+KAYNAK_ADI = {  # açılan sayfanın adı, kaynak satırında yazar
+    _BUTCE: "Hazine ve Maliye Bakanlığı, Kasım 2026 Bütçe Gerçekleşme Raporu",
+    _P + "58299": "TÜİK, Tüketici Fiyat Endeksi bülteni", _P + "57989": "TÜİK, İşgücü İstatistikleri bülteni",
+    _P + "58198": "TÜİK, Yıllık GSYH bülteni", _P + "58214": "TÜİK, Dönemsel GSYH bülteni",
+    _P + "53899": "TÜİK, Adrese Dayalı Nüfus Kayıt Sistemi bülteni", _P + "57957": "TÜİK, Ücretli Çalışan İstatistikleri bülteni",
+    _OD + "Kisa+Vadeli+Dis+Borc+Istatistiklerii/": "TCMB, Kısa Vadeli Dış Borç İstatistikleri",
+    _OD + "Odemeler+Dengesi+Istatistikleri/": "TCMB, Ödemeler Dengesi İstatistikleri",
+    _DISBORC: "TCMB, Brüt Dış Borç Stoku", _REZERV: "TCMB, Merkez Bankası Rezervleri", _FAIZ: "TCMB, Kredi Faiz Oranları",
+    _M2: "TCMB, Haftalık Para ve Banka İstatistikleri", _DT: "Ticaret Bakanlığı, Kasım 2026 Dış Ticaret Verileri",
+    "https://www.tobb.org.tr/Sayfalar/Detay.php?rid=16026&lst=Haberler": "TOBB, Kurulan ve Kapanan Şirket İstatistikleri",
+}
+
+
+def bagla(kayit):
+    from calendar import monthrange
+    for ad, (link, yer) in BAGLANTI.items():
+        r = kayit.get(ad)
+        if r is None:
+            print(f"  UYARI bağlantı: {ad} yok")
+            continue
+        if "{g}" in link:
+            y, a = int(r["p"][:4]), int(r["p"][5:7])
+            link = link.format(g=f"{monthrange(y, a)[1]:02d}_{a:02d}_{y}")
+        r.update(l=link, w=yer)
+        if link in KAYNAK_ADI:
+            r["k"] = KAYNAK_ADI[link] + (", TCMB döviz alış kuru" if ad.endswith("(TL)") else ", TÜİK nüfusu" if ad.startswith("Kişi başı") and _P not in link else "")
+    if kayit["Net asgari ücret"].get("y"):
+        kayit["Net asgari ücret"]["y"][3:] = ["https://www.csgb.gov.tr/Media/5o0gwuqm/asgari-%C3%BCcret-2027.pdf"]
+
+
 def main():
     taban = json.loads(TABAN.read_text(encoding="utf-8"))
     kayit = {r["n"]: r for r in taban}
@@ -355,6 +473,7 @@ def main():
         kayit["M2'ye eklenen TL (yıl içi)"].update(v=0, s=kayit["M2 para arzı"]["s"], b=zaman(date(yil, 1, 1)), p=str(yil),
                                                 k=kayit["M2 para arzı"]["k"], t="Hesaplandı", x="")
     turet(kayit, V)
+    bagla(kayit)
     OUT.write_text(json.dumps(dict(guncelleme=date.today().isoformat(), seriler=list(kayit.values())),
                               ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"Borç saati: {len(kayit)} gösterge, {len(guncel)} tanesi otomatik güncellendi -> {OUT}")
