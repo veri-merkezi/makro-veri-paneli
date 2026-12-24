@@ -1,25 +1,8 @@
-577 akış, 23 iş bekliyor, 3 işçi, zaman aşımı 180 sn
-  DF_UGOC_T2: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn HTTP 404
-  DF_UGOC_T1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 498sn HTTP 404
-  DF_UGOC_T3: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 499sn süre doldu
-  DF_UGOC_T4: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 498sn süre doldu
-  DF_UGOC_T5: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 498sn HTTP 404
-  DF_UGOC_T6: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 500sn süre doldu
-  DF_ULKELER_FIILI_BIREYSEL_TUKETIM_ENDEKS_V2: yapı alınamadı seri= satir= mod= parca= bolge= B sn HTTP 404
-  DF_ULKELER_FIYAT_DUZEYI_ENDEKSLERI: yapı alınamadı seri= satir= mod= parca= bolge= B sn HTTP 404
-  DF_ULKELER_KISI_BASINA_HACIM_ENDEKSLERI: yapı alınamadı seri= satir= mod= parca= bolge= B sn HTTP 404
-  DF_ULKELER_KISI_BASINA_REEL_GSYH_SGP: yapı alınamadı seri= satir= mod= parca= bolge= B sn HTTP 404
-  DF_ULKELER_SGP_DEGERLERI: yapı alınamadı seri= satir= mod= parca= bolge= B sn HTTP 404
-  DF_UGOC_T8: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 498sn süre doldu
-  DF_UHTI_HIZMET_COGRAFI_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 500sn süre doldu
-  DF_YDUFE_EDO_V1: tamam seri=1520 satir=271631 mod=csv parca=1 bolge=ulke_ya_da_diger 524633B 128sn 
-  DF_ZK_FAALEGITIM: tamam seri=180 satir=180 mod=csv parca=1 bolge=yok 2189B 8sn 
-  DF_YIUFE_EDO_V1: tamam seri=1670 satir=510214 mod=csv parca=1 bolge=ulke_ya_da_diger 1133320B 192sn 
-  DF_ZK_FAAL_GELIR: yapı okunamadı seri= satir= mod= parca= bolge= B sn 
+577 akış, 6 iş bekliyor, 3 işçi, zaman aşımı 180 sn
   DF_ZK_GUNLUKISYOGUN: yapı okunamadı seri= satir= mod= parca= bolge= B sn 
-  DF_ZK_SOSYASAM_FAALIYET: yapı okunamadı seri= satir= mod= parca= bolge= B sn 
+  DF_ZK_FAAL_GELIR: yapı okunamadı seri= satir= mod= parca= bolge= B sn 
   DF_ZK_YASLIBAKIM: yapı okunamadı seri= satir= mod= parca= bolge= B sn 
-  UH_BH_GSYH_CARI: yapı okunamadı seri= satir= mod= parca= bolge= B sn 
   DF_ZAMAN_KULLANIM_AILE_BAKIM_FAAL: yapı okunamadı seri= satir= mod= parca= bolge= B sn 
-  DF_ZK_FAAL_CINS_MED: boş seri=0 satir=0 mod=csv parca=1 bolge= B 251sn 
-Özet: {'tamam': 525, 'veri alınamadı': 24, 'yapı alınamadı': 14, 'eksik parça': 7, 'yapı okunamadı': 6, 'boş': 1} | arşiv boyutu: 31.6 MB | kalan: 6
+  UH_BH_GSYH_CARI: yapı okunamadı seri= satir= mod= parca= bolge= B sn 
+  DF_ZK_SOSYASAM_FAALIYET: yapı okunamadı seri= satir= mod= parca= bolge= B sn 
+Özet: {'tamam': 525, 'veri alınamadı': 24, 'yapı alınamadı': 14, 'eksik parça': 7, 'yapı okunamadı': 6, 'boş': 1} | arşiv boyutu: 31.6 MB | kalan: 0
