@@ -252,7 +252,7 @@ KIRA = {"2021-11": 11.57, "2026-11": 162.72}  # gerçek kira endeksi, 2025=100 (
 
 
 def turet(kayit, V):
-    """Ana sayaç (TL cinsinden dış borç), asgari ücretin alım gücü ve 5 yıllık fiyat artışları."""
+    """Ana sayaç (TL cinsinden dış borç), asgari ücretin yettiği gün ve 5 yıllık fiyat artışları."""
     tr = lambda x, n: f"{x:,.{n}f}".replace(",", " ").replace(".", ",").replace(" ", ".")
     d = kayit["Brüt dış borç stoku"]
     y, a, g = KUR[1].split("-")
@@ -263,13 +263,15 @@ def turet(kayit, V):
           "Hız yalnızca dolar borcundaki artıştır, kur sabit tutulur. Kamu, Merkez Bankası ve özel sektör borcunun toplamıdır.")
     for k in ("c", "cb"):
         kayit["Brüt dış borç stoku (TL)"].pop(k, None)
-    son, birikim = V["evds-3"][-1]
-    net = ASGARI[int(son[:4])]
-    eski, yeni = "Asgari ücret artışı, 2005'ten bu yana (kat)", "Asgari ücretin bugünkü alım gücü"
-    r = kayit.pop(eski, None) or kayit[yeni]
-    r.update(n=yeni, v=net / (1 + birikim / 100), u="TL", p=son, b=0, s=0, a=0, d="", t="Hesaplandı", q="",
-             c=1 / (1 + birikim / 100) - 1, cb="b", k="TÜİK (EVDS), Çalışma ve Sosyal Güvenlik Bakanlığı",
-             x=f"{son[:4]} net asgari ücreti {tr(net, 2)} TL. Yılbaşından bu yana %{tr(birikim, 1)} enflasyon düşülünce kalan değer.")
+    son = V["evds-1"][-1][0]
+    aclik = kayit["Açlık sınırı"]
+    net = ASGARI[int(aclik["p"][:4])]
+    yeni = "Asgari ücret mutfağa kaç gün yetiyor?"
+    r = next((kayit.pop(e) for e in ("Asgari ücret artışı, 2005'ten bu yana (kat)", "Asgari ücretin bugünkü alım gücü", yeni) if e in kayit), {})
+    r.pop("c", None), r.pop("cb", None)
+    r.update(n=yeni, g="Vatandaşın borcu ve para", v=net / aclik["v"] * 30, u="gün", p=aclik["p"], b=0, s=0, a=0, d="", t="Hesaplandı", q="",
+             k="TÜRK-İŞ (açlık sınırı), Çalışma ve Sosyal Güvenlik Bakanlığı (asgari ücret)", l=aclik["l"],
+             x=f"Net asgari ücret {tr(net, 2)} TL, dört kişilik ailenin aylık gıda harcaması {tr(aclik['v'], 2)} TL. Ay 30 gün alındı. Kira ve faturalar dahil değildir.")
     kayit[yeni] = r
     ilk = f"{int(son[:4]) - 5}{son[4:]}"
 
