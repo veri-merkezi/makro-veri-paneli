@@ -1,34 +1,30 @@
-577 akış, 204 iş bekliyor, 3 işçi, zaman aşımı 180 sn
-  DF_ADNKS_T19: tamam seri=3 satir=57 mod=csv parca=1 bolge=yok 1210B 252sn 
-  DF_ADNKS_T24: tamam seri=492 satir=4674 mod=csv parca=1 bolge=il 45324B 255sn 
-  DF_ADNKS_T15: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 497sn süre doldu
-  DF_ADNKS_T26: tamam seri=36 satir=576 mod=csv parca=1 bolge=yok 4336B 253sn 
-  DF_ADNKS_T28: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 495sn süre doldu
-  DF_ADNKS_T30: tamam seri=165 satir=2151 mod=csv parca=1 bolge=il 11229B 255sn 
-  DF_ADNKS_T32: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 494sn süre doldu
-  DF_ADNKS_T36: tamam seri=180 satir=720 mod=csv parca=1 bolge=yok 4893B 251sn 
-  DF_ADNKS_T34: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
-  DF_ALTINSIZ_ENERJISIZ_IHRACAT_BDE: tamam seri=183 satir=12078 mod=csv parca=1 bolge=yok 113287B 13sn 
-  DF_ADNKS_T38: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
-  DF_ALTINSIZ_DTH: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 501sn süre doldu
-  DF_ALTINSIZ_ITHALAT_ME: tamam seri=198 satir=13068 mod=csv parca=1 bolge=yok 126424B 200sn 
-  DF_ATIK_BELEDIYE_HIZMET_YONETIM_GOSTERGE_V1: tamam seri=12 satir=228 mod=csv parca=1 bolge=yok 1895B 9sn 
-  DF_ANNEYASGR_EGT_C: tamam seri=86 satir=934 mod=csv parca=1 bolge=yok 3956B 253sn 
-  DF_ALTINSIZ_ITHALAT_ENERJISIZ_ME: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 502sn süre doldu
-  DF_ATIK_IMALAT_SANAYI_ALT_SEKTORLER_V1: tamam seri=11 satir=33 mod=csv parca=1 bolge=yok 1282B 255sn 
-  DF_ATIK_IMALAT_SANAYI_YONETIM_V1: tamam seri=27 satir=81 mod=csv parca=1 bolge=yok 1347B 252sn 
-  DF_ATIK_ORGANIZE_SANAYI_BOLGELERI_V1: tamam seri=5 satir=15 mod=csv parca=1 bolge=yok 728B 253sn 
-  DF_ATIK_TERMIK_SANTRALLER_V1: tamam seri=7 satir=21 mod=csv parca=1 bolge=yok 812B 252sn 
-  DF_BD_HUKUKI_DOGUM_OLUM_N2_1: tamam seri=48 satir=720 mod=csv parca=1 bolge=yok 2728B 8sn 
-  DF_AY_YAYM_ILAN_ADET: tamam seri=65 satir=455 mod=csv parca=1 bolge=yok 2273B 252sn 
-  DF_BED_NUFUS_DAGILIM: tamam seri=30 satir=540 mod=csv parca=1 bolge=yok 5735B 251sn 
-  DF_BD_HAYATTA_KALMA_N2_1_C: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 491sn süre doldu
-  DF_BESERI_KALKINMA_ENDEKS: tamam seri=656 satir=2952 mod=csv parca=1 bolge=il 28603B 250sn 
-  DF_BILANCO_BANKA_ISTIHDAM_GOSTERGE: tamam seri=1507 satir=1771 mod=csv parca=1 bolge=yok 14866B 251sn 
-  DF_BILANCO_KREDI_ISTIHDAM_GOSTERGE: tamam seri=1298 satir=1562 mod=csv parca=1 bolge=yok 14065B 8sn 
-  DF_BILANCO_HESAPLAR_NACEREV21: tamam seri=4212 satir=12636 mod=csv parca=1 bolge=ibbs1 76371B 257sn 
-  DF_BILANCO_HESAPLAR_NACEREV2: tamam seri=3978 satir=55335 mod=csv parca=1 bolge=ibbs1 211984B 267sn 
-  DF_BILISIM_UZMAN: tamam seri=4 satir=40 mod=csv parca=1 bolge=yok 702B 253sn 
-  DF_BILISIM_UZMAN_ALIM: tamam seri=8 satir=80 mod=csv parca=1 bolge=yok 913B 252sn 
-  DF_BIYOTEKNOLOJI_EGITIM_DURUMU: tamam seri=12 satir=72 mod=csv parca=1 bolge=yok 1063B 249sn 
-Özet: {'tamam': 394, 'veri alınamadı': 156, 'eksik parça': 3, 'yapı alınamadı': 24} | arşiv boyutu: 18.9 MB | kalan: 180
+577 akış, 180 iş bekliyor, 3 işçi, zaman aşımı 180 sn
+  DF_ADNKS_T32: tamam seri=4903 satir=9693 mod=csv parca=1 bolge=ulke_ya_da_diger 32823B 252sn 
+  DF_ADNKS_T28: tamam seri=6 satir=93 mod=csv parca=1 bolge=yok 1366B 252sn 
+  DF_ADNKS_T15: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 500sn süre doldu
+  DF_ADNKS_T34: tamam seri=120 satir=1200 mod=csv parca=1 bolge=yok 9475B 253sn 
+  DF_ADNKS_T38: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 495sn süre doldu
+  DF_ALTINSIZ_DTH: tamam seri=177 satir=11682 mod=csv parca=1 bolge=yok 109140B 256sn 
+  DF_BD_HAYATTA_KALMA_N2_1_C: tamam seri=240 satir=240 mod=csv parca=1 bolge=yok 2773B 251sn 
+  DF_ALTINSIZ_ITHALAT_ENERJISIZ_ME: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
+  DF_BIYOTEKNOLOJI_IST_URUN_STRATEJI: tamam seri=10 satir=45 mod=csv parca=1 bolge=yok 989B 249sn 
+  DF_BIYOTEKNOLOJI_FAALIYET_ENGEL: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
+  DF_BIYOTEK_PATENT: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 493sn süre doldu
+  DF_BOLGESEL_FIYAT_DUZEYI_GENEL_V1: tamam seri=27 satir=486 mod=csv parca=1 bolge=yok 2247B 254sn 
+  DF_BOLGESEL_SGP_TUKETIM_ANA_GRUPLAR_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
+  DF_BOSANMA_CINS_YASGR: tamam seri=2459 satir=56493 mod=csv parca=1 bolge=il 89554B 273sn 
+  DF_BOSANMA_DOGUMULKE: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 496sn süre doldu
+  DF_BOSANMA_IL_ILCE: tamam seri=1055 satir=12626 mod=csv parca=1 bolge=il 34229B 15sn 
+  DF_BOSANMA_ES_YASFARK: tamam seri=1312 satir=32056 mod=csv parca=1 bolge=il 56054B 269sn 
+  DF_BOSANMA_EVLSURE_YASGR_IL: yapı alınamadı seri= satir= mod= parca= bolge= B sn süre doldu
+  DF_BOSANMA_KARSILIKLI_YASGR: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 494sn süre doldu
+  DF_BOSANMA_VEL_AL: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 494sn süre doldu
+  DF_BR_FAALIYET_BUYUKLUK_GIRISIM_IBBS3_09_13_V1: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 300sn toplam süre aşıldı
+  DF_BR_FAALIYET_BUYUKLUK_GIRISIM_IBBS3_19_23: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 300sn toplam süre aşıldı
+  DF_BUY_GRUP_EKO_FAAL_MAL_HIZMET_SATIS_V1: tamam seri=34 satir=34 mod=csv parca=1 bolge=yok 1352B 10sn 
+  DF_BUY_GRUP_WEB_SATIS: tamam seri=12 satir=120 mod=csv parca=1 bolge=yok 1030B 7sn 
+  DF_BR_FAALIYET_BUYUKLUK_GIRISIM_TR_IBBS1_2_V1: eksik parça seri=119535 satir=119535 mod=csv parca=1 bolge=ibbs2 430296B 301sn eksik: 2010+,2015+
+  DF_CIRO_ENDEKS_DEGISIM_C: tamam seri=1860 satir=438684 mod=csv parca=1 bolge=ulke_ya_da_diger 1330219B 115sn 
+  DF_BR_FAALIYET_BUYUKLUK_GIRISIM_IBBS3_24_28: veri alınamadı seri=0 satir=0 mod=csv parca=0 bolge= B 505sn süre doldu
+  DF_CEVRESEL_VERGI: tamam seri=5 satir=80 mod=csv parca=1 bolge=yok 1002B 251sn 
+Özet: {'tamam': 408, 'veri alınamadı': 140, 'yapı alınamadı': 25, 'eksik parça': 4} | arşiv boyutu: 20.9 MB | kalan: 162
