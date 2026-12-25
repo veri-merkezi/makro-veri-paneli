@@ -329,7 +329,7 @@ function sutun(items,o={}){ // [{k,v,e}] sütun grafiği; son sütun vurgulu
   const Y=v=>T+(1-(v-Mn)/(Mx-Mn))*(H-T-B),bw=Math.min(34,(W-L-R)/n*.62),st=(W-L-R)/n,y0=Y(0);
   const b=items.map((x,i)=>{const cx=L+st*(i+.5),y=Y(x.v),son=i===n-1,neg=x.v<0;
     return`<rect x="${(cx-bw/2).toFixed(1)}" y="${Math.min(y,y0).toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.max(1,Math.abs(y-y0)).toFixed(1)}" rx="2" class="sb ${neg?'ng':'ps'}${son?' sn':''}"><title>${esc(x.e||x.k)}: ${yuv(x.v,u)}</title></rect>`+
-    (i%o.atla===0||son?`<text x="${cx.toFixed(1)}" y="${H-7}" class="eks" text-anchor="middle">${esc(x.k)}</text>`:'')}).join('');
+    ((i%o.atla===0&&i<n-1-(o.atla>>1))||son?`<text x="${cx.toFixed(1)}" y="${H-7}" class="eks" text-anchor="middle">${esc(x.k)}</text>`:'')}).join('');
   const sl=items[n-1],cx=L+st*(n-.5);
   return`<svg viewBox="0 0 ${W} ${H}" class="sut" role="img" aria-label="${esc(o.ad||'')}"><line x1="${L}" x2="${W-R}" y1="${y0.toFixed(1)}" y2="${y0.toFixed(1)}" class="sf"/>${b}<text x="${Math.min(cx,W-R-2).toFixed(1)}" y="${(Y(sl.v)+(sl.v<0?16:-6)).toFixed(1)}" class="son" text-anchor="end">${yuv(sl.v,u)}</text></svg>`}
 function nokta(rows,ek){ // her satır: şimdi (dolu nokta) ve geçen yıl (boş nokta) aynı eksende
@@ -429,24 +429,26 @@ function cizgiTrAb(kod,u,sf){ // Türkiye ve AB-27, yıllık
   const pa=ser.map(([s,c])=>{const d=s.p.map(([y,v],i)=>(i?'L':'M')+X(y).toFixed(1)+' '+Y(v).toFixed(1)).join(''),l=s.p.at(-1);
     return`<path d="${d}" class="${c}"/>`+s.p.map(([y,v])=>`<circle cx="${X(y).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="7" fill="transparent"><title>${c==='cz-tr'?'Türkiye':'AB-27'} ${y}: ${tam(v,u)}</title></circle>`).join('')+`<text x="${(X(l[0])+6).toFixed(1)}" y="${(Y(l[1])+4).toFixed(1)}" class="son">${ukf(l[1],u)}</text>`}).join('');
   return`<svg viewBox="0 0 ${W} ${H}" class="sut" role="img" aria-label="Türkiye ve AB-27 yıllık">${g}${xs}${pa}</svg><div class="cz-lg"><b></b>Türkiye<b class="e"></b>AB-27</div>`}
+function trSutun(kod,sf,u,ad){const s=EUS(kod,'tr',sf);if(!s||s.p.length<2)return'';return`<div data-id="${s.id}" style="cursor:pointer">${sutun(s.p.map(([k,v])=>({k,e:k,v})),{atla:3,u:u===undefined?s.u:u,ad})}</div>`}
 function ozetEurostat(B){
   const ar=EUS('ilc-arope','tr','-total');if(!ar)return;
-  const ab=EUS('ilc-arope','eu27_2020','-total'),y=ar.last,g=EUS('ilc-gini','tr'),gab=EUS('ilc-gini','eu27_2020'),s8=EUS('ilc-s80s20','tr'),cy=EUS('ilc-arope','tr','-y_lt18'),
-   cal=EUS('ilc-calisan-yoksul','tr'),agr=EUS('ilc-agir-mahrumiyet','tr'),kon=EUS('ilc-konut-yuku','tr'),kal=EUS('ilc-kalabalik','tr'),mah=EUS('ilc-mahrumiyet','tr');
-  const u1=`${y} anketine göre Türkiye'de nüfusun ${yuv(gv(ar,y),'%')} kadarı yoksulluk veya sosyal dışlanma riski altında`+(ab&&gv(ab,y)!==null?`; AB-27 ortalaması ${yuv(gv(ab,y),'%')}.`:'.')+
-   (cy?` Çocuklarda oran ${yuv(gv(cy,y),'%')}.`:'')+(g?` Gelir eşitsizliğini ölçen Gini katsayısı ${nf2.format(gv(g,y))}`+(gab&&gv(gab,y)!==null?` (AB-27: ${nf2.format(gv(gab,y))}).`:'.'):'');
-  const K=[blok(0,'Yoksulluk veya sosyal dışlanma riski','tüm nüfus, % · ülke kıyası',ulkeKiyas('ilc-arope','%','-total'),'w1'),
-   blok(0,'Türkiye ve AB-27','yoksulluk veya sosyal dışlanma riski, %',cizgiTrAb('ilc-arope','%','-total')+'<div style="height:14px"></div>'+uclu([{l:'18 yaş altı',v:gv(cy,y),u:'%',id:cy&&cy.id},{l:'65 yaş ve üzeri',v:gv(EUS('ilc-arope','tr','-y_ge65'),y),u:'%',id:(EUS('ilc-arope','tr','-y_ge65')||{}).id},{l:'Çalışan yoksulluğu',v:gv(cal,y),u:'%',id:cal&&cal.id}].filter(x=>x.v!==null&&x.v!==undefined)),'w2'),
-   blok(0,'Gini katsayısı','gelir eşitsizliği, 0–100 · ülke kıyası',ulkeKiyas('ilc-gini','Katsayı'),'w1'),
-   blok(0,'Gelir beşte bir dilimi oranı (S80/S20)','en zengin %20 / en yoksul %20',ulkeKiyas('ilc-s80s20','Oran')+(s8?'<div style="height:10px"></div>'+cizgiTrAb('ilc-s80s20','Oran'):''),'w2')];
-  B.push(bol('Gelir, yoksulluk ve eşitsizlik',u1,'Eurostat, AB-SILC (gelir ve yaşam koşulları anketi). Anket yılı: '+y,K));
-  const u2=(mah?`Nüfusun ${yuv(gv(mah,y),'%')} kadarı maddi ve sosyal yoksunluk yaşıyor, ağır yoksunluk oranı ${agr?yuv(gv(agr,y),'%'):'–'}. `:'')+
+  const y=ar.last,g=EUS('ilc-gini','tr'),cy=EUS('ilc-arope','tr','-y_lt18'),yy=EUS('ilc-arope','tr','-y_ge65'),cal=EUS('ilc-calisan-yoksul','tr'),
+   agr=EUS('ilc-agir-mahrumiyet','tr'),kon=EUS('ilc-konut-yuku','tr'),kal=EUS('ilc-kalabalik','tr'),mah=EUS('ilc-mahrumiyet','tr'),pv=yilKay(y,-1);
+  const dv=s=>{const a=gv(s,y),b=gv(s,pv);return a!==null&&b!==null?` (${pv}: ${yuv(b,'%')})`:''};
+  const u1=`${y} anketine göre nüfusun ${yuv(gv(ar,y),'%')} kadarı yoksulluk veya sosyal dışlanma riski altında${dv(ar)}.`+
+   (cy?` 18 yaş altında oran ${yuv(gv(cy,y),'%')}, 65 yaş ve üzerinde ${yuv(gv(yy,y),'%')}.`:'')+(g?` Gelir eşitsizliğini ölçen Gini katsayısı ${nf2.format(gv(g,y))}${gv(g,pv)!==null?` (${pv}: ${nf2.format(gv(g,pv))})`:''}.`:'');
+  B.push(bol('Gelir, yoksulluk ve eşitsizlik',u1,'Eurostat, AB-SILC (gelir ve yaşam koşulları anketi), Türkiye. Anket yılı: '+y,[
+   blok(0,'Yoksulluk veya sosyal dışlanma riski','tüm nüfus, yıllık',trSutun('ilc-arope','-total','%','AROPE'),'w1'),
+   blok(0,'Yaş grubuna göre',y,uclu([{l:'18 yaş altı',v:gv(cy,y),u:'%',id:cy&&cy.id},{l:'65 yaş ve üzeri',v:gv(yy,y),u:'%',id:yy&&yy.id},{l:'Çalışan yoksulluğu',v:gv(cal,y),u:'%',id:cal&&cal.id}].filter(x=>x.v!==null&&x.v!==undefined&&x.id!==undefined)),'w2'),
+   blok(0,'Gini katsayısı','gelir eşitsizliği, 0–100',trSutun('ilc-gini','','','Gini'),'w1'),
+   blok(0,'Gelir beşte bir dilimi oranı','en zengin %20 / en yoksul %20',trSutun('ilc-s80s20','','','S80/S20'),'w2')]));
+  const u2=(mah?`Nüfusun ${yuv(gv(mah,y),'%')} kadarı maddi ve sosyal yoksunluk yaşıyor${dv(mah)}, ağır yoksunluk oranı ${agr?yuv(gv(agr,y),'%'):'–'}. `:'')+
    (kal?`Nüfusun ${yuv(gv(kal,y),'%')} kadarı kalabalık konutta yaşıyor. `:'')+(kon?`Nüfusun ${yuv(gv(kon,y),'%')} kadarı gelirinin %40'ından fazlasını konuta ayırıyor.`:'');
-  B.push(bol('Yaşam koşulları ve konut',u2,'Eurostat, AB-SILC. Yoksunluk: temel ihtiyaçlardan en az 5 kalemde mahrumiyet (ağır: 7 kalem).',[
-   blok(0,'Maddi ve sosyal yoksunluk','% · ülke kıyası',ulkeKiyas('ilc-mahrumiyet','%'),'w1'),
-   blok(0,'Ağır maddi ve sosyal yoksunluk','% · ülke kıyası',ulkeKiyas('ilc-agir-mahrumiyet','%'),'w2'),
-   blok(0,'Konut maliyeti yükü','gelirinin %40\'ından fazlası konuta giden nüfus, %',ulkeKiyas('ilc-konut-yuku','%'),'w1'),
-   blok(0,'Kalabalık konutta yaşayanlar','%',ulkeKiyas('ilc-kalabalik','%'),'w2')]))}
+  B.push(bol('Yaşam koşulları ve konut',u2,'Eurostat, AB-SILC, Türkiye. Yoksunluk: 13 temel ihtiyaç kaleminden en az 5 (ağır: en az 7) eksik olan nüfus.',[
+   blok(0,'Maddi ve sosyal yoksunluk','yıllık, %',trSutun('ilc-mahrumiyet','','%','Maddi ve sosyal yoksunluk'),'w1'),
+   blok(0,'Ağır maddi ve sosyal yoksunluk','yıllık, %',trSutun('ilc-agir-mahrumiyet','','%','Ağır yoksunluk'),'w2'),
+   blok(0,'Konut maliyeti yükü','gelirinin %40\'ından fazlası konuta giden nüfus, %',trSutun('ilc-konut-yuku','','%','Konut maliyeti yükü'),'w1'),
+   blok(0,'Kalabalık konutta yaşayanlar','%, yıllık',trSutun('ilc-kalabalik','','%','Kalabalık konut'),'w2')]))}
 function kurdeleHaftalik(s){const p=s.p.slice(-52);if(p.length<4)return'';const W=560,H=190,L=44,R=70,T=14,B=22,v=p.map(x=>x[1]),mn=Math.min(...v),mx=Math.max(...v),pd=(mx-mn)*.1||1,lo=mn-pd,hi=mx+pd;
   const X=i=>L+i/(p.length-1)*(W-L-R),Y=y=>T+(1-(y-lo)/(hi-lo))*(H-T-B);const d=p.map((x,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(x[1]).toFixed(1)).join('');
   const tk=[0,1,2].map(i=>lo+(hi-lo)*i/2).map(y=>`<line x1="${L}" x2="${W-R}" y1="${Y(y).toFixed(1)}" y2="${Y(y).toFixed(1)}" class="gz"/><text x="${L-6}" y="${(Y(y)+3.5).toFixed(1)}" class="eks" text-anchor="end">${nf.format(Math.round(y/1e9))} Mr</text>`).join('');
