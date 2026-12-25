@@ -1,0 +1,27 @@
+name: Eurostat ilc keşfi
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  kesif:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Eurostat ilc listesi
+        run: python eurostat_ilc_kesif.py
+      - name: Kaydet
+        run: |
+          git config user.name "veri-botu"
+          git config user.email "veri-botu@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Eurostat ilc keşfi $(date +%F)" && git push)
