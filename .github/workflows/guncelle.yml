@@ -40,6 +40,15 @@ jobs:
           EVDS_API_KEY: ${{ secrets.EVDS_API_KEY }}
           TUIK_SDMX_API_KEY: ${{ secrets.TUIK_SDMX_API_KEY }}
         run: python veri_cek.py --bddk-tum
+      - name: TÜİK TÜFE harcama gruplarını yenile
+        if: steps.kontrol.outputs.atla != '1'
+        continue-on-error: true
+        env:
+          TUIK_SDMX_API_KEY: ${{ secrets.TUIK_SDMX_API_KEY }}
+          ARSIV_AKIS: DF_TUFE_SDMX_TT03
+          ARSIV_YENIDEN: "1"
+          ARSIV_SURE_DK: "6"
+        run: python tuik_arsiv.py
       - name: Panel verisini birleştir
         if: steps.kontrol.outputs.atla != '1'
         run: python merge.py

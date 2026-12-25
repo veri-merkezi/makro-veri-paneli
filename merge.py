@@ -71,6 +71,37 @@ for nm,h in [('Bütçe Dengesi',har),('Faiz Dışı Bütçe Dengesi',hf)]:
     print(nm);cmp(new,next(x for x in X if x['n']==nm))
     out=[o for o in out if o['n']!=nm]
     out.append(dict(id='tur-'+nm,g='Merkezi Yönetim Bütçesi',n=nm,u='Bin TL',f='Aylık',src='Hesap: Hazine ve Maliye Bak. (EVDS) gelir − harcama',p=new))
+# --- TÜİK arşivinden TÜFE ana harcama grupları (DF_TUFE_SDMX_TT03): aylık ve yıllık değişim, 13 grup + genel
+import gzip
+def tufe_gruplari():
+    yol='data/tuik/DF_TUFE_SDMX_TT03.json.gz'
+    if not os.path.exists(yol): print('TT03 arşivi yok, atlandı'); return []
+    d=json.load(gzip.open(yol,'rt',encoding='utf-8'));b=d['boyutlar'];ix={n:i for i,n in enumerate(b)};don=d['donemler']
+    ad=d['kodlar']['COICOP_2018'];sonuc={}
+    for s in d['seriler']:
+        k=s['k']
+        if k[ix['FREQ']]!='M' or k[ix['INDICATOR']]!='F_TFE' or k[ix['DEGISIM']] not in('2','4'):continue
+        gk=k[ix['COICOP_2018']];tur='yıllık' if k[ix['DEGISIM']]=='4' else 'aylık'
+        m=sonuc.setdefault((gk,tur),{})
+        for dn,v in zip(don,s['p']):
+            if v is not None and dn not in m:m[dn]=v
+    cikti=[]
+    for (gk,tur),m in sorted(sonuc.items()):
+        if not m:continue
+        isim='TÜFE (genel)' if gk=='0' else ad.get(gk,gk)
+        cikti.append(dict(id=f'tuikf-tufe-{gk}-{tur}',g='Enflasyon ve Fiyat',n=f'TÜFE harcama grubu · {isim} · {tur} değişim',u='%',f='Aylık',
+            src='TÜİK (TÜFE ana harcama grupları, 2025=100)',p=sorted([[k2,round(v,4)] for k2,v in m.items()])))
+    return cikti
+tg=tufe_gruplari();out+=tg;print('TÜFE harcama grupları:',len(tg),'seri')
+# --- Sanayi üretimi yıllık değişim: EVDS mevsim ve takvim etkilerinden arındırılmış genel endeksten hesaplanır
+sa=next((o for o in out if o['id']=='evds-65'),None)
+if sa:
+    ms=dict(sa['p']);yoy=[]
+    for k,v in sa['p']:
+        onc=str(int(k[:4])-1)+k[4:]
+        if onc in ms and ms[onc]:yoy.append([k,round((v/ms[onc]-1)*100,2)])
+    out.append(dict(id='hesap-sanayi-yillik',g='Sanayi ve Üretim',n='Sanayi üretim endeksi yıllık değişim (Mevsim ve Takvim Etkilerinden Arındırılmış endeksten hesaplanan)',u='%',f='Aylık',
+        src='Hesap: TCMB EVDS (TÜİK) sanayi üretim endeksi',p=yoy));print('sanayi yıllık:',len(yoy),yoy[-1])
 UN={'Milyon Dolar $':'Milyon $','Milyon  $':'Milyon $','Bin Kişi':'Bin kişi'}
 for o in out:o['u']=UN.get(o['u'],o['u'])
 json.dump(dict(guncelleme=V['guncelleme'],seriler=out),open('data/veri_panel.json','w'),ensure_ascii=False,separators=(',',':'))
