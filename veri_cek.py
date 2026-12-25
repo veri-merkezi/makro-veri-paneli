@@ -1189,11 +1189,11 @@ _ILC_YAS = {"TOTAL": ("Yoksulluk veya sosyal dışlanma riski (AROPE), tüm nüf
 EUROSTAT_SERILER += [
     dict(e="ilc-arope", kod="ilc_peps01n", f={"unit": ["PC"], "sex": ["T"]}, geo=_ILC_GEO, ayir=("age", _ILC_YAS), ek=", yıllık, Eurostat",
          konu="AROPE", u="%", src=_ILC_SRC, since="2005"),
-    dict(e="ilc-yoksul", kod="ilc_li02", f={"statinfo": ["MED_EI", "MEAN_EI"], "unit": ["PC"], "rskpovth": ["A_60"], "sex": ["T"], "age": ["TOTAL"]}, geo=_ILC_GEO,
+    dict(e="ilc-yoksul", kod="ilc_li02", f={"unit": ["PC"], "rskpovth": ["A_60"], "sex": ["T"], "age": ["TOTAL"]}, geo=_ILC_GEO,
          ayir=("statinfo", {"MED_EI": ("Gelir yoksulluğu riski oranı (medyanın %60'ı eşiği)", "%"), "MEAN_EI": ("Gelir yoksulluğu riski oranı (ortalamanın %60'ı eşiği)", "%")}),
          ek=", yıllık, Eurostat", konu="x", u="%", src=_ILC_SRC, since="2005"),
     dict(e="ilc-yoksul-oncesi", kod="ilc_li10", f={"statinfo": ["MED_EI"], "unit": ["PC"], "rskpovth": ["B_60"], "sex": ["T"], "age": ["TOTAL"]}, geo=_ILC_GEO,
-         konu="Gelir yoksulluğu riski oranı, sosyal transferlerden önce (emekli maaşları hariç), yıllık, Eurostat", u="%", src=_ILC_SRC, since="2005"),
+         konu="Gelir yoksulluğu riski oranı, sosyal transferlerden önce, yıllık, Eurostat", u="%", src=_ILC_SRC, since="2005"),
     dict(e="ilc-gini", kod="ilc_di12", f={"age": ["TOTAL"], "statinfo": ["GINI_HND"]}, geo=_ILC_GEO,
          konu="Gini katsayısı (eşdeğer hanehalkı kullanılabilir geliri), yıllık, Eurostat", u="Katsayı", src=_ILC_SRC, since="2005"),
     dict(e="ilc-s80s20", kod="ilc_di11", f={"age": ["TOTAL"], "sex": ["T"], "unit": ["RAT"]}, geo=_ILC_GEO,
