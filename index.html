@@ -170,6 +170,13 @@ footer{margin-top:22px;font-size:12px;color:var(--mute);max-width:90ch}
 .rv{font-variant-numeric:tabular-nums;font-weight:600;text-align:right;white-space:nowrap}
 .rd{font-size:11.5px;color:var(--mute);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .bl h4{font-size:12px;font-weight:600;margin:16px 0 8px;color:var(--mute)}
+.ks{display:flex;flex-direction:column;gap:3px}
+.kr{display:grid;grid-template-columns:minmax(84px,.9fr) minmax(80px,2.4fr) 52px;gap:10px;align-items:center;font-size:12.5px;cursor:pointer;padding:2px 0}
+.kt{display:block;height:11px;background:var(--accent-soft);border-radius:2px;overflow:hidden}.kt i{display:block;height:100%;background:var(--mute);opacity:.5;border-radius:2px}
+.kr.tr .kt i{background:var(--accent);opacity:1}.kr.eu .kt i{background:var(--fg);opacity:.8}
+.kr.tr .rl{font-weight:600}.kr b{font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.cz-tr,.cz-eu{fill:none;stroke-linejoin:round;stroke-linecap:round}.cz-tr{stroke:var(--accent);stroke-width:2.4}.cz-eu{stroke:var(--mute);stroke-width:2;stroke-dasharray:5 3}
+.cz-lg{font-size:11.5px;color:var(--mute);margin-top:4px}.cz-lg b{display:inline-block;width:18px;height:0;border-top:2.4px solid var(--accent);vertical-align:middle;margin:0 5px 0 0}.cz-lg b.e{border-top:2px dashed var(--mute);margin-left:14px}
 .uc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px 28px}
 .ub{display:flex;flex-direction:column;gap:2px;cursor:pointer;border-left:3px solid var(--accent);padding-left:12px}
 .un{font:500 30px/1.15 var(--serif);font-variant-numeric:lining-nums tabular-nums}
@@ -402,7 +409,44 @@ function ozetGovde(){
     blok(0,'Bütçe dengesi','aylık, son 24 ay',sutun(bd.p.slice(-24).map(([d,v])=>({k:fmtL(d),e:fmtL(d),v})),{atla:4,u:bd.u,ad:'Bütçe dengesi'}),'w1'),
     rz?blok(0,'Resmi rezerv varlıkları','haftalık, son 52 hafta',kurdeleHaftalik(rz),'w2'):''
    ]))}
+  try{ozetEurostat(B)}catch(e){}
   return manset()+B.join('')}
+const ULK=[['tr','Türkiye'],['eu27_2020','AB-27'],['de','Almanya'],['fr','Fransa'],['it','İtalya'],['es','İspanya'],['pl','Polonya'],['hu','Macaristan'],['ro','Romanya'],['bg','Bulgaristan'],['el','Yunanistan']];
+const EUS=(kod,c,sf)=>RS('eu-'+kod+'-'+c+(sf||''));
+const ukf=(v,u)=>v===null?'–':u==='%'?yuv(v,'%'):nf2.format(v);
+function ulkeKiyas(kod,u,sf){ // son yılın değerleri, ülkeler yan yana
+  const t=EUS(kod,'tr',sf);if(!t)return'';const y=t.last;
+  const r=ULK.map(([c,l])=>({c,l,s:EUS(kod,c,sf)})).map(x=>({...x,v:gv(x.s,y)})).filter(x=>x.v!==null).sort((a,b)=>b.v-a.v);
+  const mx=Math.max(...r.map(x=>x.v))*1.05||1;
+  return`<div class="ks">${r.map(x=>`<div class="kr ${x.c==='tr'?'tr':x.c==='eu27_2020'?'eu':''}" data-id="${x.s.id}" title="${esc(x.l+' · '+y+': '+tam(x.v,u))}"><span class="rl">${x.l}</span><span class="kt"><i style="width:${Math.max(1,x.v/mx*100)}%"></i></span><b>${ukf(x.v,u)}</b></div>`).join('')}<div class="cz-lg">${y} · Eurostat AB-SILC</div></div>`}
+function cizgiTrAb(kod,u,sf){ // Türkiye ve AB-27, yıllık
+  const a=EUS(kod,'tr',sf),b=EUS(kod,'eu27_2020',sf);if(!a||a.p.length<3)return'';
+  const ser=[[a,'cz-tr'],[b,'cz-eu']].filter(x=>x[0]),yl=[...new Set(ser.flatMap(x=>x[0].p.map(q=>q[0])))].sort(),W=560,H=190,L=34,R=44,T=16,B=22;
+  const vs=ser.flatMap(x=>x[0].p.map(q=>q[1])),mn=Math.min(...vs),mx=Math.max(...vs),pd=(mx-mn)*.12||1,lo=Math.max(0,mn-pd),hi=mx+pd;
+  const X=y=>L+yl.indexOf(y)/(yl.length-1)*(W-L-R),Y=v=>T+(1-(v-lo)/(hi-lo))*(H-T-B);
+  const g=[0,1,2].map(i=>lo+(hi-lo)*i/2).map(v=>`<line x1="${L}" x2="${W-R}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}" class="gz"/><text x="${L-5}" y="${(Y(v)+3.5).toFixed(1)}" class="eks" text-anchor="end">${u==='%'?nf.format(Math.round(v)):nf1.format(v)}</text>`).join('');
+  const xs=yl.filter((_,i)=>i%Math.ceil(yl.length/6)===0||i===yl.length-1).map(y=>`<text x="${X(y).toFixed(1)}" y="${H-6}" class="eks" text-anchor="middle">${y}</text>`).join('');
+  const pa=ser.map(([s,c])=>{const d=s.p.map(([y,v],i)=>(i?'L':'M')+X(y).toFixed(1)+' '+Y(v).toFixed(1)).join(''),l=s.p.at(-1);
+    return`<path d="${d}" class="${c}"/>`+s.p.map(([y,v])=>`<circle cx="${X(y).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="7" fill="transparent"><title>${c==='cz-tr'?'Türkiye':'AB-27'} ${y}: ${tam(v,u)}</title></circle>`).join('')+`<text x="${(X(l[0])+6).toFixed(1)}" y="${(Y(l[1])+4).toFixed(1)}" class="son">${ukf(l[1],u)}</text>`}).join('');
+  return`<svg viewBox="0 0 ${W} ${H}" class="sut" role="img" aria-label="Türkiye ve AB-27 yıllık">${g}${xs}${pa}</svg><div class="cz-lg"><b></b>Türkiye<b class="e"></b>AB-27</div>`}
+function ozetEurostat(B){
+  const ar=EUS('ilc-arope','tr','-total');if(!ar)return;
+  const ab=EUS('ilc-arope','eu27_2020','-total'),y=ar.last,g=EUS('ilc-gini','tr'),gab=EUS('ilc-gini','eu27_2020'),s8=EUS('ilc-s80s20','tr'),cy=EUS('ilc-arope','tr','-y_lt18'),
+   cal=EUS('ilc-calisan-yoksul','tr'),agr=EUS('ilc-agir-mahrumiyet','tr'),kon=EUS('ilc-konut-yuku','tr'),kal=EUS('ilc-kalabalik','tr'),mah=EUS('ilc-mahrumiyet','tr');
+  const u1=`${y} anketine göre Türkiye'de nüfusun ${yuv(gv(ar,y),'%')} kadarı yoksulluk veya sosyal dışlanma riski altında`+(ab&&gv(ab,y)!==null?`; AB-27 ortalaması ${yuv(gv(ab,y),'%')}.`:'.')+
+   (cy?` Çocuklarda oran ${yuv(gv(cy,y),'%')}.`:'')+(g?` Gelir eşitsizliğini ölçen Gini katsayısı ${nf2.format(gv(g,y))}`+(gab&&gv(gab,y)!==null?` (AB-27: ${nf2.format(gv(gab,y))}).`:'.'):'');
+  const K=[blok(0,'Yoksulluk veya sosyal dışlanma riski','tüm nüfus, % · ülke kıyası',ulkeKiyas('ilc-arope','%','-total'),'w1'),
+   blok(0,'Türkiye ve AB-27','yoksulluk veya sosyal dışlanma riski, %',cizgiTrAb('ilc-arope','%','-total')+'<div style="height:14px"></div>'+uclu([{l:'18 yaş altı',v:gv(cy,y),u:'%',id:cy&&cy.id},{l:'65 yaş ve üzeri',v:gv(EUS('ilc-arope','tr','-y_ge65'),y),u:'%',id:(EUS('ilc-arope','tr','-y_ge65')||{}).id},{l:'Çalışan yoksulluğu',v:gv(cal,y),u:'%',id:cal&&cal.id}].filter(x=>x.v!==null&&x.v!==undefined)),'w2'),
+   blok(0,'Gini katsayısı','gelir eşitsizliği, 0–100 · ülke kıyası',ulkeKiyas('ilc-gini','Katsayı'),'w1'),
+   blok(0,'Gelir beşte bir dilimi oranı (S80/S20)','en zengin %20 / en yoksul %20',ulkeKiyas('ilc-s80s20','Oran')+(s8?'<div style="height:10px"></div>'+cizgiTrAb('ilc-s80s20','Oran'):''),'w2')];
+  B.push(bol('Gelir, yoksulluk ve eşitsizlik',u1,'Eurostat, AB-SILC (gelir ve yaşam koşulları anketi). Anket yılı: '+y,K));
+  const u2=(mah?`Nüfusun ${yuv(gv(mah,y),'%')} kadarı maddi ve sosyal yoksunluk yaşıyor, ağır yoksunluk oranı ${agr?yuv(gv(agr,y),'%'):'–'}. `:'')+
+   (kal?`Nüfusun ${yuv(gv(kal,y),'%')} kadarı kalabalık konutta yaşıyor. `:'')+(kon?`Nüfusun ${yuv(gv(kon,y),'%')} kadarı gelirinin %40'ından fazlasını konuta ayırıyor.`:'');
+  B.push(bol('Yaşam koşulları ve konut',u2,'Eurostat, AB-SILC. Yoksunluk: temel ihtiyaçlardan en az 5 kalemde mahrumiyet (ağır: 7 kalem).',[
+   blok(0,'Maddi ve sosyal yoksunluk','% · ülke kıyası',ulkeKiyas('ilc-mahrumiyet','%'),'w1'),
+   blok(0,'Ağır maddi ve sosyal yoksunluk','% · ülke kıyası',ulkeKiyas('ilc-agir-mahrumiyet','%'),'w2'),
+   blok(0,'Konut maliyeti yükü','gelirinin %40\'ından fazlası konuta giden nüfus, %',ulkeKiyas('ilc-konut-yuku','%'),'w1'),
+   blok(0,'Kalabalık konutta yaşayanlar','%',ulkeKiyas('ilc-kalabalik','%'),'w2')]))}
 function kurdeleHaftalik(s){const p=s.p.slice(-52);if(p.length<4)return'';const W=560,H=190,L=44,R=70,T=14,B=22,v=p.map(x=>x[1]),mn=Math.min(...v),mx=Math.max(...v),pd=(mx-mn)*.1||1,lo=mn-pd,hi=mx+pd;
   const X=i=>L+i/(p.length-1)*(W-L-R),Y=y=>T+(1-(y-lo)/(hi-lo))*(H-T-B);const d=p.map((x,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(x[1]).toFixed(1)).join('');
   const tk=[0,1,2].map(i=>lo+(hi-lo)*i/2).map(y=>`<line x1="${L}" x2="${W-R}" y1="${Y(y).toFixed(1)}" y2="${Y(y).toFixed(1)}" class="gz"/><text x="${L-6}" y="${(Y(y)+3.5).toFixed(1)}" class="eks" text-anchor="end">${nf.format(Math.round(y/1e9))} Mr</text>`).join('');
@@ -415,8 +459,9 @@ function ribHover(e){const w=e.target.closest&&e.target.closest('.rbw');if(!w)re
 function ribOut(e){const w=e.target.closest&&e.target.closest('.rbw');if(!w)return;w.querySelector('.hx').style.opacity=0;w.querySelector('.tip').hidden=true}
 function ozet(){
   const m=document.getElementById('main');m.innerHTML=`<div class="ozg">${ozetGovde()}</div>`;
+  if(!LOADED[EXTRA.u[0]])loadX(EXTRA.u[0],EXTRA.u[1]).then(()=>{if(st.view==='ozet')ozet()}).catch(()=>{});
   m.onpointermove=ribHover;m.onpointerleave=ribOut;m.addEventListener('pointerout',e=>{if(!e.relatedTarget||!e.relatedTarget.closest||!e.relatedTarget.closest('.rbw'))ribOut(e)});
-  m.onclick=e=>{const c=e.target.closest('[data-id]');if(!c||st.view!=='ozet')return;const id=+c.dataset.id;const v=VIEWS.find(v=>v.g&&v.g.includes(S[id].g))||VIEWS.at(-1);go(v.k,[id])}
+  m.onclick=e=>{const c=e.target.closest('[data-id]');if(!c||st.view!=='ozet')return;const id=+c.dataset.id;const v=(isU(S[id])?VIEWS.find(v=>v.u):null)||VIEWS.find(v=>v.g&&v.g.includes(S[id].g))||VIEWS.at(-1);go(v.k,[id])}
 }
 const isB=s=>s.g.startsWith('BDDK ');
 const isU=s=>s.g.startsWith('Uluslararası ');
@@ -537,7 +582,7 @@ async function xlAktar(){
   }catch(e){q('selnote').textContent='Excel dosyası oluşturulamadı. Excel kütüphanesi (cdnjs.cloudflare.com) yüklenemediyse ağ erişimini kontrol edin.';b.textContent='Excel\'e aktar'}
   setTimeout(()=>{b.disabled=false;b.textContent='Excel\'e aktar'},1800)}
 const LOADED={};
-async function loadX(file,src){if(LOADED[file])return;LOADED[file]=1;try{const B=await (await fetch(file)).json();B.seriler.forEach(o=>{const i=S.length;S.push({id:i,g:o.g,src:o.src||src,full:o.n,u:o.u,f:o.f,p:o.p,m:new Map(o.p),n:o.g.startsWith('Uluslararası ')?o.n.replace(/\s*\([^)]*\)/g,''):(o.n.startsWith(o.g+' ')?o.n.slice(o.g.length+1):o.n),last:o.p[o.p.length-1][0]})})}catch(e){LOADED[file]=0;throw e}}
+async function loadX(file,src){if(LOADED[file])return;LOADED[file]=1;try{const B=await (await fetch(file)).json();B.seriler.forEach(o=>{const i=S.length;S.push({id:i,rid:o.id,g:o.g,src:o.src||src,full:o.n,u:o.u,f:o.f,p:o.p,m:new Map(o.p),n:o.g.startsWith('Uluslararası ')?o.n.replace(/\s*\([^)]*\)/g,''):(o.n.startsWith(o.g+' ')?o.n.slice(o.g.length+1):o.n),last:o.p[o.p.length-1][0]})})}catch(e){LOADED[file]=0;throw e}}
 const EXTRA={b:['data/bddk_tum.json','BDDK','BDDK serileri yükleniyor…'],u:['data/uluslararasi.json','Dünya Bankası / IMF / Eurostat','Ülke serileri yükleniyor…']};
 function go(k,sel){st.view=k;st.q='';st.grp='';st.freq='';st.from=st.to='';st.type='auto';st.idx=false;
   const v=VIEWS.find(x=>x.k===k);st.sel=(sel||v.d||[]).filter(x=>x!==null);renderTabs();const ex=v.b?EXTRA.b:v.u?EXTRA.u:null;
