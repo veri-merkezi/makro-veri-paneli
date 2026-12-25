@@ -1140,7 +1140,8 @@ def tuik_modulu(args):
 EUROSTAT_TABAN = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
 EUROSTAT_ULKE = {"TR": "Türkiye", "DE": "Almanya", "FR": "Fransa", "IT": "İtalya", "ES": "İspanya", "PL": "Polonya",
                  "HU": "Macaristan", "RO": "Romanya", "EU27_2020": "AB 27", "EA21": "Avro bölgesi", "US": "ABD", "CN": "Çin",
-                 "IN": "Hindistan", "BR": "Brezilya", "MX": "Meksika", "ZA": "Güney Afrika", "ID": "Endonezya", "KR": "Güney Kore"}
+                 "IN": "Hindistan", "BR": "Brezilya", "MX": "Meksika", "ZA": "Güney Afrika", "ID": "Endonezya", "KR": "Güney Kore",
+                 "GR": "Yunanistan", "BG": "Bulgaristan"}
 _AB = ["TR"]
 _G20 = []
 _TUM = ["TR"]
@@ -1177,6 +1178,38 @@ EUROSTAT_SERILER = [
          konu="Atıl işgücü oranı kadın, çeyreklik, MA, Eurostat", u="%", src="Eurostat işgücü anketi"),
     dict(e="atile", kod="lfsi_sla_q", f={"wstatus": ["SLACK"], "unit": ["PC_ELF"], "age": ["Y15-74"], "s_adj": ["SA"], "sex": ["M"]}, geo=_AB,
          konu="Atıl işgücü oranı erkek, çeyreklik, MA, Eurostat", u="%", src="Eurostat işgücü anketi"),
+]
+
+# --- Gelir ve yaşam koşulları (EU-SILC, Eurostat 'ilc'): Türkiye, AB 27 ve seçili AB ülkeleri, yıllık
+_ILC_GEO = ["TR", "EU27_2020", "DE", "FR", "IT", "ES", "PL", "HU", "RO", "BG", "GR"]
+_ILC_SRC = "Eurostat AB-SILC (gelir ve yaşam koşulları anketi)"
+_ILC_YAS = {"TOTAL": ("Yoksulluk veya sosyal dışlanma riski (AROPE), tüm nüfus", "%"),
+            "Y_LT18": ("Yoksulluk veya sosyal dışlanma riski (AROPE), 18 yaş altı", "%"),
+            "Y_GE65": ("Yoksulluk veya sosyal dışlanma riski (AROPE), 65 yaş ve üzeri", "%")}
+EUROSTAT_SERILER += [
+    dict(e="ilc-arope", kod="ilc_peps01n", f={"unit": ["PC"], "sex": ["T"]}, geo=_ILC_GEO, ayir=("age", _ILC_YAS), ek=", yıllık, Eurostat",
+         konu="AROPE", u="%", src=_ILC_SRC, since="2005"),
+    dict(e="ilc-yoksul", kod="ilc_li02", f={"statinfo": ["MED_EI"], "unit": ["PC"], "rskpovth": ["A_60"], "sex": ["T"], "age": ["TOTAL"]}, geo=_ILC_GEO,
+         konu="Gelir yoksulluğu riski oranı (medyanın %60'ı), yıllık, Eurostat", u="%", src=_ILC_SRC, since="2005"),
+    dict(e="ilc-yoksul-oncesi", kod="ilc_li10", f={"statinfo": ["MED_EI"], "unit": ["PC"], "rskpovth": ["B_60"], "sex": ["T"], "age": ["TOTAL"]}, geo=_ILC_GEO,
+         konu="Gelir yoksulluğu riski oranı, sosyal transferlerden önce (emekli maaşları hariç), yıllık, Eurostat", u="%", src=_ILC_SRC, since="2005"),
+    dict(e="ilc-gini", kod="ilc_di12", f={"age": ["TOTAL"], "statinfo": ["GINI_HND"]}, geo=_ILC_GEO,
+         konu="Gini katsayısı (eşdeğer hanehalkı kullanılabilir geliri), yıllık, Eurostat", u="Katsayı", src=_ILC_SRC, since="2005"),
+    dict(e="ilc-s80s20", kod="ilc_di11", f={"age": ["TOTAL"], "sex": ["T"], "unit": ["RAT"]}, geo=_ILC_GEO,
+         konu="Gelir beşte bir dilimi oran (S80/S20), yıllık, Eurostat", u="Oran", src=_ILC_SRC, since="2005"),
+    dict(e="ilc-gelir", kod="ilc_di03", f={"age": ["TOTAL"], "sex": ["T"], "unit": ["PPS"]}, geo=_ILC_GEO,
+         ayir=("statinfo", {"MED_EI": ("Medyan eşdeğer net gelir (satın alma gücü paritesi, PPS)", "PPS"), "MEAN_EI": ("Ortalama eşdeğer net gelir (satın alma gücü paritesi, PPS)", "PPS")}),
+         ek=", yıllık, Eurostat", konu="Gelir", u="PPS", src=_ILC_SRC, since="2005"),
+    dict(e="ilc-calisan-yoksul", kod="ilc_iw01", f={"wstatus": ["EMP"], "sex": ["T"], "age": ["Y_GE18"], "unit": ["PC"]}, geo=_ILC_GEO,
+         konu="Çalışan yoksulluğu riski oranı (18 yaş ve üzeri), yıllık, Eurostat", u="%", src=_ILC_SRC, since="2005"),
+    dict(e="ilc-mahrumiyet", kod="ilc_mdsd07", f={"age": ["TOTAL"], "sex": ["T"], "unit": ["PC"]}, geo=_ILC_GEO,
+         konu="Maddi ve sosyal yoksunluk oranı, yıllık, Eurostat", u="%", src=_ILC_SRC, since="2005"),
+    dict(e="ilc-agir-mahrumiyet", kod="ilc_mdsd11", f={"age": ["TOTAL"], "sex": ["T"], "unit": ["PC"]}, geo=_ILC_GEO,
+         konu="Ağır maddi ve sosyal yoksunluk oranı, yıllık, Eurostat", u="%", src=_ILC_SRC, since="2005"),
+    dict(e="ilc-konut-yuku", kod="ilc_lvho07a", f={"unit": ["PC"], "rskpovth": ["TOTAL"], "age": ["TOTAL"], "sex": ["T"]}, geo=_ILC_GEO,
+         konu="Konut maliyeti yükü oranı (gelirin %40'ından fazlası konuta), yıllık, Eurostat", u="%", src=_ILC_SRC, since="2005"),
+    dict(e="ilc-kalabalik", kod="ilc_lvho05a", f={"unit": ["PC"], "rskpovth": ["TOTAL"], "age": ["TOTAL"], "sex": ["T"]}, geo=_ILC_GEO,
+         konu="Kalabalık konutta yaşama oranı, yıllık, Eurostat", u="%", src=_ILC_SRC, since="2005"),
 ]
 
 
@@ -1220,7 +1253,7 @@ def eurostat_serileri(spec, js):
             if kod not in spec["ayir"][1]:
                 continue
             konu, birim = spec["ayir"][1][kod]
-            konu += ", aylık, MA, Eurostat"
+            konu += spec.get("ek", ", aylık, MA, Eurostat")
             ek = "-" + kod.lower()
         sid = f"eu-{spec['e']}-{geo.lower()}{ek}"
         e = cikti.setdefault(sid, dict(id=sid, g=f"Uluslararası › {konu}", n=f"{EUROSTAT_ULKE[geo]} · {konu}", u=birim,
@@ -1248,7 +1281,7 @@ def eurostat_modulu(args=None):
     oturum.headers["User-Agent"] = "makro-panel (kamu verisi okuma)"
     bitis, tum, hata = time.time() + 480, [], []
     for spec in EUROSTAT_SERILER:
-        params = [("format", "JSON"), ("lang", "EN"), ("sinceTimePeriod", "2015")]
+        params = [("format", "JSON"), ("lang", "EN"), ("sinceTimePeriod", spec.get("since", "2015"))]
         params += [(b, k) for b, kodlar in spec["f"].items() for k in kodlar] + [("geo", g) for g in spec["geo"]]
         js, son = None, ""
         for deneme in range(2):
