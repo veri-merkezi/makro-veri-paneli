@@ -1,3 +1,3 @@
-Eurostat: 25 sorgu, 149 seri, 1 hata
+Eurostat: 25 sorgu, 159 seri, 1 hata
   hata: ilc-yoksul (ilc_li02): seri çıkmadı
-eu- serileri: 149; toplam: 352
+eu- serileri: 159; toplam: 362
