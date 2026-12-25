@@ -86,6 +86,8 @@ select,input[type=search]{font:14px var(--font);color:var(--fg);background:var(-
 .list label{display:flex;gap:8px;align-items:flex-start;padding:5px 8px;cursor:pointer;font-size:13px}
 .list label:hover{background:var(--accent-soft)}
 .list label.dis{opacity:.4}
+.gsec{display:flex;justify-content:space-between;gap:8px;align-items:baseline;width:100%;text-align:left;font:inherit;font-size:13px;color:var(--ink,inherit);background:none;border:0;border-bottom:1px solid var(--line,#e5e5e5);padding:8px;cursor:pointer}
+.gsec:hover{background:var(--accent-soft)}
 .list input{margin-top:3px;accent-color:var(--accent)}
 .list .last{display:block;font-size:11px;color:var(--mute);font-family:var(--mono)}
 .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:8px}
@@ -278,7 +280,10 @@ const q=id=>document.getElementById(id);
 function list(){
   const P0=pool(),big=P0.length>200&&!st.grp&&!st.q,P=big?P0.filter(s=>st.sel.includes(s.id)):P0,by={};P.forEach(s=>(by[s.g]=by[s.g]||[]).push(s));const f0=st.sel.length?S[st.sel[0]].f:null;
   q('list').innerHTML=Object.keys(by).map(g=>`<h3>${esc(gname(g))}</h3>`+by[g].map(s=>`<label class="${f0&&s.f!==f0&&!st.sel.includes(s.id)?'dis':''}" title="${esc(s.full)}"><input type="checkbox" value="${s.id}"${st.sel.includes(s.id)?' checked':''}><span>${esc(s.n)}<span class="last">${s.f} · ${fmtL(s.last)} · ${esc(s.u)}</span></span></label>`).join('')).join('')||(big?'':'<div class="empty">Eşleşen gösterge yok</div>');
-  if(big)q('list').insertAdjacentHTML('afterbegin','<div class="note" style="margin:0 0 8px">'+P0.length+' gösterge var. Bir grup seçin ya da arayın.</div>');
+  if(big){const cnt={};P0.forEach(s=>cnt[s.g]=(cnt[s.g]||0)+1);
+    q('list').insertAdjacentHTML('beforeend','<div class="note" style="margin:8px 0 4px">'+P0.length+' gösterge var. Bir grup seçin ya da arayın.</div>'+Object.keys(cnt).map(g=>'<button type="button" class="gsec" data-g="'+esc(g)+'"><span>'+esc(gname(g))+'</span><span class="last">'+cnt[g]+' gösterge</span></button>').join(''));
+    q('list').onclick=e=>{const b=e.target.closest('.gsec');if(!b)return;st.grp=b.dataset.g;q('grp').value=st.grp;list()}}
+  else q('list').onclick=null;
   q('list').onchange=e=>{const id=+e.target.value;
     if(e.target.checked){if(st.sel.length&&S[st.sel[0]].f!==S[id].f){st.sel=[];}if(st.sel.length>=6){e.target.checked=false;return}st.sel.push(id)}else st.sel=st.sel.filter(x=>x!==id);
     st.from=st.to='';list();draw()};
