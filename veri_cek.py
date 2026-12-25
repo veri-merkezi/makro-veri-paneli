@@ -1141,7 +1141,7 @@ EUROSTAT_TABAN = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0
 EUROSTAT_ULKE = {"TR": "Türkiye", "DE": "Almanya", "FR": "Fransa", "IT": "İtalya", "ES": "İspanya", "PL": "Polonya",
                  "HU": "Macaristan", "RO": "Romanya", "EU27_2020": "AB 27", "EA21": "Avro bölgesi", "US": "ABD", "CN": "Çin",
                  "IN": "Hindistan", "BR": "Brezilya", "MX": "Meksika", "ZA": "Güney Afrika", "ID": "Endonezya", "KR": "Güney Kore",
-                 "GR": "Yunanistan", "BG": "Bulgaristan"}
+                 "EL": "Yunanistan", "BG": "Bulgaristan"}
 _AB = ["TR"]
 _G20 = []
 _TUM = ["TR"]
@@ -1181,7 +1181,7 @@ EUROSTAT_SERILER = [
 ]
 
 # --- Gelir ve yaşam koşulları (EU-SILC, Eurostat 'ilc'): Türkiye, AB 27 ve seçili AB ülkeleri, yıllık
-_ILC_GEO = ["TR", "EU27_2020", "DE", "FR", "IT", "ES", "PL", "HU", "RO", "BG", "GR"]
+_ILC_GEO = ["TR", "EU27_2020", "DE", "FR", "IT", "ES", "PL", "HU", "RO", "BG", "EL"]
 _ILC_SRC = "Eurostat AB-SILC (gelir ve yaşam koşulları anketi)"
 _ILC_YAS = {"TOTAL": ("Yoksulluk veya sosyal dışlanma riski (AROPE), tüm nüfus", "%"),
             "Y_LT18": ("Yoksulluk veya sosyal dışlanma riski (AROPE), 18 yaş altı", "%"),
